@@ -1,0 +1,2075 @@
+[
+  {
+    "id": "PHY202-001",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "What is the mathematical relationship between the electrical resistance (R) of a uniform conductor, its length (l), and its cross-sectional area (A)?",
+    "options": [
+      {
+        "text": "R = rho * (l / A)",
+        "correct": true,
+        "why": "Resistance is directly proportional to conductor length (l) and inversely proportional to cross-sectional area (A), with resistivity (rho) as the constant of proportionality."
+      },
+      {
+        "text": "R = rho * (A / l)",
+        "correct": false,
+        "why": "Resistance is inversely proportional to area, not directly proportional."
+      },
+      {
+        "text": "R = rho * l * A",
+        "correct": false,
+        "why": "Resistance decreases when area increases."
+      },
+      {
+        "text": "R = A / (rho * l)",
+        "correct": false,
+        "why": "The reciprocal formula is incorrect."
+      }
+    ],
+    "accept": [],
+    "pattern": "Resistance formula: R = rho * l / A.",
+    "source": "PHY 202 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-002",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "If the length of a cylindrical wire is doubled while its radius is kept constant, how does its electrical resistance change?",
+    "options": [
+      {
+        "text": "It is doubled",
+        "correct": true,
+        "why": "Since R is directly proportional to length (l), doubling l doubles R."
+      },
+      {
+        "text": "It is halved",
+        "correct": false,
+        "why": "Increasing length increases resistance."
+      },
+      {
+        "text": "It increases by a factor of 4",
+        "correct": false,
+        "why": "R is linearly proportional to length, not quadratic."
+      },
+      {
+        "text": "It remains unchanged",
+        "correct": false,
+        "why": "Resistance depends directly on length."
+      }
+    ],
+    "accept": [],
+    "pattern": "R proportional to length: 2x length -> 2x resistance.",
+    "source": "PHY 202 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-003",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "If the radius of a circular wire is doubled while its length is kept constant, by what factor does its electrical resistance change?",
+    "options": [
+      {
+        "text": "It decreases to 1/4 of its original value",
+        "correct": true,
+        "why": "Cross-sectional area is proportional to radius squared (A = pi * r^2). Doubling the radius quadruples the area, reducing resistance to R/4."
+      },
+      {
+        "text": "It is halved",
+        "correct": false,
+        "why": "Area depends on the square of the radius, not linearly."
+      },
+      {
+        "text": "It doubles",
+        "correct": false,
+        "why": "Thicker wires have lower resistance, not higher."
+      },
+      {
+        "text": "It increases by a factor of 4",
+        "correct": false,
+        "why": "Resistance decreases when thickness increases."
+      }
+    ],
+    "accept": [],
+    "pattern": "R inversely proportional to r^2: doubling radius -> resistance divided by 4.",
+    "source": "PHY 202 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-004",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "A steel core of a supply cable has a cross-sectional area of 60 mm^2, length 140 m, and resistivity 9.0 x 10^-8 ohm·m. What is the electrical resistance of the steel core?",
+    "options": [
+      {
+        "text": "0.210 ohm",
+        "correct": true,
+        "why": "R = rho * l / A = (9.0 x 10^-8 ohm·m * 140 m) / (60 x 10^-6 m^2) = 1.26 x 10^-5 / 6.0 x 10^-5 = 0.21 ohm."
+      },
+      {
+        "text": "0.021 ohm",
+        "correct": false,
+        "why": "Decimal point calculation error (missed factor of 10)."
+      },
+      {
+        "text": "2.100 ohm",
+        "correct": false,
+        "why": "Incorrect unit conversion for mm^2 to m^2."
+      },
+      {
+        "text": "0.420 ohm",
+        "correct": false,
+        "why": "Incorrect factor of 2 applied."
+      }
+    ],
+    "accept": [],
+    "pattern": "R = (9.0e-8 * 140) / 60e-6 = 0.21 ohm.",
+    "source": "PHY 202 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-005",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "Six aluminum conductors, each of cross-sectional area 60 mm^2, are arranged in parallel around a steel core over a length of 140 m (resistivity of aluminum = 2.5 x 10^-8 ohm·m). What is the total combined resistance of the six aluminum conductors?",
+    "options": [
+      {
+        "text": "0.00972 ohm (9.72 mohm)",
+        "correct": true,
+        "why": "Total aluminum area A_total = 6 * 60 mm^2 = 360 x 10^-6 m^2. R_Al = (2.5 x 10^-8 * 140) / (3.6 x 10^-4) = 0.009722 ohm."
+      },
+      {
+        "text": "0.0583 ohm (58.3 mohm)",
+        "correct": false,
+        "why": "0.0583 ohm is the resistance of only one single strand, not all six in parallel."
+      },
+      {
+        "text": "0.3500 ohm",
+        "correct": false,
+        "why": "This erroneously multiplies by 6 (series) instead of dividing by 6 (parallel)."
+      },
+      {
+        "text": "0.0016 ohm",
+        "correct": false,
+        "why": "Calculation error in area conversion."
+      }
+    ],
+    "accept": [],
+    "pattern": "R_Al(6 strands in parallel) = R_single / 6 = 0.05833 / 6 = 0.009722 ohm.",
+    "source": "PHY 202 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-006",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "What is the total equivalent resistance of the composite cable consisting of the steel core (0.210 ohm) and the six aluminum conductors (0.00972 ohm) connected in parallel?",
+    "options": [
+      {
+        "text": "0.00929 ohm (9.29 mohm)",
+        "correct": true,
+        "why": "1/R_cable = 1/0.210 + 1/0.009722 = 4.762 + 102.857 = 107.619 S => R_cable = 1 / 107.619 = 0.009292 ohm."
+      },
+      {
+        "text": "0.2197 ohm",
+        "correct": false,
+        "why": "This mistakenly sums the resistances in series (0.21 + 0.00972) instead of parallel."
+      },
+      {
+        "text": "0.0500 ohm",
+        "correct": false,
+        "why": "Rough incorrect approximation."
+      },
+      {
+        "text": "0.0046 ohm",
+        "correct": false,
+        "why": "Incorrect parallel calculation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Parallel combination: R_total = (R1 * R2) / (R1 + R2) = (0.21 * 0.009722) / (0.21 + 0.009722) = 0.009292 ohm.",
+    "source": "PHY 202 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-007",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "A 14 kohm resistor (R1) and a 10 kohm resistor (R2) are connected in series across a 12 V DC battery. What is the actual potential difference across R2 before connecting any measuring device?",
+    "options": [
+      {
+        "text": "5.0 V",
+        "correct": true,
+        "why": "By the voltage divider formula: V2 = V_total * [R2 / (R1 + R2)] = 12 * [10 / (14 + 10)] = 12 * (10 / 24) = 5.0 V."
+      },
+      {
+        "text": "7.0 V",
+        "correct": false,
+        "why": "7.0 V is the voltage across the 14 kohm resistor (R1)."
+      },
+      {
+        "text": "6.0 V",
+        "correct": false,
+        "why": "6.0 V would occur only if both resistors were equal."
+      },
+      {
+        "text": "8.57 V",
+        "correct": false,
+        "why": "Incorrect formula application."
+      }
+    ],
+    "accept": [],
+    "pattern": "Voltage divider: V_out = V_source * R2 / (R1 + R2) = 12 * 10 / 24 = 5.0 V.",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-008",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "When a voltmeter with internal resistance Rv = 9 kohm is connected across the 10 kohm resistor (R2) in series with R1 = 14 kohm, what is the effective parallel resistance of R2 and the voltmeter?",
+    "options": [
+      {
+        "text": "4.74 kohm (90/19 kohm)",
+        "correct": true,
+        "why": "R_parallel = (R2 * Rv) / (R2 + Rv) = (10 * 9) / (10 + 9) = 90 / 19 = 4.7368 kohm."
+      },
+      {
+        "text": "19.0 kohm",
+        "correct": false,
+        "why": "This mistakenly adds the resistances in series (10 + 9) instead of parallel."
+      },
+      {
+        "text": "9.5 kohm",
+        "correct": false,
+        "why": "This is the arithmetic mean, not the parallel equivalent."
+      },
+      {
+        "text": "1.0 kohm",
+        "correct": false,
+        "why": "Incorrect subtraction."
+      }
+    ],
+    "accept": [],
+    "pattern": "Parallel equivalent: Req = (10 * 9) / (10 + 9) = 90/19 = 4.737 kohm.",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-009",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "In the potential divider circuit (12 V source, R1 = 14 kohm, R2 = 10 kohm), what voltage reading is recorded by the 9 kohm voltmeter connected across R2?",
+    "options": [
+      {
+        "text": "3.03 V",
+        "correct": true,
+        "why": "Total circuit resistance R_total = 14 + 4.7368 = 18.7368 kohm. V_measured = 12 * (4.7368 / 18.7368) = 3.0337 V."
+      },
+      {
+        "text": "5.00 V",
+        "correct": false,
+        "why": "5.00 V is the true unloaded voltage; loading drops the reading."
+      },
+      {
+        "text": "4.25 V",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "2.14 V",
+        "correct": false,
+        "why": "Incorrect formula."
+      }
+    ],
+    "accept": [],
+    "pattern": "V_measured = 12 * 4.737 / (14 + 4.737) = 3.034 V.",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-010",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "What is the percentage error introduced by the voltmeter loading effect in measuring the voltage across R2 (actual = 5.00 V, measured = 3.03 V)?",
+    "options": [
+      {
+        "text": "-39.3 %",
+        "correct": true,
+        "why": "Percentage error = [(V_measured - V_actual) / V_actual] * 100% = [(3.0337 - 5.000) / 5.000] * 100% = -1.9663 / 5 * 100% = -39.33%."
+      },
+      {
+        "text": "-19.7 %",
+        "correct": false,
+        "why": "Missed factor of 2 in numerator."
+      },
+      {
+        "text": "+39.3 %",
+        "correct": false,
+        "why": "The voltmeter reads lower than actual, so the error is negative."
+      },
+      {
+        "text": "-60.7 %",
+        "correct": false,
+        "why": "This is 100% minus 39.3%."
+      }
+    ],
+    "accept": [],
+    "pattern": "% Error = ((3.034 - 5.0) / 5.0) * 100 = -39.3%.",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-011",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "To minimize loading error when measuring voltage across a circuit component, what should be the internal resistance of the voltmeter?",
+    "options": [
+      {
+        "text": "Infinitely high (much larger than the component's resistance)",
+        "correct": true,
+        "why": "An ideal voltmeter has infinite internal resistance (R_v -> infinity) so that it draws zero current and does not alter circuit conditions."
+      },
+      {
+        "text": "Zero ohms",
+        "correct": false,
+        "why": "Zero internal resistance is the ideal condition for an ammeter, not a voltmeter; it would short-circuit the component."
+      },
+      {
+        "text": "Exactly equal to the component's resistance",
+        "correct": false,
+        "why": "Equal resistance causes a massive 50% reduction in branch resistance."
+      },
+      {
+        "text": "Negative resistance",
+        "correct": false,
+        "why": "Voltmeters use passive high-resistance designs."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ideal voltmeter: Rv -> infinity (draws zero current). Ideal ammeter: Ra -> 0 (zero voltage drop).",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-012",
+    "topic": "dc circuits and resistance",
+    "type": "fill",
+    "question": "What is the SI unit of electrical resistivity (rho)?",
+    "options": [],
+    "accept": [
+      "ohm-meter",
+      "ohm meter",
+      "ohm m",
+      "Ωm",
+      "Ω·m",
+      "ohm.m"
+    ],
+    "why": "From rho = R * A / l, the SI unit is ohm * m^2 / m = ohm·meter (Ω·m).",
+    "pattern": "Unit of resistivity is ohm-meter (Ω·m).",
+    "source": "PHY 202 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-013",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "Kirchhoff's Current Law (KCL), which states that the algebraic sum of currents entering any circuit junction is zero (sum I = 0), is a direct consequence of which fundamental conservation law?",
+    "options": [
+      {
+        "text": "Conservation of electric charge",
+        "correct": true,
+        "why": "Charge cannot accumulate or vanish at an electrical junction; rate of charge entering must equal rate leaving."
+      },
+      {
+        "text": "Conservation of energy",
+        "correct": false,
+        "why": "Conservation of energy underlies Kirchhoff's Voltage Law (KVL), not KCL."
+      },
+      {
+        "text": "Conservation of linear momentum",
+        "correct": false,
+        "why": "Linear momentum applies to moving bodies in mechanics."
+      },
+      {
+        "text": "Conservation of angular momentum",
+        "correct": false,
+        "why": "Angular momentum is irrelevant to electrical nodal analysis."
+      }
+    ],
+    "accept": [],
+    "pattern": "KCL (junction rule) = Conservation of Charge. KVL (loop rule) = Conservation of Energy.",
+    "source": "PHY 202 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-014",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "Kirchhoff's Voltage Law (KVL), which states that the directed sum of potential differences around any closed circuit loop is zero (sum V = 0), is a direct consequence of:",
+    "options": [
+      {
+        "text": "Conservation of energy",
+        "correct": true,
+        "why": "The work done in taking a unit charge around any closed loop in an electrostatic/circuit field is zero."
+      },
+      {
+        "text": "Conservation of electric charge",
+        "correct": false,
+        "why": "Conservation of charge explains KCL."
+      },
+      {
+        "text": "Newton's third law",
+        "correct": false,
+        "why": "KVL is an energy conservation theorem."
+      },
+      {
+        "text": "Faraday's law of induction",
+        "correct": false,
+        "why": "Standard KVL applies to conservative loop electric fields where dPhi/dt = 0."
+      }
+    ],
+    "accept": [],
+    "pattern": "KVL (loop rule) = Conservation of Energy.",
+    "source": "PHY 202 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-015",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "In the three-branch circuit of Fig. 2 (Page 1), branches connect Node A to reference Node B (0 V): Branch 1 has 5 V source and 2 ohm resistor; Branch 2 has 2 V source and 1 ohm resistor; Branch 3 has 6 V source and 4 ohm resistor. What is the node voltage VA?",
+    "options": [
+      {
+        "text": "3.43 V (24/7 V)",
+        "correct": true,
+        "why": "KCL at Node A: (VA - 5)/2 + (VA - 2)/1 + (VA - 6)/4 = 0 => VA * (1/2 + 1 + 1/4) = 5/2 + 2 + 6/4 => VA * (7/4) = 6 => VA = 24/7 = 3.4286 V."
+      },
+      {
+        "text": "4.33 V",
+        "correct": false,
+        "why": "Arithmetic mean of the voltages, ignoring branch conductances."
+      },
+      {
+        "text": "2.00 V",
+        "correct": false,
+        "why": "Incorrect nodal equation."
+      },
+      {
+        "text": "5.00 V",
+        "correct": false,
+        "why": "Node A voltage is pulled between all three branch potentials."
+      }
+    ],
+    "accept": [],
+    "pattern": "Nodal equation: VA * (1/2 + 1 + 1/4) = 5/2 + 2 + 6/4 => VA * 1.75 = 6.0 => VA = 24/7 = 3.429 V.",
+    "source": "PHY 202 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-016",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "Using VA = 3.429 V in the circuit of Fig. 2 (Page 1), what is the current i1 flowing from the 5 V branch into Node A through the 2 ohm resistor?",
+    "options": [
+      {
+        "text": "0.786 A (11/14 A)",
+        "correct": true,
+        "why": "i1 = (5 - VA) / 2 = (5 - 3.4286) / 2 = 1.5714 / 2 = 0.7857 A entering Node A."
+      },
+      {
+        "text": "1.250 A",
+        "correct": false,
+        "why": "5 / 4 = 1.25 A, incorrect."
+      },
+      {
+        "text": "2.500 A",
+        "correct": false,
+        "why": "5 / 2 = 2.5 A, ignoring node voltage VA."
+      },
+      {
+        "text": "0.393 A",
+        "correct": false,
+        "why": "Divided by 4 instead of 2."
+      }
+    ],
+    "accept": [],
+    "pattern": "i1 = (5 - 3.429) / 2 = 0.786 A.",
+    "source": "PHY 202 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-017",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "In the circuit of Fig. 2 (Page 1), what is the current i2 associated with the middle branch (2 V source and 1 ohm resistor), defined flowing into Node A?",
+    "options": [
+      {
+        "text": "-1.429 A (meaning 1.429 A actually flows DOWNWARD out of Node A)",
+        "correct": true,
+        "why": "i2 = (2 - VA) / 1 = 2 - 3.4286 = -1.4286 A. The negative sign indicates current leaves Node A and charges/flows into the 2 V battery."
+      },
+      {
+        "text": "+1.429 A flowing upward",
+        "correct": false,
+        "why": "Since VA = 3.429 V is greater than 2 V, current flows downward away from Node A."
+      },
+      {
+        "text": "0.000 A",
+        "correct": false,
+        "why": "There is a non-zero potential difference across the 1 ohm resistor."
+      },
+      {
+        "text": "-2.000 A",
+        "correct": false,
+        "why": "Ignoring VA."
+      }
+    ],
+    "accept": [],
+    "pattern": "i2 = (2 - 3.429) / 1 = -1.429 A (current leaves Node A).",
+    "source": "PHY 202 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-018",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "In Fig. 2 of Page 2, two DC sources (E1 = 8 V, r1 = 3 ohm; and E2 = 6 V, r2 = 2 ohm) are connected in parallel across an 8 ohm load resistor. What is the total current I flowing through the 8 ohm load?",
+    "options": [
+      {
+        "text": "0.739 A (17/23 A)",
+        "correct": true,
+        "why": "Applying Millman's theorem: V_load = (8/3 + 6/2) / (1/3 + 1/2 + 1/8) = (2.667 + 3) / (0.333 + 0.5 + 0.125) = 5.667 / 0.9583 = 5.913 V. Load current I = V_load / R = 5.913 / 8 = 0.7391 A."
+      },
+      {
+        "text": "1.400 A",
+        "correct": false,
+        "why": "Incorrect formula."
+      },
+      {
+        "text": "0.500 A",
+        "correct": false,
+        "why": "Underestimate."
+      },
+      {
+        "text": "1.000 A",
+        "correct": false,
+        "why": "Calculation error."
+      }
+    ],
+    "accept": [],
+    "pattern": "Solve parallel source circuit: I_load = 0.739 A.",
+    "source": "PHY 202 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-019",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "What is the potential difference across the 8 ohm load resistor in the parallel battery circuit of Fig. 2 (Page 2)?",
+    "options": [
+      {
+        "text": "5.91 V",
+        "correct": true,
+        "why": "V_load = I_load * R_load = 0.7391 A * 8 ohm = 5.913 V."
+      },
+      {
+        "text": "8.00 V",
+        "correct": false,
+        "why": "Internal resistance drops the terminal voltage below E1 = 8 V."
+      },
+      {
+        "text": "7.00 V",
+        "correct": false,
+        "why": "The internal drop reduces voltage to 5.91 V."
+      },
+      {
+        "text": "4.50 V",
+        "correct": false,
+        "why": "Underestimate."
+      }
+    ],
+    "accept": [],
+    "pattern": "V_load = 0.7391 A * 8 ohm = 5.913 V.",
+    "source": "PHY 202 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-020",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "fill",
+    "question": "What physical quantity is conserved according to Kirchhoff's Current Law (KCL)?",
+    "options": [],
+    "accept": [
+      "electric charge",
+      "charge"
+    ],
+    "why": "KCL is the circuit manifestation of the law of conservation of electric charge.",
+    "pattern": "KCL expresses conservation of electric charge.",
+    "source": "PHY 202 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-021",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "Which of the following is a primary reason why Alternating Current (AC) is preferred over Direct Current (DC) for national power transmission?",
+    "options": [
+      {
+        "text": "AC voltage can be easily stepped up to very high voltages with transformers to minimize I^2*R transmission line losses, and then stepped down for safe consumer use",
+        "correct": true,
+        "why": "Transformers operate on mutual induction (requiring alternating magnetic flux), allowing high-voltage low-current transmission over long distances with minimal heat dissipation."
+      },
+      {
+        "text": "AC conductors never experience electrical resistance",
+        "correct": false,
+        "why": "Conductors always have resistance; in fact AC experiences skin effect."
+      },
+      {
+        "text": "AC produces zero magnetic fields around transmission wires",
+        "correct": false,
+        "why": "AC generates continuous alternating electromagnetic fields."
+      },
+      {
+        "text": "AC electricity cannot cause electric shocks",
+        "correct": false,
+        "why": "AC at standard mains frequencies (50/60 Hz) is dangerous and can induce ventricular fibrillation."
+      }
+    ],
+    "accept": [],
+    "pattern": "AC advantage: easy voltage transformation via transformers minimizes transmission line I^2*R losses.",
+    "source": "PHY 202 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-022",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "An alternating voltage with a peak value of V0 = 100 V is connected across an 80 ohm pure resistor. What is the peak current (I0)?",
+    "options": [
+      {
+        "text": "1.25 A",
+        "correct": true,
+        "why": "Peak current I0 = V0 / R = 100 V / 80 ohm = 1.25 A."
+      },
+      {
+        "text": "0.80 A",
+        "correct": false,
+        "why": "80 / 100 = 0.8 A is the reciprocal."
+      },
+      {
+        "text": "1.41 A",
+        "correct": false,
+        "why": "Incorrect calculation."
+      },
+      {
+        "text": "2.50 A",
+        "correct": false,
+        "why": "100 / 40 = 2.5 A."
+      }
+    ],
+    "accept": [],
+    "pattern": "I0 = V0 / R = 100 / 80 = 1.25 A.",
+    "source": "PHY 202 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-023",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "For a sinusoidal voltage with peak value V0 = 100 V, what is its root mean square (RMS) value, Vrms?",
+    "options": [
+      {
+        "text": "70.7 V (100 / sqrt(2))",
+        "correct": true,
+        "why": "Vrms = V0 / sqrt(2) = 100 / 1.4142 = 70.71 V."
+      },
+      {
+        "text": "50.0 V",
+        "correct": false,
+        "why": "50 V is half the peak value, not the RMS value."
+      },
+      {
+        "text": "63.7 V",
+        "correct": false,
+        "why": "63.7 V is the average (mean) value (2*V0 / pi), not the RMS value."
+      },
+      {
+        "text": "141.4 V",
+        "correct": false,
+        "why": "141.4 V is 100 * sqrt(2)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Vrms = V0 / sqrt(2) = 100 / 1.414 = 70.71 V.",
+    "source": "PHY 202 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-024",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "For an AC circuit with peak current I0 = 1.25 A, what is the RMS current (Irms)?",
+    "options": [
+      {
+        "text": "0.884 A",
+        "correct": true,
+        "why": "Irms = I0 / sqrt(2) = 1.25 / 1.4142 = 0.8839 A."
+      },
+      {
+        "text": "1.250 A",
+        "correct": false,
+        "why": "1.250 A is the peak current, not RMS."
+      },
+      {
+        "text": "0.625 A",
+        "correct": false,
+        "why": "0.625 A is half the peak current."
+      },
+      {
+        "text": "1.768 A",
+        "correct": false,
+        "why": "1.25 * sqrt(2) = 1.768 A."
+      }
+    ],
+    "accept": [],
+    "pattern": "Irms = I0 / sqrt(2) = 1.25 / 1.414 = 0.884 A.",
+    "source": "PHY 202 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-025",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "What is the average power dissipated in an 80 ohm resistor connected to an AC voltage with peak value V0 = 100 V?",
+    "options": [
+      {
+        "text": "62.5 W",
+        "correct": true,
+        "why": "P_avg = Vrms * Irms = (V0 / sqrt(2)) * (I0 / sqrt(2)) = (V0 * I0) / 2 = (100 * 1.25) / 2 = 62.5 W (or Vrms^2 / R = 70.71^2 / 80 = 62.5 W)."
+      },
+      {
+        "text": "125.0 W",
+        "correct": false,
+        "why": "125 W is the instantaneous peak power (V0 * I0), not average power."
+      },
+      {
+        "text": "31.25 W",
+        "correct": false,
+        "why": "Half of average power."
+      },
+      {
+        "text": "80.0 W",
+        "correct": false,
+        "why": "Misidentifying resistance as power."
+      }
+    ],
+    "accept": [],
+    "pattern": "P_avg = (V0 * I0) / 2 = Vrms^2 / R = 100^2 / (2 * 80) = 62.5 W.",
+    "source": "PHY 202 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-026",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "In a purely inductive AC circuit, what is the phase relationship between the applied voltage and the resulting current?",
+    "options": [
+      {
+        "text": "The voltage leads the current by pi/2 radians (90 degrees)",
+        "correct": true,
+        "why": "Because v = L*(di/dt), if i = I0*sin(omega*t), then v = omega*L*I0*cos(omega*t) = V0*sin(omega*t + pi/2), so voltage leads current by 90 degrees."
+      },
+      {
+        "text": "The current leads the voltage by pi/2 radians (90 degrees)",
+        "correct": false,
+        "why": "Current leads voltage in a purely capacitive circuit, not inductive."
+      },
+      {
+        "text": "Voltage and current are completely in phase (phase angle = 0)",
+        "correct": false,
+        "why": "Voltage and current are in phase in a pure resistor."
+      },
+      {
+        "text": "Voltage and current are in antiphase (180 degrees out of phase)",
+        "correct": false,
+        "why": "The phase shift in a pure inductor is 90 degrees."
+      }
+    ],
+    "accept": [],
+    "pattern": "Mnemonic CIVIL: In an Inductor (L), Voltage (V) leads Current (I) by 90 degrees (pi/2).",
+    "source": "PHY 202 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-027",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "What is the formula for the inductive reactance (XL) of a pure inductor of inductance L connected to an AC source of frequency f?",
+    "options": [
+      {
+        "text": "XL = omega * L = 2 * pi * f * L",
+        "correct": true,
+        "why": "Inductive reactance is directly proportional to angular frequency (omega) and inductance (L): XL = 2*pi*f*L, measured in ohms."
+      },
+      {
+        "text": "XL = 1 / (2 * pi * f * L)",
+        "correct": false,
+        "why": "This is capacitive reactance form with L instead of C."
+      },
+      {
+        "text": "XL = 2 * pi * f / L",
+        "correct": false,
+        "why": "Inductance belongs in the numerator."
+      },
+      {
+        "text": "XL = sqrt(2 * pi * f * L)",
+        "correct": false,
+        "why": "Reactance is linear with frequency."
+      }
+    ],
+    "accept": [],
+    "pattern": "Inductive reactance: XL = omega * L = 2 * pi * f * L.",
+    "source": "PHY 202 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-028",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "What is the average power consumed by an ideal pure inductor over a complete AC cycle?",
+    "options": [
+      {
+        "text": "Zero watts",
+        "correct": true,
+        "why": "P_avg = Vrms * Irms * cos(phi). For a pure inductor, phi = 90 degrees, and cos(90°) = 0; energy stored in the magnetic field during one quarter-cycle is returned in the next."
+      },
+      {
+        "text": "Vrms * Irms",
+        "correct": false,
+        "why": "This is apparent power (S), not real average active power (P = 0)."
+      },
+      {
+        "text": "0.5 * L * Irms^2",
+        "correct": false,
+        "why": "This is magnetic energy stored at peak, not power consumed."
+      },
+      {
+        "text": "Infinite watts",
+        "correct": false,
+        "why": "Inductors do not dissipate continuous power."
+      }
+    ],
+    "accept": [],
+    "pattern": "Power factor cos(90°) = 0, so average power in an ideal pure inductor is zero.",
+    "source": "PHY 202 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-029",
+    "topic": "alternating current and ac circuits",
+    "type": "fill",
+    "question": "By how many degrees (or radians) does the voltage lead the current in a purely inductive AC circuit?",
+    "options": [],
+    "accept": [
+      "90",
+      "90 degrees",
+      "90°",
+      "pi/2",
+      "π/2",
+      "pi/2 radians"
+    ],
+    "why": "In a pure inductor, the voltage leads the current by exactly 90 degrees (pi/2 radians).",
+    "pattern": "In an ideal inductor, voltage leads current by 90 degrees (pi/2 rad).",
+    "source": "PHY 202 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-030",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "In a series RLC circuit with impedance Z = sqrt(R^2 + (XL - XC)^2), what is the condition required for electrical resonance to occur?",
+    "options": [
+      {
+        "text": "Inductive reactance equals capacitive reactance (XL = XC)",
+        "correct": true,
+        "why": "At resonance, XL = XC, canceling the reactive component (XL - XC = 0) and leaving purely resistive impedance Z = R."
+      },
+      {
+        "text": "Resistance equals inductive reactance (R = XL)",
+        "correct": false,
+        "why": "Resonance depends on cancellation of reactances, not equality with resistance."
+      },
+      {
+        "text": "Total impedance equals zero (Z = 0)",
+        "correct": false,
+        "why": "Impedance reaches its minimum possible value Z = R, not zero (unless R = 0)."
+      },
+      {
+        "text": "Capacitive reactance equals zero (XC = 0)",
+        "correct": false,
+        "why": "XC cannot be zero at finite frequency."
+      }
+    ],
+    "accept": [],
+    "pattern": "Series resonance condition: XL = XC.",
+    "source": "PHY 202 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-031",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "What is the expression for the resonance frequency (f0) of a series RLC circuit?",
+    "options": [
+      {
+        "text": "f0 = 1 / (2 * pi * sqrt(L * C))",
+        "correct": true,
+        "why": "From omega_0 * L = 1 / (omega_0 * C), omega_0^2 = 1 / (L * C) => omega_0 = 1 / sqrt(LC). Since omega_0 = 2*pi*f0, f0 = 1 / (2*pi*sqrt(LC))."
+      },
+      {
+        "text": "f0 = 2 * pi * sqrt(L * C)",
+        "correct": false,
+        "why": "This is the reciprocal."
+      },
+      {
+        "text": "f0 = sqrt(L / C) / (2 * pi)",
+        "correct": false,
+        "why": "sqrt(L/C) has units of impedance, not frequency."
+      },
+      {
+        "text": "f0 = 1 / (2 * pi * L * C)",
+        "correct": false,
+        "why": "The square root is missing."
+      }
+    ],
+    "accept": [],
+    "pattern": "Resonance frequency: f0 = 1 / (2*pi*sqrt(L*C)).",
+    "source": "PHY 202 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-032",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "At resonance in a series RLC circuit, which of the following statements is TRUE?",
+    "options": [
+      {
+        "text": "The circuit impedance is at its minimum value (Z = R) and the current is at its maximum",
+        "correct": true,
+        "why": "Because reactive terms cancel, Z = R (minimum), and current I0 = V0 / R is maximized."
+      },
+      {
+        "text": "The circuit impedance is at its maximum value and current is zero",
+        "correct": false,
+        "why": "This describes parallel resonance, not series resonance."
+      },
+      {
+        "text": "The power factor is zero",
+        "correct": false,
+        "why": "The power factor cos(phi) = R / Z = R / R = 1 (unity)."
+      },
+      {
+        "text": "The voltage across the inductor is always zero",
+        "correct": false,
+        "why": "The voltage across L is non-zero (VL = I * XL) but is equal and opposite to VC."
+      }
+    ],
+    "accept": [],
+    "pattern": "At series resonance: Z is minimum (Z = R), current is maximum, power factor = 1.",
+    "source": "PHY 202 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-033",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "What is an electrical transformer?",
+    "options": [
+      {
+        "text": "A static electromagnetic device that transfers alternating electrical energy between circuits through mutual induction, stepping voltage up or down while maintaining frequency constant",
+        "correct": true,
+        "why": "Transformers step AC voltage up or down via magnetic flux linkage without changing signal frequency."
+      },
+      {
+        "text": "A rotating machine that converts electrical energy into mechanical work",
+        "correct": false,
+        "why": "This is an electric motor."
+      },
+      {
+        "text": "A semiconductor device that converts DC into AC",
+        "correct": false,
+        "why": "This is an inverter."
+      },
+      {
+        "text": "A chemical cell that stores electrical energy as chemical energy",
+        "correct": false,
+        "why": "This is an accumulator / rechargeable battery."
+      }
+    ],
+    "accept": [],
+    "pattern": "Transformer: static device transferring AC energy between circuits via mutual induction at constant frequency.",
+    "source": "PHY 202 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-034",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "What is the relationship between primary voltage (Vp), secondary voltage (Vs), primary turns (Np), and secondary turns (Ns) in an ideal transformer?",
+    "options": [
+      {
+        "text": "Vs / Vp = Ns / Np",
+        "correct": true,
+        "why": "Induced EMF per turn is equal in both windings: Vs / Ns = Vp / Np => Vs / Vp = Ns / Np."
+      },
+      {
+        "text": "Vs / Vp = Np / Ns",
+        "correct": false,
+        "why": "Voltage ratio is directly proportional to turns ratio, not inverse."
+      },
+      {
+        "text": "Vs * Vp = Ns * Np",
+        "correct": false,
+        "why": "Incorrect algebraic relationship."
+      },
+      {
+        "text": "Vs / Vp = (Ns / Np)^2",
+        "correct": false,
+        "why": "Impedance ratio depends on the square of turns ratio, not voltage ratio."
+      }
+    ],
+    "accept": [],
+    "pattern": "Transformer voltage ratio: Vs / Vp = Ns / Np.",
+    "source": "PHY 202 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-035",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "In an ideal step-down transformer where the secondary voltage is lower than the primary voltage (Vs < Vp), how does the secondary current (Is) compare to the primary current (Ip)?",
+    "options": [
+      {
+        "text": "Is > Ip (secondary current is greater than primary current)",
+        "correct": true,
+        "why": "In an ideal transformer, input power equals output power (Vp * Ip = Vs * Is). If voltage steps down, current steps up proportionally."
+      },
+      {
+        "text": "Is < Ip",
+        "correct": false,
+        "why": "Conservation of energy requires current to increase when voltage decreases."
+      },
+      {
+        "text": "Is = Ip",
+        "correct": false,
+        "why": "Currents are equal only if turns ratio is 1:1."
+      },
+      {
+        "text": "Is is always zero",
+        "correct": false,
+        "why": "Secondary current flows when a load is connected."
+      }
+    ],
+    "accept": [],
+    "pattern": "Power conservation in ideal transformer: Vp * Ip = Vs * Is (stepping down voltage steps up current).",
+    "source": "PHY 202 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-036",
+    "topic": "rlc resonance and transformers",
+    "type": "fill",
+    "question": "What is the value of the power factor (cos phi) in a series RLC circuit operating at its resonant frequency?",
+    "options": [],
+    "accept": [
+      "1",
+      "1.0",
+      "unity"
+    ],
+    "why": "At resonance, the phase angle phi = 0, so cos(0) = 1 (unity power factor).",
+    "pattern": "At resonance, power factor is unity (1.0).",
+    "source": "PHY 202 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-037",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What is an intrinsic semiconductor?",
+    "options": [
+      {
+        "text": "A pure, undoped crystalline semiconductor material (such as pure silicon or germanium) with equal concentrations of electrons and holes",
+        "correct": true,
+        "why": "Intrinsic semiconductors contain no significant dopant impurity atoms; thermal generation produces electron-hole pairs in equal numbers."
+      },
+      {
+        "text": "A semiconductor heavily doped with pentavalent phosphorus atoms",
+        "correct": false,
+        "why": "This is an extrinsic n-type semiconductor."
+      },
+      {
+        "text": "A material with zero energy band gap that conducts like copper",
+        "correct": false,
+        "why": "This is a conductor/metal."
+      },
+      {
+        "text": "An insulator with a band gap exceeding 10 eV",
+        "correct": false,
+        "why": "Semiconductors typically have band gaps around 1 eV."
+      }
+    ],
+    "accept": [],
+    "pattern": "Intrinsic semiconductor = pure, undoped semiconductor where n = p.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-038",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "How does the electrical resistance of an intrinsic semiconductor change as its temperature increases?",
+    "options": [
+      {
+        "text": "It decreases (negative temperature coefficient of resistance)",
+        "correct": true,
+        "why": "Higher temperatures thermally excite more electrons across the band gap into the conduction band, exponentially increasing carrier density and decreasing resistance."
+      },
+      {
+        "text": "It increases (positive temperature coefficient of resistance)",
+        "correct": false,
+        "why": "Metals have positive temperature coefficients; semiconductors have negative temperature coefficients."
+      },
+      {
+        "text": "It remains completely constant",
+        "correct": false,
+        "why": "Carrier concentration is strongly temperature dependent."
+      },
+      {
+        "text": "It drops abruptly to zero at 100 °C",
+        "correct": false,
+        "why": "Superconductivity occurs near absolute zero in special materials, not standard semiconductors."
+      }
+    ],
+    "accept": [],
+    "pattern": "Semiconductors have a negative temperature coefficient: temperature rises -> resistance drops.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-039",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What type of extrinsic semiconductor is produced when pure silicon (Group 14) is doped with pentavalent impurity atoms like phosphorus or arsenic (Group 15)?",
+    "options": [
+      {
+        "text": "n-type semiconductor (electrons are majority carriers)",
+        "correct": true,
+        "why": "Pentavalent atoms donate extra valence electrons that occupy states just below the conduction band, making electrons the majority carriers."
+      },
+      {
+        "text": "p-type semiconductor (holes are majority carriers)",
+        "correct": false,
+        "why": "p-type is produced by trivalent dopants like boron."
+      },
+      {
+        "text": "Intrinsic semiconductor",
+        "correct": false,
+        "why": "Doped semiconductors are extrinsic."
+      },
+      {
+        "text": "Superconductor",
+        "correct": false,
+        "why": "Doping creates extrinsic semiconductors."
+      }
+    ],
+    "accept": [],
+    "pattern": "Group 14 doped with Group 15 (pentavalent) = n-type (electrons majority).",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-040",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What type of extrinsic semiconductor is formed when pure silicon is doped with trivalent impurity atoms such as boron or indium (Group 13)?",
+    "options": [
+      {
+        "text": "p-type semiconductor (holes are majority carriers)",
+        "correct": true,
+        "why": "Trivalent atoms have three valence electrons, creating electron deficiencies (holes) in the covalent lattice that act as positive majority carriers."
+      },
+      {
+        "text": "n-type semiconductor",
+        "correct": false,
+        "why": "Trivalent dopants create p-type, not n-type."
+      },
+      {
+        "text": "Metallic conductor",
+        "correct": false,
+        "why": "It remains a semiconductor."
+      },
+      {
+        "text": "Insulator",
+        "correct": false,
+        "why": "Doping dramatically increases conductivity."
+      }
+    ],
+    "accept": [],
+    "pattern": "Group 14 doped with Group 13 (trivalent) = p-type (holes majority).",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-041",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What happens to the depletion region of a p-n junction diode under forward bias (positive terminal connected to p-side, negative to n-side)?",
+    "options": [
+      {
+        "text": "The depletion region narrows, reducing the barrier potential and allowing a large forward current to flow",
+        "correct": true,
+        "why": "Forward bias opposes the internal built-in potential, pushing majority carriers toward the junction and reducing depletion layer width."
+      },
+      {
+        "text": "The depletion region widens, preventing all current flow",
+        "correct": false,
+        "why": "This describes reverse bias."
+      },
+      {
+        "text": "The depletion region remains completely unchanged",
+        "correct": false,
+        "why": "Applied bias alters the electric field across the space-charge layer."
+      },
+      {
+        "text": "The diode undergoes immediate physical destruction",
+        "correct": false,
+        "why": "Diodes are designed for normal forward conduction above the threshold voltage."
+      }
+    ],
+    "accept": [],
+    "pattern": "Forward bias: depletion layer narrows -> conduction occurs. Reverse bias: depletion layer widens -> block current.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-042",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "Which specially fabricated diode is designed to operate continuously in its reverse breakdown region without being damaged, making it ideal for voltage regulation?",
+    "options": [
+      {
+        "text": "Zener diode",
+        "correct": true,
+        "why": "Zener diodes have sharp, stable reverse breakdown voltages (Vz) that maintain a constant voltage across their terminals despite large changes in reverse current."
+      },
+      {
+        "text": "Light Emitting Diode (LED)",
+        "correct": false,
+        "why": "LEDs operate in forward bias to emit light."
+      },
+      {
+        "text": "Photodiode",
+        "correct": false,
+        "why": "Photodiodes detect light under reverse bias, but not for voltage regulation."
+      },
+      {
+        "text": "Tunnel diode",
+        "correct": false,
+        "why": "Tunnel diodes exhibit negative resistance in forward bias for high-frequency switching."
+      }
+    ],
+    "accept": [],
+    "pattern": "Voltage regulation in reverse breakdown = Zener diode.",
+    "source": "PHY 202 Exam 2025/2026 Q4(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-043",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What is the primary function of a diode in a rectifier circuit?",
+    "options": [
+      {
+        "text": "To convert alternating current (AC) into unidirectional direct current (DC)",
+        "correct": true,
+        "why": "Because a diode conducts easily in the forward direction and blocks current in the reverse direction, it permits current to flow in only one direction (rectification)."
+      },
+      {
+        "text": "To amplify small AC audio signals",
+        "correct": false,
+        "why": "Amplification requires three-terminal active devices like transistors or op-amps."
+      },
+      {
+        "text": "To step up the AC voltage",
+        "correct": false,
+        "why": "Stepping up AC voltage is the function of a transformer."
+      },
+      {
+        "text": "To store electrical charge indefinitely",
+        "correct": false,
+        "why": "Charge storage is the function of a capacitor or battery."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diode rectification converts AC into pulsating DC.",
+    "source": "PHY 202 Exam 2025/2026 Q4(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-044",
+    "topic": "semiconductors and diodes",
+    "type": "fill",
+    "question": "What term describes the intentional addition of controlled impurities to an intrinsic semiconductor to alter its electrical conductivity?",
+    "options": [],
+    "accept": [
+      "doping"
+    ],
+    "why": "Doping is the process of adding small amounts of impurity atoms (e.g. B, P) to intrinsic semiconductors.",
+    "pattern": "Adding impurities to a semiconductor is called doping.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-045",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "If an electricity cable of length 280 m (twice 140 m) is constructed with the same 60 mm^2 steel core (rho = 9.0 x 10^-8 ohm·m), what is its resistance?",
+    "options": [
+      {
+        "text": "0.420 ohm",
+        "correct": true,
+        "why": "Resistance is directly proportional to length. Doubling the length from 140 m to 280 m doubles the resistance from 0.210 ohm to 0.420 ohm."
+      },
+      {
+        "text": "0.210 ohm",
+        "correct": false,
+        "why": "This is the resistance for 140 m."
+      },
+      {
+        "text": "0.105 ohm",
+        "correct": false,
+        "why": "This would be for half the length (70 m)."
+      },
+      {
+        "text": "0.840 ohm",
+        "correct": false,
+        "why": "This would be four times the resistance."
+      }
+    ],
+    "accept": [],
+    "pattern": "R proportional to l: 280 m gives 2 * 0.210 = 0.420 ohm.",
+    "source": "PHY 202 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-046",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "A potential divider has a 24 V DC source connected across R1 = 10 kohm and R2 = 10 kohm in series. What is the actual unloaded voltage across R2?",
+    "options": [
+      {
+        "text": "12.0 V",
+        "correct": true,
+        "why": "V2 = 24 * (10 / (10 + 10)) = 24 * 0.5 = 12.0 V."
+      },
+      {
+        "text": "24.0 V",
+        "correct": false,
+        "why": "24 V is the total source voltage."
+      },
+      {
+        "text": "6.0 V",
+        "correct": false,
+        "why": "Resistors are equal, so voltage splits equally in half."
+      },
+      {
+        "text": "10.0 V",
+        "correct": false,
+        "why": "Voltage divides proportionally to resistance."
+      }
+    ],
+    "accept": [],
+    "pattern": "Equal series resistors split voltage equally: 24 V / 2 = 12.0 V.",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-047",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "An ideal ammeter should have an internal resistance of:",
+    "options": [
+      {
+        "text": "Zero ohms",
+        "correct": true,
+        "why": "An ammeter is connected in series; zero resistance ensures it introduces zero voltage drop and does not alter the circuit current."
+      },
+      {
+        "text": "Infinity",
+        "correct": false,
+        "why": "Infinite resistance is required for an ideal voltmeter, not an ammeter."
+      },
+      {
+        "text": "1000 ohms",
+        "correct": false,
+        "why": "Non-zero resistance reduces circuit current."
+      },
+      {
+        "text": "1 ohm",
+        "correct": false,
+        "why": "Ideal ammeter resistance must be strictly zero."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ideal ammeter resistance = 0; Ideal voltmeter resistance = infinity.",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-048",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "Connecting a real voltmeter with finite resistance across a component always causes the measured voltage to be:",
+    "options": [
+      {
+        "text": "Lower than the true open-circuit voltage (loading effect)",
+        "correct": true,
+        "why": "The voltmeter places a parallel path across the component, lowering the effective resistance of that branch and reducing the voltage across it."
+      },
+      {
+        "text": "Higher than the true open-circuit voltage",
+        "correct": false,
+        "why": "Parallel resistance is always lower than either component alone, so voltage decreases."
+      },
+      {
+        "text": "Exactly equal to the true open-circuit voltage",
+        "correct": false,
+        "why": "Only an ideal voltmeter with infinite resistance reads the exact unloaded voltage."
+      },
+      {
+        "text": "Zero volts under all conditions",
+        "correct": false,
+        "why": "A voltmeter reads a non-zero voltage determined by its internal divider ratio."
+      }
+    ],
+    "accept": [],
+    "pattern": "Voltmeter loading effect: measured voltage is always less than true unloaded voltage.",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-049",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "Three currents enter a junction: I1 = 2.5 A, I2 = 4.0 A, and I3 = 1.5 A. If only one current (I4) leaves the junction, what is the magnitude of I4?",
+    "options": [
+      {
+        "text": "8.0 A",
+        "correct": true,
+        "why": "By KCL: sum I_entering = sum I_leaving => 2.5 + 4.0 + 1.5 = I4 => I4 = 8.0 A."
+      },
+      {
+        "text": "5.0 A",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "0.0 A",
+        "correct": false,
+        "why": "Current must leave the node to satisfy charge conservation."
+      },
+      {
+        "text": "2.0 A",
+        "correct": false,
+        "why": "Incorrect subtraction."
+      }
+    ],
+    "accept": [],
+    "pattern": "KCL: sum I_in = sum I_out: 2.5 + 4.0 + 1.5 = 8.0 A.",
+    "source": "PHY 202 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-050",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "In nodal analysis, one node in the circuit is chosen as the reference node and assigned an arbitrary electric potential of:",
+    "options": [
+      {
+        "text": "0 V (ground potential)",
+        "correct": true,
+        "why": "Setting the reference or datum node to 0 V simplifies all node voltage equations to potential differences relative to ground."
+      },
+      {
+        "text": "1 V",
+        "correct": false,
+        "why": "The standard reference datum is 0 V."
+      },
+      {
+        "text": "Infinity",
+        "correct": false,
+        "why": "Infinite reference potential is unphysical."
+      },
+      {
+        "text": "-12 V",
+        "correct": false,
+        "why": "Zero volts is the universal convention."
+      }
+    ],
+    "accept": [],
+    "pattern": "In nodal analysis, the datum (reference) node potential is defined as 0 V.",
+    "source": "PHY 202 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-051",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "An AC voltage source has a peak value of V0 = 200 V connected to a 50 ohm resistor. What is the peak current I0?",
+    "options": [
+      {
+        "text": "4.0 A",
+        "correct": true,
+        "why": "I0 = V0 / R = 200 V / 50 ohm = 4.0 A."
+      },
+      {
+        "text": "2.0 A",
+        "correct": false,
+        "why": "200 / 100 = 2.0 A."
+      },
+      {
+        "text": "10.0 A",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "2.83 A",
+        "correct": false,
+        "why": "2.83 A is the RMS current (4.0 / sqrt(2)), not the peak current."
+      }
+    ],
+    "accept": [],
+    "pattern": "I0 = 200 / 50 = 4.0 A.",
+    "source": "PHY 202 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-052",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "What is the inductive reactance of a 0.20 H pure inductor connected to a 50 Hz AC supply? (Use pi = 3.142)",
+    "options": [
+      {
+        "text": "62.84 ohms",
+        "correct": true,
+        "why": "XL = 2 * pi * f * L = 2 * 3.142 * 50 * 0.20 = 314.2 * 0.20 = 62.84 ohms."
+      },
+      {
+        "text": "31.42 ohms",
+        "correct": false,
+        "why": "Divided by 2."
+      },
+      {
+        "text": "125.68 ohms",
+        "correct": false,
+        "why": "Multiplied by 2."
+      },
+      {
+        "text": "10.00 ohms",
+        "correct": false,
+        "why": "Incorrect formula."
+      }
+    ],
+    "accept": [],
+    "pattern": "XL = 2 * pi * f * L = 2 * 3.142 * 50 * 0.20 = 62.84 ohms.",
+    "source": "PHY 202 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-053",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "In a purely capacitive AC circuit, what is the phase relationship between the current and the voltage?",
+    "options": [
+      {
+        "text": "The current leads the voltage by pi/2 radians (90 degrees)",
+        "correct": true,
+        "why": "In a capacitor, i = C*(dv/dt). For sinusoidal excitation, current reaches its maximum a quarter-cycle before voltage, leading voltage by 90 degrees."
+      },
+      {
+        "text": "The voltage leads the current by pi/2 radians (90 degrees)",
+        "correct": false,
+        "why": "Voltage leads current in an inductor, not a capacitor."
+      },
+      {
+        "text": "Current and voltage are in phase",
+        "correct": false,
+        "why": "Current and voltage are in phase only in a resistor."
+      },
+      {
+        "text": "Current leads voltage by pi radians (180 degrees)",
+        "correct": false,
+        "why": "The lead is 90 degrees (pi/2), not 180 degrees."
+      }
+    ],
+    "accept": [],
+    "pattern": "In a capacitor, Current (I) leads Voltage (V) by 90 degrees (CIVIL rule).",
+    "source": "PHY 202 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-054",
+    "topic": "alternating current and ac circuits",
+    "type": "mcq",
+    "question": "What is the capacitive reactance (XC) formula for a capacitor of capacitance C operating at frequency f?",
+    "options": [
+      {
+        "text": "XC = 1 / (2 * pi * f * C)",
+        "correct": true,
+        "why": "Capacitive reactance is inversely proportional to frequency and capacitance: XC = 1 / (omega * C) = 1 / (2*pi*f*C)."
+      },
+      {
+        "text": "XC = 2 * pi * f * C",
+        "correct": false,
+        "why": "This is capacitive susceptance, not reactance."
+      },
+      {
+        "text": "XC = 2 * pi * f / C",
+        "correct": false,
+        "why": "Frequency belongs in the denominator."
+      },
+      {
+        "text": "XC = C / (2 * pi * f)",
+        "correct": false,
+        "why": "Capacitance belongs in the denominator."
+      }
+    ],
+    "accept": [],
+    "pattern": "Capacitive reactance: XC = 1 / (2*pi*f*C).",
+    "source": "PHY 202 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-055",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "A step-down transformer has 1000 primary turns and 100 secondary turns. If the primary voltage is 240 V AC, what is the secondary voltage?",
+    "options": [
+      {
+        "text": "24.0 V",
+        "correct": true,
+        "why": "Vs = Vp * (Ns / Np) = 240 * (100 / 1000) = 240 * 0.1 = 24.0 V."
+      },
+      {
+        "text": "2400.0 V",
+        "correct": false,
+        "why": "This would be a step-up transformer."
+      },
+      {
+        "text": "12.0 V",
+        "correct": false,
+        "why": "Turns ratio is 10:1, so voltage is 240/10 = 24 V."
+      },
+      {
+        "text": "48.0 V",
+        "correct": false,
+        "why": "Calculation error."
+      }
+    ],
+    "accept": [],
+    "pattern": "Vs = Vp * (Ns / Np) = 240 * (100 / 1000) = 24.0 V.",
+    "source": "PHY 202 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-056",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "Why cannot a standard transformer be used to step up a constant DC voltage from a 12 V car battery?",
+    "options": [
+      {
+        "text": "Transformers rely on Faraday's law of electromagnetic induction (dPhi/dt), which requires a changing magnetic flux; constant DC produces zero flux change",
+        "correct": true,
+        "why": "With steady DC, dPhi/dt = 0, so no EMF is induced in the secondary winding, and the primary acts as a near-short circuit that overheats."
+      },
+      {
+        "text": "DC voltage is too high for transformer copper wires",
+        "correct": false,
+        "why": "12 V is low voltage."
+      },
+      {
+        "text": "The primary turns would physically unwind",
+        "correct": false,
+        "why": "The coils remain physically intact."
+      },
+      {
+        "text": "DC electrons are larger than AC electrons",
+        "correct": false,
+        "why": "Electrons are identical fundamental particles."
+      }
+    ],
+    "accept": [],
+    "pattern": "Transformers require time-varying flux (dPhi/dt != 0) and cannot operate on steady DC.",
+    "source": "PHY 202 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-057",
+    "topic": "rlc resonance and transformers",
+    "type": "mcq",
+    "question": "Which type of transformer has a single continuous tapped winding shared by both primary and secondary circuits?",
+    "options": [
+      {
+        "text": "Autotransformer",
+        "correct": true,
+        "why": "An autotransformer uses a single tapped winding for both primary and secondary, offering smaller size and lower cost, but no electrical isolation."
+      },
+      {
+        "text": "Isolation transformer",
+        "correct": false,
+        "why": "Isolation transformers have electrically separated primary and secondary windings."
+      },
+      {
+        "text": "Current transformer",
+        "correct": false,
+        "why": "Current transformers are instrument transformers with separate windings."
+      },
+      {
+        "text": "Three-phase transformer",
+        "correct": false,
+        "why": "Three-phase refers to the number of phases, not single-winding construction."
+      }
+    ],
+    "accept": [],
+    "pattern": "A transformer with a single shared tapped winding is an autotransformer.",
+    "source": "PHY 202 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-058",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What is the net electrical charge of an isolated n-type extrinsic semiconductor crystal at room temperature?",
+    "options": [
+      {
+        "text": "Zero (it is electrically neutral)",
+        "correct": true,
+        "why": "The crystal is completely neutral because the positive charge of the donor nuclei (P+) exactly balances the negative charge of the donated free conduction electrons."
+      },
+      {
+        "text": "Negative",
+        "correct": false,
+        "why": "Although conduction electrons are majority negative carriers, donor atoms provide equal positive nuclear charge."
+      },
+      {
+        "text": "Positive",
+        "correct": false,
+        "why": "The crystal is overall neutral."
+      },
+      {
+        "text": "It depends on the applied voltage",
+        "correct": false,
+        "why": "An isolated crystal is neutral regardless of state."
+      }
+    ],
+    "accept": [],
+    "pattern": "Extrinsic semiconductors (both n-type and p-type) are completely electrically neutral overall.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-059",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What semiconductor optoelectronic device emits visible or infrared light when operated in forward bias due to electron-hole radiative recombination?",
+    "options": [
+      {
+        "text": "Light Emitting Diode (LED)",
+        "correct": true,
+        "why": "In forward bias, injected minority carriers recombine with majority carriers, releasing energy as photons of frequency f = E_g / h."
+      },
+      {
+        "text": "Photodiode",
+        "correct": false,
+        "why": "A photodiode absorbs light to generate current in reverse bias."
+      },
+      {
+        "text": "Zener diode",
+        "correct": false,
+        "why": "A Zener diode is used for voltage regulation."
+      },
+      {
+        "text": "Schottky diode",
+        "correct": false,
+        "why": "A Schottky diode is used for fast switching."
+      }
+    ],
+    "accept": [],
+    "pattern": "Forward-biased radiative recombination = Light Emitting Diode (LED).",
+    "source": "PHY 202 Exam 2025/2026 Q4(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-060",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "An ideal voltmeter has zero internal resistance.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "An ideal voltmeter must have infinite internal resistance so it draws no current from the circuit being measured."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "An ideal voltmeter has infinite internal resistance; an ideal ammeter has zero internal resistance."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ideal voltmeter resistance = infinity (not zero).",
+    "source": "PHY 202 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "PHY202-061",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "In a series RLC circuit at resonance, the total impedance is purely resistive and equal to R.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Because XL = XC at resonance, the reactive term (XL - XC)^2 = 0, leaving Z = sqrt(R^2) = R."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "Impedance is indeed purely resistive (Z = R) at resonance."
+      }
+    ],
+    "accept": [],
+    "pattern": "At resonance: XL = XC, so Z = R (purely resistive).",
+    "source": "PHY 202 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-062",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "A Zener diode is designed to operate primarily in forward bias when used as a voltage regulator.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "A Zener diode regulates voltage by operating in its reverse breakdown region, not forward bias."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Zener diodes operate in reverse breakdown for voltage stabilization."
+      }
+    ],
+    "accept": [],
+    "pattern": "Zener diode regulates voltage in REVERSE breakdown.",
+    "source": "PHY 202 Exam 2025/2026 Q4(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-063",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "In an intrinsic semiconductor, the concentration of free electrons in the conduction band is equal to the concentration of holes in the valence band.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Thermal excitation creates electron-hole pairs, so n_i = p_i in an intrinsic semiconductor."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "By definition, electron and hole concentrations are equal in pure intrinsic semiconductors."
+      }
+    ],
+    "accept": [],
+    "pattern": "In an intrinsic semiconductor, n = p = n_i.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-064",
+    "topic": "semiconductors and diodes",
+    "type": "fill",
+    "question": "What circuit device converts alternating current (AC) into direct current (DC) by utilizing diodes?",
+    "options": [],
+    "accept": [
+      "rectifier",
+      "diode rectifier"
+    ],
+    "why": "A rectifier circuit uses diodes to convert bidirectional AC into unidirectional DC.",
+    "pattern": "An AC to DC conversion circuit is a rectifier.",
+    "source": "PHY 202 Exam 2025/2026 Q4(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-065",
+    "topic": "rlc resonance and transformers",
+    "type": "fill",
+    "question": "What type of transformer has more turns on its secondary winding than on its primary winding (Ns > Np), producing a higher output voltage?",
+    "options": [],
+    "accept": [
+      "step-up transformer",
+      "step up transformer",
+      "step-up"
+    ],
+    "why": "When Ns > Np, Vs > Vp, which defines a step-up transformer.",
+    "pattern": "Ns > Np is a step-up transformer.",
+    "source": "PHY 202 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "PHY202-066",
+    "topic": "dc circuits and resistance",
+    "type": "mcq",
+    "question": "In the circuit of Fig. 2 (Page 1), what is the current i3 flowing from the 6 V branch through the 4 ohm resistor toward Node A (VA = 3.429 V)?",
+    "options": [
+      {
+        "text": "0.643 A (9/14 A)",
+        "correct": true,
+        "why": "i3 = (6 - VA) / 4 = (6 - 3.4286) / 4 = 2.5714 / 4 = 0.6429 A flowing into Node A."
+      },
+      {
+        "text": "1.500 A",
+        "correct": false,
+        "why": "6 / 4 = 1.5 A, ignoring VA."
+      },
+      {
+        "text": "0.321 A",
+        "correct": false,
+        "why": "Divided by 8 instead of 4."
+      },
+      {
+        "text": "1.000 A",
+        "correct": false,
+        "why": "Incorrect subtraction."
+      }
+    ],
+    "accept": [],
+    "pattern": "i3 = (6 - 3.429) / 4 = 0.643 A.",
+    "source": "PHY 202 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-067",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "In Fig. 2 (Page 2), what is the current I1 supplied by battery branch A (E1 = 8 V, r1 = 3 ohm) when connected to the 8 ohm load resistor (V_load = 5.913 V)?",
+    "options": [
+      {
+        "text": "0.696 A (16/23 A)",
+        "correct": true,
+        "why": "I1 = (E1 - V_load) / r1 = (8 - 5.913) / 3 = 2.087 / 3 = 0.6957 A."
+      },
+      {
+        "text": "2.667 A",
+        "correct": false,
+        "why": "8 / 3 = 2.667 A is the short-circuit current, ignoring the load."
+      },
+      {
+        "text": "1.000 A",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "0.043 A",
+        "correct": false,
+        "why": "0.043 A is the current I2 from the second battery branch."
+      }
+    ],
+    "accept": [],
+    "pattern": "I1 = (E1 - V_load) / r1 = (8 - 5.913) / 3 = 0.696 A.",
+    "source": "PHY 202 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-068",
+    "topic": "kirchhoff's laws and network analysis",
+    "type": "mcq",
+    "question": "In Fig. 2 (Page 2), what is the current I2 supplied by battery branch B (E2 = 6 V, r2 = 2 ohm) connected to the 8 ohm load resistor (V_load = 5.913 V)?",
+    "options": [
+      {
+        "text": "0.043 A (1/23 A)",
+        "correct": true,
+        "why": "I2 = (E2 - V_load) / r2 = (6 - 5.913) / 2 = 0.087 / 2 = 0.0435 A."
+      },
+      {
+        "text": "3.000 A",
+        "correct": false,
+        "why": "6 / 2 = 3 A is the short-circuit current without load."
+      },
+      {
+        "text": "0.696 A",
+        "correct": false,
+        "why": "0.696 A is current I1 from the 8 V battery."
+      },
+      {
+        "text": "0.250 A",
+        "correct": false,
+        "why": "Calculation error."
+      }
+    ],
+    "accept": [],
+    "pattern": "I2 = (E2 - V_load) / r2 = (6 - 5.913) / 2 = 0.0435 A.",
+    "source": "PHY 202 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "PHY202-069",
+    "topic": "semiconductors and diodes",
+    "type": "mcq",
+    "question": "What is the typical barrier potential of a silicon p-n junction diode at room temperature?",
+    "options": [
+      {
+        "text": "Approximately 0.7 V",
+        "correct": true,
+        "why": "Silicon p-n junctions have a knee (built-in) potential of ~0.7 V, compared to ~0.3 V for germanium."
+      },
+      {
+        "text": "Approximately 0.3 V",
+        "correct": false,
+        "why": "0.3 V is typical for germanium diodes, not silicon."
+      },
+      {
+        "text": "Approximately 5.0 V",
+        "correct": false,
+        "why": "5 V is typical of logic power supplies, not diode forward drops."
+      },
+      {
+        "text": "Approximately 12.0 V",
+        "correct": false,
+        "why": "12 V is far higher than silicon's forward threshold."
+      }
+    ],
+    "accept": [],
+    "pattern": "Forward barrier potential: Silicon ~ 0.7 V; Germanium ~ 0.3 V.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  },
+  {
+    "id": "PHY202-070",
+    "topic": "semiconductors and diodes",
+    "type": "fill",
+    "question": "In what direction does electric current predominantly flow through a p-n junction diode: forward bias or reverse bias?",
+    "options": [],
+    "accept": [
+      "forward bias",
+      "forward"
+    ],
+    "why": "Diodes conduct heavily in forward bias and block current in reverse bias.",
+    "pattern": "Diodes conduct under forward bias.",
+    "source": "PHY 202 Exam 2025/2026 Q6",
+    "check": true
+  }
+]
