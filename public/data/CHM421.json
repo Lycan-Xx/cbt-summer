@@ -1,0 +1,2967 @@
+[
+  {
+    "id": "CHM421-001",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the systematic Hantzsch-Widman name for imidazole?",
+    "options": [
+      {
+        "text": "1,3-Diazole",
+        "correct": true,
+        "why": "Imidazole is a five-membered aromatic ring containing two nitrogen atoms at positions 1 and 3, systematically designated 1,3-diazole."
+      },
+      {
+        "text": "1,2-Diazole",
+        "correct": false,
+        "why": "1,2-Diazole is the systematic name for pyrazole, where the two nitrogen atoms are adjacent."
+      },
+      {
+        "text": "1,4-Diazine",
+        "correct": false,
+        "why": "1,4-Diazine is pyrazine, a six-membered ring with two nitrogen atoms."
+      },
+      {
+        "text": "1,3-Oxazole",
+        "correct": false,
+        "why": "1,3-Oxazole contains oxygen at position 1 and nitrogen at position 3, not two nitrogens."
+      }
+    ],
+    "accept": [],
+    "pattern": "Recognize 'imidazole' as the 1,3-diaza isomer of five-membered azoles; pyrazole is the 1,2-isomer.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-002",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Which of the following describes the structure of piperazine?",
+    "options": [
+      {
+        "text": "A saturated six-membered ring with nitrogen atoms at positions 1 and 4",
+        "correct": true,
+        "why": "Piperazine is hexahydropyrazine (1,4-diazacyclohexane), containing two NH groups opposite each other in a saturated six-membered ring."
+      },
+      {
+        "text": "A saturated six-membered ring with only one nitrogen atom",
+        "correct": false,
+        "why": "A saturated six-membered ring with one NH group is piperidine."
+      },
+      {
+        "text": "An aromatic six-membered ring with nitrogen atoms at positions 1 and 4",
+        "correct": false,
+        "why": "The fully aromatic six-membered ring with 1,4-nitrogens is pyrazine, not piperazine."
+      },
+      {
+        "text": "A saturated five-membered ring with nitrogen atoms at positions 1 and 3",
+        "correct": false,
+        "why": "A saturated five-membered ring with 1,3-nitrogens is imidazolidine."
+      }
+    ],
+    "accept": [],
+    "pattern": "Link pyrazine (aromatic 1,4-diazine) to its fully saturated derivative piperazine (hexahydropyrazine).",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-003",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the systematic Hantzsch-Widman name for pyrazole?",
+    "options": [
+      {
+        "text": "1,2-Diazole",
+        "correct": true,
+        "why": "Pyrazole consists of a five-membered unsaturated ring with two adjacent nitrogen atoms, giving it the systematic name 1,2-diazole."
+      },
+      {
+        "text": "1,3-Diazole",
+        "correct": false,
+        "why": "1,3-Diazole is imidazole."
+      },
+      {
+        "text": "1,2-Diazine",
+        "correct": false,
+        "why": "1,2-Diazine is pyridazine, a six-membered ring."
+      },
+      {
+        "text": "1,2-Oxazole",
+        "correct": false,
+        "why": "1,2-Oxazole is isoxazole, containing oxygen and nitrogen."
+      }
+    ],
+    "accept": [],
+    "pattern": "Remember that 'pyr-azole' has two adjacent N heteroatoms (positions 1 and 2), meaning 1,2-diazole.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-004",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "In the IUPAC nomenclature of the fused ring system furo[2,3-d]pyrrole, why is pyrrole chosen as the base component rather than furan?",
+    "options": [
+      {
+        "text": "Nitrogen-containing rings take precedence over oxygen-containing rings when selecting the base component",
+        "correct": true,
+        "why": "Under IUPAC fusion nomenclature rules, a heterocyclic component containing nitrogen is given priority as the base component over a component containing oxygen or sulfur."
+      },
+      {
+        "text": "Furan has higher aromaticity than pyrrole",
+        "correct": false,
+        "why": "Furan actually has lower aromaticity than pyrrole, and aromaticity does not determine base component priority."
+      },
+      {
+        "text": "Pyrrole is always smaller than furan",
+        "correct": false,
+        "why": "Both pyrrole and furan are five-membered rings."
+      },
+      {
+        "text": "Oxygen is listed first alphabetically",
+        "correct": false,
+        "why": "Alphabetical order does not determine base component selection; heteroatom hierarchy (N > O > S) governs it."
+      }
+    ],
+    "accept": [],
+    "pattern": "For fused heterocyclic systems, check base component rules: rings containing N always take priority over rings without N.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(iv)",
+    "check": false
+  },
+  {
+    "id": "CHM421-005",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "In the fused system name furo[2,3-d]pyrrole, what does the italic letter 'd' signify?",
+    "options": [
+      {
+        "text": "The bond between atoms 4 and 5 of the pyrrole ring involved in fusion",
+        "correct": true,
+        "why": "In fusion nomenclature, the bonds of the base component are lettered sequentially starting from atom 1: a (1-2), b (2-3), c (3-4), d (4-5)."
+      },
+      {
+        "text": "The position of a substituent on the furan ring",
+        "correct": false,
+        "why": "Substituent positions are denoted by numbers, not italic fusion letters."
+      },
+      {
+        "text": "The fourth carbon atom of the furan ring",
+        "correct": false,
+        "why": "Letters designate base component bonds, while numbers designate attached component atoms."
+      },
+      {
+        "text": "The bond between atoms 1 and 2 of the pyrrole ring",
+        "correct": false,
+        "why": "The bond between atoms 1 and 2 is designated as 'a'."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lettering of base ring bonds follows: a = 1-2, b = 2-3, c = 3-4, d = 4-5.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(iv)",
+    "check": true
+  },
+  {
+    "id": "CHM421-006",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Quinoxaline is a bicyclic compound consisting of a benzene ring fused to which heterocyclic ring?",
+    "options": [
+      {
+        "text": "Pyrazine (1,4-diazine)",
+        "correct": true,
+        "why": "Quinoxaline is 1,4-diazanaphthalene, formed by fusing a benzene ring with a pyrazine ring."
+      },
+      {
+        "text": "Pyridazine (1,2-diazine)",
+        "correct": false,
+        "why": "Benzene fused to pyridazine is cinnoline (or phthalazine if 2,3-fused)."
+      },
+      {
+        "text": "Pyrimidine (1,3-diazine)",
+        "correct": false,
+        "why": "Benzene fused to pyrimidine is quinazoline."
+      },
+      {
+        "text": "Pyridine",
+        "correct": false,
+        "why": "Benzene fused to pyridine gives quinoline or isoquinoline."
+      }
+    ],
+    "accept": [],
+    "pattern": "Memorize the benzodiazines: 1,2 = cinnoline, 1,3 = quinazoline, 1,4 = quinoxaline, 2,3 = phthalazine.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(v)",
+    "check": false
+  },
+  {
+    "id": "CHM421-007",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "A five-membered fully unsaturated ring containing an oxygen atom at position 1 and a nitrogen atom at position 3 is named:",
+    "options": [
+      {
+        "text": "Oxazole",
+        "correct": true,
+        "why": "A 1,3-arrangement of oxygen and nitrogen in a 5-membered unsaturated ring is oxazole (1,3-oxazole)."
+      },
+      {
+        "text": "Isoxazole",
+        "correct": false,
+        "why": "Isoxazole has oxygen at position 1 and nitrogen at position 2 (1,2-oxazole)."
+      },
+      {
+        "text": "Thiazole",
+        "correct": false,
+        "why": "Thiazole contains sulfur and nitrogen, not oxygen."
+      },
+      {
+        "text": "Oxazoline",
+        "correct": false,
+        "why": "Oxazoline is partially reduced (dihydro-oxazole), not fully unsaturated."
+      }
+    ],
+    "accept": [],
+    "pattern": "1,3-O,N is oxazole; 1,2-O,N is isoxazole.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-008",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "How does isoxazole differ from oxazole in structure?",
+    "options": [
+      {
+        "text": "Isoxazole has nitrogen at position 2 (1,2-relationship), while oxazole has nitrogen at position 3 (1,3-relationship)",
+        "correct": true,
+        "why": "Oxygen is atom 1 in both rings; isoxazole is 1,2-oxazole whereas oxazole is 1,3-oxazole."
+      },
+      {
+        "text": "Isoxazole has a six-membered ring, while oxazole has a five-membered ring",
+        "correct": false,
+        "why": "Both isoxazole and oxazole are five-membered rings."
+      },
+      {
+        "text": "Isoxazole contains sulfur instead of oxygen",
+        "correct": false,
+        "why": "Compounds with sulfur are thiazoles and isothiazoles."
+      },
+      {
+        "text": "Isoxazole is completely saturated",
+        "correct": false,
+        "why": "Isoxazole is an aromatic, unsaturated ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "The prefix 'iso-' indicates adjacent heteroatoms (1,2-relationship) compared to the standard 1,3-isomer.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-009",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the name of the five-membered heterocyclic ring with NH at position 1 and =N- at position 2?",
+    "options": [
+      {
+        "text": "Pyrazole",
+        "correct": true,
+        "why": "Pyrazole is the 1,2-diazole containing adjacent NH and N atoms."
+      },
+      {
+        "text": "Imidazole",
+        "correct": false,
+        "why": "Imidazole has nitrogens at positions 1 and 3."
+      },
+      {
+        "text": "Pyrrole",
+        "correct": false,
+        "why": "Pyrrole contains only one nitrogen atom."
+      },
+      {
+        "text": "Triazole",
+        "correct": false,
+        "why": "Triazoles contain three nitrogen atoms."
+      }
+    ],
+    "accept": [],
+    "pattern": "Two adjacent nitrogens in a 5-membered unsaturated ring = pyrazole.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-010",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the common trivial name for the fully saturated six-membered heterocycle containing one nitrogen atom (azacyclohexane)?",
+    "options": [
+      {
+        "text": "Piperidine",
+        "correct": true,
+        "why": "Azacyclohexane is hexahydropyridine, universally known as piperidine."
+      },
+      {
+        "text": "Pyridine",
+        "correct": false,
+        "why": "Pyridine is the fully unsaturated, aromatic six-membered ring."
+      },
+      {
+        "text": "Pyrrolidine",
+        "correct": false,
+        "why": "Pyrrolidine is a saturated five-membered ring."
+      },
+      {
+        "text": "Piperazine",
+        "correct": false,
+        "why": "Piperazine has two nitrogen atoms at positions 1 and 4."
+      }
+    ],
+    "accept": [],
+    "pattern": "Identify saturated 6-membered mono-N heterocycle as piperidine.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-011",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "A bicyclic structure formed by the fusion of a pyrrole ring and a thiophene ring is classified generally as a:",
+    "options": [
+      {
+        "text": "Thienopyrrole",
+        "correct": true,
+        "why": "Under IUPAC fusion nomenclature, pyrrole (N-containing) is the base component and thiophene becomes the attached prefix 'thieno-', yielding thienopyrrole."
+      },
+      {
+        "text": "Pyrrolothiophene",
+        "correct": false,
+        "why": "Pyrrole cannot be the attached prefix when fused with thiophene because nitrogen takes priority for the base component."
+      },
+      {
+        "text": "Thiazole",
+        "correct": false,
+        "why": "Thiazole is a monocyclic 5-membered ring containing N and S."
+      },
+      {
+        "text": "Thienopyridine",
+        "correct": false,
+        "why": "Thienopyridine contains a 6-membered pyridine ring fused to thiophene."
+      }
+    ],
+    "accept": [],
+    "pattern": "Base component must contain N over S; therefore, name ends in 'pyrrole' with 'thieno-' as prefix.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iv)",
+    "check": false
+  },
+  {
+    "id": "CHM421-012",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Which fused heterocyclic system consists of a benzene ring fused to a pyridine ring such that nitrogen is at position 1 (benzo[b]pyridine)?",
+    "options": [
+      {
+        "text": "Quinoline",
+        "correct": true,
+        "why": "Quinoline is 1-azanaphthalene (benzo[b]pyridine), having nitrogen adjacent to the ring fusion."
+      },
+      {
+        "text": "Isoquinoline",
+        "correct": false,
+        "why": "Isoquinoline is 2-azanaphthalene (benzo[c]pyridine), having nitrogen at position 2."
+      },
+      {
+        "text": "Quinoxaline",
+        "correct": false,
+        "why": "Quinoxaline has two nitrogen atoms in the heterocyclic ring."
+      },
+      {
+        "text": "Indole",
+        "correct": false,
+        "why": "Indole is benzene fused to a 5-membered pyrrole ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "1-azanaphthalene is quinoline; 2-azanaphthalene is isoquinoline.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(v)",
+    "check": false
+  },
+  {
+    "id": "CHM421-013",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "How is isoquinoline structurally distinguished from quinoline?",
+    "options": [
+      {
+        "text": "In isoquinoline, the nitrogen atom is at position 2 of the naphthalene skeleton, whereas in quinoline it is at position 1",
+        "correct": true,
+        "why": "Quinoline is 1-azanaphthalene (N adjacent to ring fusion); isoquinoline is 2-azanaphthalene (N separated from ring fusion by one carbon)."
+      },
+      {
+        "text": "Isoquinoline contains two nitrogen atoms, while quinoline contains one",
+        "correct": false,
+        "why": "Both quinoline and isoquinoline contain exactly one nitrogen atom."
+      },
+      {
+        "text": "Isoquinoline is non-aromatic, while quinoline is aromatic",
+        "correct": false,
+        "why": "Both quinoline and isoquinoline are aromatic 10-pi-electron systems."
+      },
+      {
+        "text": "Isoquinoline has a five-membered heterocyclic ring",
+        "correct": false,
+        "why": "Both rings in isoquinoline are six-membered."
+      }
+    ],
+    "accept": [],
+    "pattern": "Quinoline = 1-azanaphthalene; Isoquinoline = 2-azanaphthalene.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(v)",
+    "check": true
+  },
+  {
+    "id": "CHM421-014",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Under the Hantzsch-Widman nomenclature system, what is the required stem for a five-membered fully unsaturated heterocyclic ring?",
+    "options": [
+      {
+        "text": "-ole",
+        "correct": true,
+        "why": "The stem '-ole' designates a 5-membered unsaturated ring (e.g., pyrrole, oxazole, thiazole)."
+      },
+      {
+        "text": "-ine",
+        "correct": false,
+        "why": "The stem '-ine' designates a 6-membered unsaturated ring (e.g., pyridine, pyrazine)."
+      },
+      {
+        "text": "-ete",
+        "correct": false,
+        "why": "The stem '-ete' designates a 4-membered unsaturated ring."
+      },
+      {
+        "text": "-irine",
+        "correct": false,
+        "why": "The stem '-irine' designates a 3-membered unsaturated nitrogen ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "Match ring sizes to Hantzsch-Widman stems: 3 = -irene, 4 = -ete, 5 = -ole, 6 = -ine.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-015",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "In the Hantzsch-Widman system, which prefix correctly denotes the presence of a sulfur atom in a heterocyclic ring?",
+    "options": [
+      {
+        "text": "Thia-",
+        "correct": true,
+        "why": "'Thia-' denotes sulfur, 'Oxa-' denotes oxygen, and 'Aza-' denotes nitrogen."
+      },
+      {
+        "text": "Oxa-",
+        "correct": false,
+        "why": "'Oxa-' denotes oxygen."
+      },
+      {
+        "text": "Aza-",
+        "correct": false,
+        "why": "'Aza-' denotes nitrogen."
+      },
+      {
+        "text": "Phospha-",
+        "correct": false,
+        "why": "'Phospha-' denotes phosphorus."
+      }
+    ],
+    "accept": [],
+    "pattern": "Oxa = O, Thia = S, Aza = N.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iv)",
+    "check": true
+  },
+  {
+    "id": "CHM421-016",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the correct priority order of heteroatoms when numbering a monocyclic heterocycle containing multiple different heteroatoms according to Hantzsch-Widman rules?",
+    "options": [
+      {
+        "text": "O > S > N",
+        "correct": true,
+        "why": "Heteroatom priority follows Group 16 before Group 15, and higher periodic row first: Oxygen (Group 16) > Sulfur (Group 16) > Nitrogen (Group 15)."
+      },
+      {
+        "text": "N > O > S",
+        "correct": false,
+        "why": "Nitrogen has lower numbering priority than oxygen and sulfur in monocycles."
+      },
+      {
+        "text": "S > O > N",
+        "correct": false,
+        "why": "Oxygen is above sulfur in Group 16, giving O priority over S."
+      },
+      {
+        "text": "N > S > O",
+        "correct": false,
+        "why": "Group 16 elements precede Group 15 elements."
+      }
+    ],
+    "accept": [],
+    "pattern": "Numbering priority in monocyclic rings: Group 16 before 15, lighter before heavier: O > S > Se > Te > N > P.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-017",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the relationship between pyridine and piperidine?",
+    "options": [
+      {
+        "text": "Piperidine is the hexahydro (completely reduced) derivative of pyridine",
+        "correct": true,
+        "why": "Catalytic hydrogenation of aromatic pyridine (C5H5N) yields saturated piperidine (C5H11N)."
+      },
+      {
+        "text": "Piperidine is a five-membered ring while pyridine is a six-membered ring",
+        "correct": false,
+        "why": "Both are six-membered rings."
+      },
+      {
+        "text": "Piperidine contains two nitrogen atoms while pyridine contains one",
+        "correct": false,
+        "why": "Both contain one nitrogen atom."
+      },
+      {
+        "text": "Piperidine is aromatic while pyridine is aliphatic",
+        "correct": false,
+        "why": "Pyridine is aromatic; piperidine is saturated and aliphatic."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyridine + 3 H2 -> Piperidine (hexahydropyridine).",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-018",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the fully saturated analog of pyrrole called?",
+    "options": [
+      {
+        "text": "Pyrrolidine",
+        "correct": true,
+        "why": "Complete hydrogenation of pyrrole yields saturated pyrrolidine (tetrahydropyrrole / azolidine)."
+      },
+      {
+        "text": "Piperidine",
+        "correct": false,
+        "why": "Piperidine is the six-membered saturated nitrogen heterocycle."
+      },
+      {
+        "text": "Pyrroline",
+        "correct": false,
+        "why": "Pyrroline is dihydropyrrole, partially saturated."
+      },
+      {
+        "text": "Piperazine",
+        "correct": false,
+        "why": "Piperazine is a saturated six-membered ring with two nitrogens."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole (5-ring, unsaturated) -> Pyrrolidine (5-ring, saturated).",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-019",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "What is the systematic Hantzsch-Widman name for the fully saturated five-membered oxygen heterocycle tetrahydrofuran (THF)?",
+    "options": [
+      {
+        "text": "Oxolane",
+        "correct": true,
+        "why": "For a 5-membered saturated ring without nitrogen, the stem is '-olane', combined with prefix 'oxa-' gives oxolane."
+      },
+      {
+        "text": "Oxole",
+        "correct": false,
+        "why": "Oxole is the fully unsaturated ring, commonly called furan."
+      },
+      {
+        "text": "Oxane",
+        "correct": false,
+        "why": "Oxane is tetrahydropyran (6-membered saturated ring)."
+      },
+      {
+        "text": "Oxetane",
+        "correct": false,
+        "why": "Oxetane is a 4-membered saturated oxygen heterocycle."
+      }
+    ],
+    "accept": [],
+    "pattern": "THF = oxa + olane = oxolane.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM421-020",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Which of the following benzodiazines has nitrogen atoms at positions 1 and 3 of the bicyclic framework?",
+    "options": [
+      {
+        "text": "Quinazoline",
+        "correct": true,
+        "why": "Quinazoline is 1,3-diazanaphthalene (benzene fused to pyrimidine)."
+      },
+      {
+        "text": "Quinoxaline",
+        "correct": false,
+        "why": "Quinoxaline has nitrogens at positions 1 and 4."
+      },
+      {
+        "text": "Cinnoline",
+        "correct": false,
+        "why": "Cinnoline has nitrogens at positions 1 and 2."
+      },
+      {
+        "text": "Phthalazine",
+        "correct": false,
+        "why": "Phthalazine has nitrogens at positions 2 and 3."
+      }
+    ],
+    "accept": [],
+    "pattern": "1,2 = Cinnoline, 1,3 = Quinazoline, 1,4 = Quinoxaline, 2,3 = Phthalazine.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(v)",
+    "check": true
+  },
+  {
+    "id": "CHM421-021",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Which of the following compounds is an example of an azole containing both sulfur and nitrogen?",
+    "options": [
+      {
+        "text": "Thiazole",
+        "correct": true,
+        "why": "Thiazole is a 1,3-azole containing one sulfur atom and one nitrogen atom."
+      },
+      {
+        "text": "Oxazole",
+        "correct": false,
+        "why": "Oxazole contains oxygen and nitrogen."
+      },
+      {
+        "text": "Imidazole",
+        "correct": false,
+        "why": "Imidazole contains two nitrogen atoms."
+      },
+      {
+        "text": "Thiophene",
+        "correct": false,
+        "why": "Thiophene contains only sulfur, with no nitrogen."
+      }
+    ],
+    "accept": [],
+    "pattern": "Thia + aza + ole = thiazole (S and N in a 5-membered ring).",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-022",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "In fused heterocycles involving a nitrogen ring and a sulfur ring, which rule determines the base component?",
+    "options": [
+      {
+        "text": "A nitrogen-containing ring always takes priority as the base component over a ring containing only sulfur or oxygen",
+        "correct": true,
+        "why": "Rule: if one component contains nitrogen and the other does not, the nitrogen-containing component is always chosen as the base ring."
+      },
+      {
+        "text": "The ring containing sulfur always takes priority because sulfur has a higher atomic number",
+        "correct": false,
+        "why": "Atomic number priority applies only when choosing between elements in the same group or when neither ring contains nitrogen."
+      },
+      {
+        "text": "The ring with fewer double bonds is chosen as base",
+        "correct": false,
+        "why": "Degree of unsaturation does not override the nitrogen heteroatom priority rule."
+      },
+      {
+        "text": "The rings are arranged in reverse alphabetical order",
+        "correct": false,
+        "why": "Alphabetical order is not the criterion for base component selection."
+      }
+    ],
+    "accept": [],
+    "pattern": "In fusion nomenclature, any nitrogenous ring takes absolute priority as the base component.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(iv)",
+    "check": false
+  },
+  {
+    "id": "CHM421-023",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Piperazine is an aliphatic heterocycle, whereas pyrazine is an aromatic heterocycle.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Piperazine is completely saturated (aliphatic diamine), whereas pyrazine has a planar delocalized 6-pi-electron aromatic ring."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "The statement is completely accurate: piperazine is saturated and pyrazine is aromatic."
+      }
+    ],
+    "accept": [],
+    "pattern": "Check saturation: -ine in pyrazine is aromatic unsaturated; piperazine is fully saturated.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-024",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Quinoxaline contains only one nitrogen atom in its bicyclic ring system.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "Quinoxaline is 1,4-diazanaphthalene and contains two nitrogen atoms, not one."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Quinoxaline is a benzodiazine containing two nitrogen atoms in the heterocyclic ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "Quinoxaline is a benzodiazine; 'di' indicates two nitrogen atoms.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(v)",
+    "check": false
+  },
+  {
+    "id": "CHM421-025",
+    "topic": "nomenclature and classification",
+    "type": "fill",
+    "question": "What is the systematic Hantzsch-Widman name for the five-membered unsaturated ring with oxygen at position 1 and nitrogen at position 3?",
+    "options": [],
+    "accept": [
+      "1,3-oxazole",
+      "oxazole"
+    ],
+    "why": "Oxygen has higher numbering priority than nitrogen, receiving position 1. Nitrogen is at position 3, giving 1,3-oxazole (or simply oxazole).",
+    "pattern": "Combine prefixes: oxa (1) + aza (3) + ole (5-membered unsaturated) = 1,3-oxazole.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-026",
+    "topic": "nomenclature and classification",
+    "type": "fill",
+    "question": "What is the trivial name of the saturated six-membered heterocycle having the molecular formula C5H11N?",
+    "options": [],
+    "accept": [
+      "piperidine",
+      "hexahydropyridine",
+      "azacyclohexane"
+    ],
+    "why": "C5H11N is the saturated six-membered secondary amine known trivially as piperidine.",
+    "pattern": "A saturated 6-membered ring with 1 NH group is piperidine.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-027",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "What is the hybridization state of the oxygen atom in furan?",
+    "options": [
+      {
+        "text": "sp2",
+        "correct": true,
+        "why": "The oxygen atom in furan adopts sp2 hybridization so that one unhybridized p-orbital can align with the p-orbitals of the four sp2 ring carbons to form a delocalized aromatic sextet."
+      },
+      {
+        "text": "sp3",
+        "correct": false,
+        "why": "In aliphatic ethers oxygen is sp3, but in furan it rehybridizes to sp2 to enable aromatic delocalization."
+      },
+      {
+        "text": "sp",
+        "correct": false,
+        "why": "sp hybridization would yield a linear 180-degree geometry, which cannot fit in a five-membered ring."
+      },
+      {
+        "text": "dsp2",
+        "correct": false,
+        "why": "Oxygen is a second-period element without accessible d-orbitals."
+      }
+    ],
+    "accept": [],
+    "pattern": "Heteroatoms in 5-membered aromatic rings rehybridize from sp3 to sp2 to allow one lone pair into the conjugated pi-system.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-028",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "In the orbital picture of furan, how are the two lone pairs on the oxygen atom distributed?",
+    "options": [
+      {
+        "text": "One lone pair is in an unhybridized p-orbital perpendicular to the ring, while the other is in an in-plane sp2 hybrid orbital",
+        "correct": true,
+        "why": "The p-orbital lone pair participates in the 6-pi aromatic sextet; the sp2 lone pair resides in the ring plane and is non-bonding."
+      },
+      {
+        "text": "Both lone pairs occupy unhybridized p-orbitals perpendicular to the ring",
+        "correct": false,
+        "why": "An atom has only one p-orbital perpendicular to the molecular plane."
+      },
+      {
+        "text": "Both lone pairs reside in sp2 hybrid orbitals in the plane of the ring",
+        "correct": false,
+        "why": "If both were in-plane, furan would only have 4 pi electrons and would not be aromatic."
+      },
+      {
+        "text": "One lone pair is in an sp3 orbital and the other is in an s orbital",
+        "correct": false,
+        "why": "The oxygen atom is sp2 hybridized, not sp3."
+      }
+    ],
+    "accept": [],
+    "pattern": "Remember: exactly one lone pair goes into the perpendicular p-orbital (pi-system); the second remains in-plane in an sp2 orbital.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-029",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "How many total pi electrons contribute to the aromatic sextet in furan according to Huckel's rule?",
+    "options": [
+      {
+        "text": "6 pi electrons (4 from two C=C double bonds + 2 from one oxygen lone pair)",
+        "correct": true,
+        "why": "Four carbon atoms contribute 1 pi electron each (4 electrons) and oxygen contributes 2 pi electrons from its p-orbital lone pair, totaling 6 pi electrons (4n+2 with n=1)."
+      },
+      {
+        "text": "8 pi electrons (4 from two double bonds + 4 from both oxygen lone pairs)",
+        "correct": false,
+        "why": "Only one oxygen lone pair is parallel to the ring p-orbitals; the second is orthogonal in the ring plane."
+      },
+      {
+        "text": "4 pi electrons (only from the two C=C double bonds)",
+        "correct": false,
+        "why": "4 pi electrons would make furan antiaromatic; the oxygen lone pair must be included."
+      },
+      {
+        "text": "10 pi electrons",
+        "correct": false,
+        "why": "Furan has only five ring atoms and 6 pi electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Furan has 6 pi electrons: 4 from two double bonds plus 2 from one oxygen lone pair, satisfying 4n+2 (n=1).",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-030",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Why is furan classified as an aromatic compound despite not having six ring atoms like benzene?",
+    "options": [
+      {
+        "text": "It is planar, cyclic, fully conjugated, and possesses (4n + 2) pi electrons with n = 1",
+        "correct": true,
+        "why": "Furan satisfies all of Huckel's criteria: a cyclic, planar, continuous loop of p-orbitals containing 6 pi electrons (4n+2 with n=1)."
+      },
+      {
+        "text": "It has six carbon atoms in the ring",
+        "correct": false,
+        "why": "Furan has only four carbon atoms and one oxygen atom."
+      },
+      {
+        "text": "Oxygen donates two pairs of electrons into the ring",
+        "correct": false,
+        "why": "Only one lone pair is donated to the pi system."
+      },
+      {
+        "text": "It undergoes rapid addition reactions like an alkene",
+        "correct": false,
+        "why": "Addition reactions are characteristic of non-aromatic alkenes, not aromatic rings."
+      }
+    ],
+    "accept": [],
+    "pattern": "Apply Huckel's criteria: planar, cyclic, fully conjugated, and 4n+2 pi electrons (6 pi electrons, n=1).",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-031",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "How does the lone pair on nitrogen in pyrrole differ from the lone pair on nitrogen in pyridine?",
+    "options": [
+      {
+        "text": "In pyrrole, the lone pair occupies a p-orbital and is part of the aromatic sextet; in pyridine, it occupies an sp2 orbital in the ring plane",
+        "correct": true,
+        "why": "Pyrrole's N lone pair is required to reach 6 pi electrons. In pyridine, the ring already has 6 pi electrons from three double bonds, so the N lone pair stays in an sp2 hybrid orbital perpendicular to the pi-system."
+      },
+      {
+        "text": "In pyrrole, the lone pair is localized; in pyridine, it is delocalized",
+        "correct": false,
+        "why": "The opposite is true: pyrrole's lone pair is delocalized, whereas pyridine's is localized."
+      },
+      {
+        "text": "Both lone pairs occupy unhybridized p-orbitals in the pi system",
+        "correct": false,
+        "why": "If pyridine's lone pair were in the pi-system, it would have 8 pi electrons."
+      },
+      {
+        "text": "Pyrrole's lone pair makes it a strong base, while pyridine is non-basic",
+        "correct": false,
+        "why": "Pyridine is a base (pKa ~ 5.2) because its lone pair is free, whereas pyrrole is virtually non-basic (pKa ~ -3.8)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole: lone pair in p-orbital (delocalized). Pyridine: lone pair in sp2 orbital (localized, available for protonation).",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM421-032",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Why is pyrrole classified as a 'pi-excessive' heterocycle?",
+    "options": [
+      {
+        "text": "It has 6 pi electrons distributed over only 5 ring atoms, giving an average electron density of 1.2 pi electrons per atom",
+        "correct": true,
+        "why": "In pyrrole, 6 pi electrons are delocalized over 5 ring atoms (6/5 = 1.2 e-/atom), making the ring carbons significantly electron-rich compared to benzene."
+      },
+      {
+        "text": "It has more than 6 pi electrons in the conjugated system",
+        "correct": false,
+        "why": "Pyrrole has exactly 6 pi electrons."
+      },
+      {
+        "text": "Nitrogen withdraws electrons inductively, leaving the carbons positive",
+        "correct": false,
+        "why": "Resonance electron donation from N outweighs inductive withdrawal, putting excess negative charge on the carbons."
+      },
+      {
+        "text": "It readily donates hydride ions in nucleophilic substitutions",
+        "correct": false,
+        "why": "Hydride displacement is characteristic of pi-deficient rings like pyridine and quinoline."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pi-excessive = 6 pi electrons over 5 atoms (ratio > 1.0, specifically 1.2).",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM421-033",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Which of the following correctly lists the 5-membered heterocycles and benzene in order of DECREASING aromaticity?",
+    "options": [
+      {
+        "text": "Benzene > Thiophene > Pyrrole > Furan",
+        "correct": true,
+        "why": "Benzene has the highest resonance energy (~150 kJ/mol), followed by thiophene (~120 kJ/mol), pyrrole (~90 kJ/mol), and furan (~65 kJ/mol)."
+      },
+      {
+        "text": "Benzene > Furan > Pyrrole > Thiophene",
+        "correct": false,
+        "why": "Furan has the lowest aromaticity of the group, not the highest among 5-membered rings."
+      },
+      {
+        "text": "Thiophene > Pyrrole > Furan > Benzene",
+        "correct": false,
+        "why": "Benzene is more aromatic than all five-membered heterocycles."
+      },
+      {
+        "text": "Furan > Pyrrole > Thiophene > Benzene",
+        "correct": false,
+        "why": "This is the reverse of the true aromaticity order."
+      }
+    ],
+    "accept": [],
+    "pattern": "Aromaticity order: Benzene > Thiophene > Pyrrole > Furan.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM421-034",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Why does furan have the lowest resonance energy (aromaticity) among thiophene, pyrrole, and furan?",
+    "options": [
+      {
+        "text": "Oxygen is the most electronegative heteroatom, holding its lone pair most tightly and resisting delocalization",
+        "correct": true,
+        "why": "Oxygen's high electronegativity (3.44) makes it reluctant to release its lone pair into the pi-system, resulting in less effective delocalization and lowest aromatic resonance energy."
+      },
+      {
+        "text": "The furan ring is non-planar",
+        "correct": false,
+        "why": "Furan is completely planar."
+      },
+      {
+        "text": "Oxygen has no unhybridized p-orbitals",
+        "correct": false,
+        "why": "Oxygen in furan is sp2 hybridized and has one unhybridized p-orbital."
+      },
+      {
+        "text": "Furan has only 4 pi electrons",
+        "correct": false,
+        "why": "Furan has 6 pi electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Higher heteroatom electronegativity = less delocalization of lone pair = lower aromaticity (O > N > S in electronegativity, so Furan < Pyrrole < Thiophene in aromaticity).",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM421-035",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Why is thiophene more aromatic than pyrrole and furan?",
+    "options": [
+      {
+        "text": "Sulfur is less electronegative than oxygen and nitrogen, and its larger 3p orbital permits excellent polarizability and delocalization",
+        "correct": true,
+        "why": "Sulfur's lower electronegativity (2.58) allows its lone pair to delocalize very effectively into the ring carbons, giving thiophene the highest resonance energy among 5-membered heterocycles."
+      },
+      {
+        "text": "Thiophene contains two sulfur atoms",
+        "correct": false,
+        "why": "Thiophene contains only one sulfur atom."
+      },
+      {
+        "text": "Thiophene is a six-membered ring",
+        "correct": false,
+        "why": "Thiophene is a five-membered ring."
+      },
+      {
+        "text": "Thiophene has 10 pi electrons",
+        "correct": false,
+        "why": "Thiophene has 6 pi electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Low electronegativity of sulfur = maximum delocalization = highest aromaticity among 5-membered rings.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM421-036",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Which of the following compounds is the STRONGEST base in aqueous solution?",
+    "options": [
+      {
+        "text": "Piperidine",
+        "correct": true,
+        "why": "Piperidine is an aliphatic secondary amine (pKa of conjugate acid ~ 11.2) with an sp3-hybridized nitrogen and a fully localized, accessible lone pair."
+      },
+      {
+        "text": "Pyridine",
+        "correct": false,
+        "why": "Pyridine has an sp2-hybridized nitrogen (pKa of conjugate acid ~ 5.2), holding electrons more tightly than sp3."
+      },
+      {
+        "text": "Pyrrole",
+        "correct": false,
+        "why": "Pyrrole's lone pair is part of the aromatic sextet; protonation destroys aromaticity (pKa of conjugate acid ~ -3.8)."
+      },
+      {
+        "text": "Aniline",
+        "correct": false,
+        "why": "Aniline's nitrogen lone pair is partially delocalized into the benzene ring (pKa of conjugate acid ~ 4.6)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Basicity hierarchy: Aliphatic amine (piperidine, sp3) >> Pyridine (sp2 localized) >> Pyrrole (p-orbital delocalized).",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-037",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Why is pyrrole an extremely weak base compared to aliphatic amines and pyridine?",
+    "options": [
+      {
+        "text": "Its nitrogen lone pair is an integral part of the aromatic 6-pi sextet, and protonation on nitrogen destroys ring aromaticity",
+        "correct": true,
+        "why": "Protonating nitrogen converts it from sp2 to sp3, removing its lone pair from conjugation and destroying the 6-pi aromatic system (costing ~90 kJ/mol of resonance energy)."
+      },
+      {
+        "text": "The nitrogen atom carries a full negative charge",
+        "correct": false,
+        "why": "In neutral pyrrole, nitrogen actually bears a partial positive charge in all dipolar resonance contributors."
+      },
+      {
+        "text": "The ring is non-planar and cannot accommodate a proton",
+        "correct": false,
+        "why": "Pyrrole is planar."
+      },
+      {
+        "text": "Pyrrole has no lone pair of electrons on nitrogen",
+        "correct": false,
+        "why": "Nitrogen has a lone pair, but it is delocalized into the pi system."
+      }
+    ],
+    "accept": [],
+    "pattern": "Protonation of pyrrole at N destroys aromaticity; therefore, pyrrole resists protonation and is virtually non-basic.",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": false
+  },
+  {
+    "id": "CHM421-038",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "When pyrrole is treated with a strong mineral acid, where does protonation predominantly occur?",
+    "options": [
+      {
+        "text": "At the C-2 (or C-3) carbon atom, forming a non-aromatic cation that rapidly polymerizes",
+        "correct": true,
+        "why": "Protonation occurs preferentially at C-2 because the resulting carbocation is resonance-stabilized by the nitrogen lone pair without entirely destroying conjugation across the other carbons; it then undergoes rapid polymerization."
+      },
+      {
+        "text": "Exclusively at the nitrogen atom, forming a stable pyridinium-like salt",
+        "correct": false,
+        "why": "N-protonation disrupts all resonance and aromaticity, making it less favorable than C-protonation."
+      },
+      {
+        "text": "At both C-2 and C-5 simultaneously",
+        "correct": false,
+        "why": "Protonation occurs at one position at a time."
+      },
+      {
+        "text": "No reaction occurs because pyrrole is completely inert to acid",
+        "correct": false,
+        "why": "Pyrrole reacts violently with mineral acids to form polymers (pyrrole red)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole protonates at carbon (C-2), not nitrogen, which triggers trimerization and resinification.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-039",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Which of the following compounds is amphoteric, meaning it can act as both a weak base and a weak acid?",
+    "options": [
+      {
+        "text": "Imidazole",
+        "correct": true,
+        "why": "Imidazole has a pyridine-like =N- at position 3 that can accept a proton (pKa ~ 7.0), and a pyrrole-like >NH at position 1 that can donate a proton (pKa ~ 14.5)."
+      },
+      {
+        "text": "Piperidine",
+        "correct": false,
+        "why": "Piperidine acts only as a strong base; it is not amphoteric."
+      },
+      {
+        "text": "Furan",
+        "correct": false,
+        "why": "Furan has no acidic N-H proton and is not basic."
+      },
+      {
+        "text": "Pyrazine",
+        "correct": false,
+        "why": "Pyrazine has only pyridine-like nitrogens and lacks an acidic NH group."
+      }
+    ],
+    "accept": [],
+    "pattern": "Imidazole contains both a pyrrole-like N-H (acidic) and a pyridine-like =N- (basic), making it amphoteric.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-040",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "In imidazole, which nitrogen atom is responsible for its basicity?",
+    "options": [
+      {
+        "text": "The N-3 nitrogen atom, because its lone pair occupies an sp2 hybrid orbital in the ring plane and is not part of the aromatic sextet",
+        "correct": true,
+        "why": "N-1 provides its p-orbital lone pair to the aromatic sextet (pyrrole-type). N-3 has a localized sp2 lone pair pointing away from the ring (pyridine-type), which readily accepts a proton."
+      },
+      {
+        "text": "The N-1 nitrogen atom, because it is bonded to hydrogen",
+        "correct": false,
+        "why": "N-1's lone pair is part of the aromatic sextet and cannot accept a proton without losing aromaticity."
+      },
+      {
+        "text": "Both nitrogen atoms are equally basic",
+        "correct": false,
+        "why": "N-1 and N-3 have completely different electronic environments in neutral imidazole."
+      },
+      {
+        "text": "Neither nitrogen atom; imidazole is non-basic",
+        "correct": false,
+        "why": "Imidazole is a moderately strong base (pKa ~ 7.0)."
+      }
+    ],
+    "accept": [],
+    "pattern": "In azoles with two nitrogens, the pyridine-like nitrogen (=N-) is the basic site.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-041",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Why is imidazole a much stronger base (pKa ~ 7.0) than pyrazole (pKa ~ 2.5)?",
+    "options": [
+      {
+        "text": "The imidazolium cation is symmetrical and resonance-stabilized with two equivalent structures, whereas adjacent nitrogens in pyrazole destabilize the cation",
+        "correct": true,
+        "why": "Protonation of imidazole gives a symmetrical cation where positive charge is identically shared between both nitrogens. In pyrazole, adjacent nitrogens cause unfavorable electrostatic/lone-pair repulsion."
+      },
+      {
+        "text": "Pyrazole is non-aromatic",
+        "correct": false,
+        "why": "Pyrazole is fully aromatic."
+      },
+      {
+        "text": "Imidazole has three nitrogen atoms",
+        "correct": false,
+        "why": "Imidazole has two nitrogen atoms."
+      },
+      {
+        "text": "Pyrazole contains oxygen in its ring",
+        "correct": false,
+        "why": "Pyrazole contains only carbon, hydrogen, and nitrogen."
+      }
+    ],
+    "accept": [],
+    "pattern": "Imidazole forms a symmetrical, resonance-stabilized cation; adjacent nitrogens in pyrazole cause lone pair repulsion.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-042",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "What is the hybridization state of all four carbon atoms in pyrrole, furan, and thiophene?",
+    "options": [
+      {
+        "text": "sp2",
+        "correct": true,
+        "why": "All ring carbon atoms are sp2-hybridized, forming three in-plane sigma bonds and leaving one unhybridized p-orbital perpendicular to the ring plane."
+      },
+      {
+        "text": "sp3",
+        "correct": false,
+        "why": "sp3 carbons would prevent planar conjugation and eliminate aromaticity."
+      },
+      {
+        "text": "sp",
+        "correct": false,
+        "why": "sp hybridization gives 180-degree bond angles, incompatible with 5-membered rings."
+      },
+      {
+        "text": "A mix of sp2 and sp3",
+        "correct": false,
+        "why": "All ring carbons are uniformly sp2 in fully conjugated aromatic rings."
+      }
+    ],
+    "accept": [],
+    "pattern": "Aromatic 5-membered heterocycles have 100% sp2-hybridized ring atoms.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-043",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Why is pyridine classified as a 'pi-deficient' heterocycle?",
+    "options": [
+      {
+        "text": "The electronegative ring nitrogen atom withdraws electron density from the ring carbon atoms by both inductive and resonance effects",
+        "correct": true,
+        "why": "Nitrogen is more electronegative than carbon, pulling electron density away from ring carbons (especially C-2, C-4, and C-6), making them electron-poor (pi-deficient)."
+      },
+      {
+        "text": "It contains only 4 pi electrons in the ring",
+        "correct": false,
+        "why": "Pyridine contains 6 pi electrons."
+      },
+      {
+        "text": "It lacks double bonds",
+        "correct": false,
+        "why": "Pyridine has three conjugated double bonds."
+      },
+      {
+        "text": "Its nitrogen lone pair is removed from the ring",
+        "correct": false,
+        "why": "Its lone pair is outside the pi system, but pi-deficiency is due to N's higher electronegativity."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pi-deficient = 6-membered heteroaromatic where electronegative N pulls pi-electrons away from carbon atoms.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-044",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "In furan, both lone pairs of the oxygen atom participate in the aromatic pi-electron sextet.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "Only one lone pair is in a perpendicular p-orbital and part of the pi-sextet; the second is in an sp2 hybrid orbital in the ring plane."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Only one oxygen lone pair participates in the aromatic pi-system, providing 2 of the 6 pi-electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Remember: only ONE heteroatom lone pair can be perpendicular to the ring plane; the other is orthogonal (in-plane).",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-045",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "The N-H proton of pyrrole is more acidic than the N-H proton of aliphatic amines such as piperidine.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Pyrrole's N-H has a pKa of ~16.5-17.5 because deprotonation yields a pyrrolyl anion whose negative charge is delocalized over all 5 ring atoms, whereas piperidine has a pKa of ~35."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "Pyrrole is far more acidic than piperidine due to resonance stabilization of the conjugate base."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrolyl anion is resonance-stabilized (aromatic sextet intact), making pyrrole much more acidic (pKa ~17) than aliphatic amines (pKa ~35).",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM421-046",
+    "topic": "orbital structure and aromaticity",
+    "type": "fill",
+    "question": "According to Huckel's rule (4n + 2), what is the value of 'n' for the aromatic five-membered ring of furan?",
+    "options": [],
+    "accept": [
+      "1",
+      "n=1",
+      "n = 1"
+    ],
+    "why": "Furan has 6 pi electrons. Setting 4n + 2 = 6 gives 4n = 4, so n = 1.",
+    "pattern": "Solve 4n + 2 = 6: 4n = 4, so n = 1.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-047",
+    "topic": "orbital structure and aromaticity",
+    "type": "fill",
+    "question": "In what type of hybrid orbital does the unshared in-plane lone pair of the oxygen atom in furan reside?",
+    "options": [],
+    "accept": [
+      "sp2",
+      "sp^2"
+    ],
+    "why": "Oxygen is sp2 hybridized. One lone pair is in an unhybridized p-orbital (pi sextet), and the other resides in an sp2 hybrid orbital coplanar with the ring.",
+    "pattern": "The in-plane non-bonding lone pair of furan oxygen occupies an sp2 hybrid orbital.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-048",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "Which term best describes the electronic nature of 5-membered rings with one heteroatom (pyrrole, furan, thiophene) relative to benzene?",
+    "options": [
+      {
+        "text": "Pi-excessive",
+        "correct": true,
+        "why": "With 6 pi electrons over 5 ring atoms, the average pi-electron density per atom is 1.2, which exceeds benzene's 1.0."
+      },
+      {
+        "text": "Pi-deficient",
+        "correct": false,
+        "why": "Pi-deficient applies to 6-membered heteroaromatic rings like pyridine and quinoline."
+      },
+      {
+        "text": "Antiaromatic",
+        "correct": false,
+        "why": "They possess 6 pi electrons (4n+2), making them aromatic, not antiaromatic (4n)."
+      },
+      {
+        "text": "Non-conjugated",
+        "correct": false,
+        "why": "They possess a continuous cyclic conjugated pi network."
+      }
+    ],
+    "accept": [],
+    "pattern": "5-membered monoheteroaromatics = pi-excessive (6 e- / 5 atoms = 1.2).",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM421-049",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "How many canonical resonance structures can be written for the neutral pyrrole molecule?",
+    "options": [
+      {
+        "text": "5",
+        "correct": true,
+        "why": "Pyrrole has 1 uncharged major contributor and 4 dipolar resonance contributors in which nitrogen is positively charged and the negative charge resides successively on carbons 2, 3, 4, and 5."
+      },
+      {
+        "text": "3",
+        "correct": false,
+        "why": "Three contributors would not account for delocalization to all four ring carbon atoms."
+      },
+      {
+        "text": "2",
+        "correct": false,
+        "why": "Two contributors (like Kekule structures) apply to benzene, not pyrrole's dipolar forms."
+      },
+      {
+        "text": "6",
+        "correct": false,
+        "why": "There are only 4 ring carbon positions plus 1 neutral form, totaling 5 canonical structures."
+      }
+    ],
+    "accept": [],
+    "pattern": "Count pyrrole resonance forms: 1 neutral + 4 dipolar (one negative charge per ring carbon) = 5 total.",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": false
+  },
+  {
+    "id": "CHM421-050",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "In the dipolar canonical resonance contributors of pyrrole, what is the formal charge on the nitrogen atom?",
+    "options": [
+      {
+        "text": "+1",
+        "correct": true,
+        "why": "When the nitrogen lone pair forms a double bond to an adjacent carbon, nitrogen shares four electron pairs, giving it a formal charge of +1."
+      },
+      {
+        "text": "-1",
+        "correct": false,
+        "why": "The negative charge is delocalized onto the ring carbon atoms, not on nitrogen."
+      },
+      {
+        "text": "0",
+        "correct": false,
+        "why": "In dipolar forms, nitrogen is positive (+1) and one carbon is negative (-1)."
+      },
+      {
+        "text": "+2",
+        "correct": false,
+        "why": "Nitrogen does not carry a +2 charge in standard valence resonance structures."
+      }
+    ],
+    "accept": [],
+    "pattern": "In pyrrole resonance: nitrogen donates its lone pair, becoming N+, while carbon accepts electron density, becoming C-.",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": false
+  },
+  {
+    "id": "CHM421-051",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What is the direction of the net dipole moment in pyrrole compared to saturated pyrrolidine?",
+    "options": [
+      {
+        "text": "In pyrrole, the dipole moment points from nitrogen toward the ring carbons; in pyrrolidine, it points toward nitrogen",
+        "correct": true,
+        "why": "In pyrrole, resonance donation of the N lone pair into the ring creates strong negative charge density on the ring carbons, inverting the dipole compared to saturated pyrrolidine where N's electronegativity pulls density toward N."
+      },
+      {
+        "text": "In both molecules, the dipole points toward nitrogen",
+        "correct": false,
+        "why": "Resonance in pyrrole overcomes nitrogen's electronegativity and directs the dipole toward the ring."
+      },
+      {
+        "text": "In both molecules, the dipole points away from nitrogen toward the ring",
+        "correct": false,
+        "why": "In pyrrolidine there is no resonance delocalization, so inductive pull toward N dominates."
+      },
+      {
+        "text": "Pyrrole has zero dipole moment because of its symmetry",
+        "correct": false,
+        "why": "Pyrrole is not centrosymmetric and possesses a substantial dipole moment of ~1.8 D."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole resonance pushes electrons into the ring: dipole points from N to ring (opposite of pyrrolidine).",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM421-052",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "At which position does electrophilic aromatic substitution (EAS) occur predominantly on the pyrrole ring?",
+    "options": [
+      {
+        "text": "C-2 (alpha position)",
+        "correct": true,
+        "why": "Electrophilic attack at C-2 generates a Wheland carbocation intermediate stabilized by three resonance structures, whereas attack at C-3 yields an intermediate with only two resonance structures."
+      },
+      {
+        "text": "C-3 (beta position)",
+        "correct": false,
+        "why": "Attack at C-3 yields only 2 resonance contributors, making it less stable and slower than C-2 attack."
+      },
+      {
+        "text": "Nitrogen atom (N-1)",
+        "correct": false,
+        "why": "Attack at N-1 destroys the aromatic sextet and does not yield substitution."
+      },
+      {
+        "text": "Equal mixture of C-2 and C-3",
+        "correct": false,
+        "why": "C-2 is heavily favored over C-3 due to carbocation intermediate stability."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole EAS: alpha (C-2) >> beta (C-3) because C-2 attack yields 3 resonance forms vs 2 for C-3.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-053",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Why is electrophilic attack at C-2 of pyrrole favored over attack at C-3 from a mechanistic standpoint?",
+    "options": [
+      {
+        "text": "The Wheland intermediate for C-2 attack has three resonance contributors, while the intermediate for C-3 attack has only two",
+        "correct": true,
+        "why": "More resonance contributors distribute the positive charge more widely, lowering the activation energy for C-2 substitution."
+      },
+      {
+        "text": "C-2 is less sterically hindered than C-3",
+        "correct": false,
+        "why": "Steric hindrance is not the determining factor in planar 5-membered rings."
+      },
+      {
+        "text": "Attack at C-3 breaks the ring",
+        "correct": false,
+        "why": "Attack at C-3 does not break the ring; it simply forms a less stabilized intermediate."
+      },
+      {
+        "text": "C-2 attack avoids involving the nitrogen lone pair",
+        "correct": false,
+        "why": "The nitrogen lone pair actively stabilizes the cation in both pathways, but does so over more forms in C-2 attack."
+      }
+    ],
+    "accept": [],
+    "pattern": "C-2 intermediate = 3 resonance structures; C-3 intermediate = 2 resonance structures.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-054",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "If both alpha positions (C-2 and C-5) of pyrrole are blocked by substituents, where will subsequent electrophilic aromatic substitution take place?",
+    "options": [
+      {
+        "text": "At C-3 (beta position)",
+        "correct": true,
+        "why": "When both C-2 and C-5 are blocked, the electrophile attacks the remaining available C-3 or C-4 position."
+      },
+      {
+        "text": "At the N-1 nitrogen atom",
+        "correct": false,
+        "why": "Aromatic substitution still occurs on carbon rather than N under standard EAS conditions."
+      },
+      {
+        "text": "Substitution cannot occur under any conditions",
+        "correct": false,
+        "why": "Pyrrole remains highly activated and readily undergoes substitution at C-3."
+      },
+      {
+        "text": "The ring undergoes cleavage",
+        "correct": false,
+        "why": "Blocking alpha positions does not induce ring cleavage."
+      }
+    ],
+    "accept": [],
+    "pattern": "When C-2 and C-5 are occupied, EAS directs to C-3 (beta).",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-055",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What is the major organic product formed when pyrrole is treated with nitric acid in acetic anhydride [HNO3, (CH3CO)2O]?",
+    "options": [
+      {
+        "text": "2-Nitropyrrole",
+        "correct": true,
+        "why": "Nitration of pyrrole with acetyl nitrate gives predominantly 2-nitropyrrole (alpha-substitution)."
+      },
+      {
+        "text": "3-Nitropyrrole",
+        "correct": false,
+        "why": "3-Nitropyrrole is formed only as a minor product."
+      },
+      {
+        "text": "N-Nitropyrrole",
+        "correct": false,
+        "why": "N-Nitropyrrole is unstable and rearranges to C-nitro isomers upon warming."
+      },
+      {
+        "text": "2,5-Dinitropyrrole",
+        "correct": false,
+        "why": "The first nitro group strongly deactivates the ring, halting mononitration."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole + HNO3/(Ac)2O -> 2-nitropyrrole (major).",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-056",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What active nitrating species is generated in situ when nitric acid is mixed with acetic anhydride?",
+    "options": [
+      {
+        "text": "Acetyl nitrate (CH3COONO2)",
+        "correct": true,
+        "why": "Reaction of HNO3 with (CH3CO)2O forms acetyl nitrate, a mild, non-acidic nitrating agent suitable for acid-sensitive heterocycles."
+      },
+      {
+        "text": "Nitronium tetrafluoroborate",
+        "correct": false,
+        "why": "No boron or fluorine reagents are present."
+      },
+      {
+        "text": "Nitrous acid (HNO2)",
+        "correct": false,
+        "why": "Nitric acid (HNO3) is in oxidation state +5, not +3."
+      },
+      {
+        "text": "Nitrosyl chloride (NOCl)",
+        "correct": false,
+        "why": "No chlorine source is present."
+      }
+    ],
+    "accept": [],
+    "pattern": "HNO3 + (CH3CO)2O -> CH3COONO2 (acetyl nitrate).",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-057",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Why can't concentrated nitric acid and sulfuric acid (standard nitrating mixture) be used to nitrate pyrrole?",
+    "options": [
+      {
+        "text": "Pyrrole is acid-sensitive and undergoes rapid protonation and polymerization (resinification) in strong mineral acids",
+        "correct": true,
+        "why": "Strong mineral acids protonate pyrrole at C-2, forming an active electrophile that attacks other pyrrole molecules to produce intractable polymers ('pyrrole red')."
+      },
+      {
+        "text": "Pyrrole is completely inert toward concentrated acids",
+        "correct": false,
+        "why": "Pyrrole is extremely reactive, not inert."
+      },
+      {
+        "text": "The nitronium ion is too weak an electrophile to react with pyrrole",
+        "correct": false,
+        "why": "The nitronium ion is a very strong electrophile; the issue is destructive polymerization."
+      },
+      {
+        "text": "Sulfuric acid oxidizes pyrrole exclusively to maleic acid",
+        "correct": false,
+        "why": "The dominant destructive process is acid-catalyzed polymerization."
+      }
+    ],
+    "accept": [],
+    "pattern": "Strong acids cause pyrrole polymerization; mild non-aqueous reagents (acetyl nitrate) must be used.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-058",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Which reagent is used for the mild sulfonation of pyrrole to avoid acid-induced decomposition?",
+    "options": [
+      {
+        "text": "Pyridine-sulfur trioxide complex (C5H5N·SO3)",
+        "correct": true,
+        "why": "Pyridine-SO3 is a mild, non-acidic sulfonating agent that converts pyrrole to pyrrole-2-sulfonic acid without causing resinification."
+      },
+      {
+        "text": "Concentrated sulfuric acid at 100 °C",
+        "correct": false,
+        "why": "Concentrated H2SO4 vigorously polymerizes pyrrole."
+      },
+      {
+        "text": "Fuming sulfuric acid (oleum)",
+        "correct": false,
+        "why": "Oleum causes immediate charring and decomposition."
+      },
+      {
+        "text": "Sulfur dioxide gas in water",
+        "correct": false,
+        "why": "Aqueous SO2 does not effect aromatic sulfonation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole sulfonation requires pyridine-SO3 complex to avoid acidic polymerization.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-059",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What is the product obtained when pyrrole is sulfonated with the pyridine-sulfur trioxide complex?",
+    "options": [
+      {
+        "text": "Pyrrole-2-sulfonic acid",
+        "correct": true,
+        "why": "Electrophilic substitution by SO3 takes place at the favored alpha position, producing pyrrole-2-sulfonic acid."
+      },
+      {
+        "text": "Pyrrole-3-sulfonic acid",
+        "correct": false,
+        "why": "Beta-substitution is a minor pathway."
+      },
+      {
+        "text": "Pyrrole-1-sulfonic acid",
+        "correct": false,
+        "why": "N-sulfonic acid is not the stable aromatic substitution product."
+      },
+      {
+        "text": "2,5-Pyrroledisulfonic acid",
+        "correct": false,
+        "why": "The incoming sulfonic acid group deactivates the ring against second substitution under mild conditions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole + Py·SO3 -> Pyrrole-2-sulfonic acid.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-060",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "How does the Friedel-Crafts acylation of pyrrole differ from that of benzene?",
+    "options": [
+      {
+        "text": "Pyrrole reacts with acetic anhydride upon gentle heating without any Lewis acid catalyst (e.g., AlCl3)",
+        "correct": true,
+        "why": "Pyrrole is so strongly activated (pi-excessive) that it acylates readily without a Lewis acid; using AlCl3 would cause decomposition."
+      },
+      {
+        "text": "Pyrrole requires a stronger Lewis acid than benzene",
+        "correct": false,
+        "why": "No Lewis acid is required at all."
+      },
+      {
+        "text": "Pyrrole acylates exclusively at nitrogen",
+        "correct": false,
+        "why": "Acylation occurs at C-2 to give 2-acetylpyrrole."
+      },
+      {
+        "text": "Pyrrole cannot undergo acylation under any conditions",
+        "correct": false,
+        "why": "Pyrrole acylates with great ease."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole is so reactive that Friedel-Crafts acylation requires NO Lewis acid catalyst.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-061",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What is the product of reacting pyrrole with phosphorus oxychloride and N,N-dimethylformamide (POCl3/DMF), followed by aqueous hydrolysis (Vilsmeier-Haack reaction)?",
+    "options": [
+      {
+        "text": "Pyrrole-2-carboxaldehyde (2-formylpyrrole)",
+        "correct": true,
+        "why": "The Vilsmeier-Haack reaction introduces a formyl (-CHO) group specifically at the C-2 position of activated heterocycles like pyrrole."
+      },
+      {
+        "text": "2-Chloropyrrole",
+        "correct": false,
+        "why": "POCl3 acts as an activator for DMF, not as a direct chlorinating agent on pyrrole."
+      },
+      {
+        "text": "Pyrrole-3-carboxaldehyde",
+        "correct": false,
+        "why": "Formylation occurs selectively at C-2."
+      },
+      {
+        "text": "2-Acetylpyrrole",
+        "correct": false,
+        "why": "Formylation introduces -CHO, not -COCH3."
+      }
+    ],
+    "accept": [],
+    "pattern": "POCl3 + DMF + Pyrrole -> Pyrrole-2-carboxaldehyde (Vilsmeier-Haack formylation).",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-062",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What happens when pyrrole is treated with bromine or iodine in ethanol under standard conditions?",
+    "options": [
+      {
+        "text": "It undergoes rapid polyhalogenation to yield the tetrahalopyrrole",
+        "correct": true,
+        "why": "Due to the extreme electron density of the pyrrole ring, halogenation proceeds rapidly until all four carbon positions are halogenated (e.g., 2,3,4,5-tetrabromopyrrole)."
+      },
+      {
+        "text": "It gives cleanly only 2-bromopyrrole in high yield",
+        "correct": false,
+        "why": "Monohalogenation is very difficult to achieve because mono-halopyrrole remains reactive and is unstable."
+      },
+      {
+        "text": "No reaction takes place without iron filings",
+        "correct": false,
+        "why": "Pyrrole is far more reactive than benzene and requires no catalyst."
+      },
+      {
+        "text": "The ring undergoes complete cleavage into maleimide",
+        "correct": false,
+        "why": "Halogenation occurs on the ring carbons without ring cleavage."
+      }
+    ],
+    "accept": [],
+    "pattern": "Halogenation of pyrrole is extremely fast, yielding tetrahalogenated products.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-063",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Which of the following describes the behavior of pyrrole in the Mannich reaction (reaction with formaldehyde and dimethylamine)?",
+    "options": [
+      {
+        "text": "It undergoes aminomethylation at C-2 to give 2-(dimethylaminomethyl)pyrrole",
+        "correct": true,
+        "why": "The iminium ion generated in situ acts as an electrophile attacking C-2 of pyrrole to give the Mannich base."
+      },
+      {
+        "text": "It undergoes N-alkylation exclusively",
+        "correct": false,
+        "why": "Substitution occurs on the activated C-2 carbon."
+      },
+      {
+        "text": "It undergoes ring expansion to pyridine",
+        "correct": false,
+        "why": "Formaldehyde and secondary amines do not cause ring expansion."
+      },
+      {
+        "text": "It does not react because it is not acidic enough",
+        "correct": false,
+        "why": "Pyrrole's high pi-electron density makes it an excellent nucleophile in Mannich reactions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole + HCHO + Me2NH -> 2-(dimethylaminomethyl)pyrrole (Mannich reaction).",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-064",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "In the Reimer-Tiemann reaction of pyrrole with chloroform and potassium hydroxide, what unexpected abnormal byproduct is formed alongside pyrrole-2-carboxaldehyde?",
+    "options": [
+      {
+        "text": "3-Chloropyridine",
+        "correct": true,
+        "why": "Attack of dichlorocarbene on pyrrole can lead to a bicyclic intermediate that undergoes ring expansion to 3-chloropyridine."
+      },
+      {
+        "text": "Piperidine",
+        "correct": false,
+        "why": "Piperidine is a reduced ring, not an oxidation/insertion product."
+      },
+      {
+        "text": "Quinoline",
+        "correct": false,
+        "why": "Quinoline has two rings; carbene insertion expands 5-ring to 6-ring (pyridine)."
+      },
+      {
+        "text": "2-Chloropyrrole",
+        "correct": false,
+        "why": "The abnormal product is the ring-expanded 3-chloropyridine."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole + CHCl3/KOH -> pyrrole-2-carboxaldehyde (normal) + 3-chloropyridine (ring expansion via dichlorocarbene).",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-065",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What is the relative reactivity order toward electrophilic aromatic substitution among benzene, furan, pyrrole, and thiophene?",
+    "options": [
+      {
+        "text": "Pyrrole > Furan > Thiophene > Benzene",
+        "correct": true,
+        "why": "Pyrrole has the greatest activating resonance contribution from N; furan is next; thiophene is less reactive than furan/pyrrole but much more reactive than benzene."
+      },
+      {
+        "text": "Benzene > Thiophene > Pyrrole > Furan",
+        "correct": false,
+        "why": "Benzene is the least reactive toward electrophiles among these aromatic rings."
+      },
+      {
+        "text": "Thiophene > Pyrrole > Furan > Benzene",
+        "correct": false,
+        "why": "Pyrrole is significantly more reactive toward electrophiles than thiophene."
+      },
+      {
+        "text": "Furan > Pyrrole > Thiophene > Benzene",
+        "correct": false,
+        "why": "Pyrrole is more reactive than furan in EAS."
+      }
+    ],
+    "accept": [],
+    "pattern": "EAS reactivity order: Pyrrole > Furan > Thiophene >> Benzene.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-066",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Electrophilic aromatic substitution of pyrrole occurs preferentially at C-3 because attack at C-2 would disrupt the aromatic sextet.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "Attack occurs preferentially at C-2 because the intermediate has 3 resonance contributors vs only 2 for C-3 attack."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "EAS occurs predominantly at C-2, not C-3."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole EAS regioselectivity is alpha (C-2), not beta (C-3).",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-067",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Acetyl nitrate is used instead of mixed concentrated nitric and sulfuric acids for nitrating pyrrole to avoid acid-catalyzed polymerization.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Pyrrole polymerizes readily in the presence of strong mineral acids, so mild acetyl nitrate in acetic anhydride is required."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "This statement is true: acetyl nitrate avoids acidic polymerization of pyrrole."
+      }
+    ],
+    "accept": [],
+    "pattern": "Acetyl nitrate is the standard mild nitrating reagent for acid-sensitive pyrrole.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-068",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Pyrrole can be readily deprotonated by potassium hydroxide (KOH) to form potassium pyrrolide.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Because the pyrrolyl anion is resonance-stabilized with its 6-pi aromatic sextet intact, pyrrole's N-H is acidic (pKa ~ 16.5-17.5), allowing deprotonation by strong bases."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "Pyrrole's N-H is sufficiently acidic to form salts with strong bases like KOH."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole N-H is acidic (pKa ~17) and forms potassium pyrrolide with solid KOH.",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM421-069",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "fill",
+    "question": "What is the major mononitration product obtained when pyrrole is treated with acetyl nitrate at low temperature?",
+    "options": [],
+    "accept": [
+      "2-nitropyrrole",
+      "2 nitropyrrole"
+    ],
+    "why": "Electrophilic substitution takes place preferentially at the alpha position (C-2), yielding 2-nitropyrrole.",
+    "pattern": "Pyrrole + acetyl nitrate -> 2-nitropyrrole.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-070",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "fill",
+    "question": "How many resonance contributors stabilize the Wheland carbocation intermediate formed by electrophilic attack at C-2 of pyrrole?",
+    "options": [],
+    "accept": [
+      "3",
+      "three"
+    ],
+    "why": "Attack at C-2 produces an intermediate with 3 resonance contributors, compared to only 2 contributors for attack at C-3.",
+    "pattern": "C-2 attack intermediate has 3 resonance contributors.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": false
+  },
+  {
+    "id": "CHM421-071",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "Which of the following positions in pyrrole bears a partial positive charge in all dipolar resonance contributors?",
+    "options": [
+      {
+        "text": "Nitrogen atom",
+        "correct": true,
+        "why": "Nitrogen donates its lone pair into the ring in all four dipolar contributors, bearing a +1 formal charge."
+      },
+      {
+        "text": "C-2 carbon atom",
+        "correct": false,
+        "why": "C-2 bears a negative charge in one of the resonance contributors."
+      },
+      {
+        "text": "C-3 carbon atom",
+        "correct": false,
+        "why": "C-3 bears a negative charge in one of the resonance contributors."
+      },
+      {
+        "text": "C-4 carbon atom",
+        "correct": false,
+        "why": "C-4 bears a negative charge in one of the resonance contributors."
+      }
+    ],
+    "accept": [],
+    "pattern": "In pyrrole resonance, nitrogen is positive; the carbons are negative.",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": false
+  },
+  {
+    "id": "CHM421-072",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "What is the product of heating pyrrole with acetic anhydride in the absence of a catalyst?",
+    "options": [
+      {
+        "text": "2-Acetylpyrrole",
+        "correct": true,
+        "why": "Pyrrole undergoes uncatalyzed electrophilic acylation at C-2 with acetic anhydride to yield 2-acetylpyrrole."
+      },
+      {
+        "text": "3-Acetylpyrrole",
+        "correct": false,
+        "why": "Substitution occurs selectively at C-2."
+      },
+      {
+        "text": "N-Acetylpyrrole",
+        "correct": false,
+        "why": "C-acylation at position 2 is thermodynamically and kinetically preferred."
+      },
+      {
+        "text": "Pyrrole-2-carboxylic acid",
+        "correct": false,
+        "why": "Acetic anhydride introduces an acetyl group (-COCH3), not a carboxylic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole + Ac2O (heat, no catalyst) -> 2-acetylpyrrole.",
+    "source": "CHM 421 Test 01/04/2026 Q3(i)",
+    "check": true
+  },
+  {
+    "id": "CHM421-073",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "What is the major organic product formed when quinoline is treated with sodium amide in liquid ammonia followed by hydrolysis [NaNH2/NH3, heat, then H2O]?",
+    "options": [
+      {
+        "text": "2-Aminoquinoline",
+        "correct": true,
+        "why": "Under Chichibabin amination conditions, the amide ion attacks the electron-deficient C-2 position of quinoline, yielding 2-aminoquinoline."
+      },
+      {
+        "text": "3-Aminoquinoline",
+        "correct": false,
+        "why": "C-3 is not activated toward nucleophilic attack because negative charge cannot be stabilized directly on nitrogen."
+      },
+      {
+        "text": "5-Aminoquinoline",
+        "correct": false,
+        "why": "Nucleophilic attack occurs on the pyridine ring, not on the benzene ring."
+      },
+      {
+        "text": "8-Aminoquinoline",
+        "correct": false,
+        "why": "Position 8 is on the benzene ring and unreactive toward nucleophiles."
+      }
+    ],
+    "accept": [],
+    "pattern": "Quinoline + NaNH2 -> 2-aminoquinoline (Chichibabin amination at C-2).",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-074",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "What is the named reaction for the amination of quinoline and pyridine using sodium amide in liquid ammonia?",
+    "options": [
+      {
+        "text": "Chichibabin reaction",
+        "correct": true,
+        "why": "The reaction of heteroaromatic nitrogen compounds with alkali amides to form amino derivatives is the Chichibabin reaction."
+      },
+      {
+        "text": "Skraup reaction",
+        "correct": false,
+        "why": "The Skraup reaction is a synthetic method for preparing quinolines from aniline and glycerol."
+      },
+      {
+        "text": "Hofmann rearrangement",
+        "correct": false,
+        "why": "The Hofmann rearrangement converts primary amides to primary amines with loss of carbon dioxide."
+      },
+      {
+        "text": "Sandmeyer reaction",
+        "correct": false,
+        "why": "The Sandmeyer reaction replaces diazonium groups on benzene rings."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyridine/Quinoline + NaNH2 = Chichibabin amination.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-075",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "What type of chemical reaction mechanism is involved in the Chichibabin amination of quinoline?",
+    "options": [
+      {
+        "text": "Nucleophilic aromatic substitution (addition-elimination)",
+        "correct": true,
+        "why": "Amide ion adds to C-2 to form an anionic Meisenheimer-type adduct, followed by elimination of a hydride ion (H-)."
+      },
+      {
+        "text": "Electrophilic aromatic substitution",
+        "correct": false,
+        "why": "The attacking species is amide ion (NH2-), a powerful nucleophile, not an electrophile."
+      },
+      {
+        "text": "Free-radical substitution",
+        "correct": false,
+        "why": "The reaction proceeds through discrete ionic intermediates."
+      },
+      {
+        "text": "Cycloaddition",
+        "correct": false,
+        "why": "It is a substitution reaction, not a cycloaddition."
+      }
+    ],
+    "accept": [],
+    "pattern": "Chichibabin reaction is a classic Nucleophilic Aromatic Substitution (SNAr) on pi-deficient heterocycles.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-076",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "What leaving group is formally displaced from C-2 during the Chichibabin amination of quinoline?",
+    "options": [
+      {
+        "text": "Hydride ion (H-)",
+        "correct": true,
+        "why": "The hydride ion is eliminated from the anionic adduct, generating hydrogen gas (H2) and leaving behind the 2-aminoquinolide salt."
+      },
+      {
+        "text": "Chloride ion (Cl-)",
+        "correct": false,
+        "why": "Quinoline has no halogen substituent at C-2."
+      },
+      {
+        "text": "Hydroxide ion (OH-)",
+        "correct": false,
+        "why": "There is no oxygen/hydroxyl group present in quinoline."
+      },
+      {
+        "text": "Proton (H+)",
+        "correct": false,
+        "why": "Hydrogen leaves with its electron pair as hydride (H-), not as a proton."
+      }
+    ],
+    "accept": [],
+    "pattern": "In Chichibabin amination, hydrogen is displaced as hydride (H-), liberating H2 gas.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-077",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "Why does nucleophilic attack by amide ion on quinoline occur preferentially at C-2 rather than C-3?",
+    "options": [
+      {
+        "text": "Attack at C-2 places the resulting negative charge directly on the electronegative ring nitrogen atom in a stable resonance structure",
+        "correct": true,
+        "why": "The anionic intermediate from C-2 attack has a major resonance contributor with the negative charge localized on nitrogen. Attack at C-3 cannot place the negative charge on nitrogen without disrupting conjugation."
+      },
+      {
+        "text": "C-2 is less sterically hindered than C-3",
+        "correct": false,
+        "why": "Steric factors are secondary to resonance charge stabilization by the ring nitrogen."
+      },
+      {
+        "text": "C-3 attack would cleave the benzene ring",
+        "correct": false,
+        "why": "C-3 attack does not cause ring cleavage."
+      },
+      {
+        "text": "Nitrogen acts as an electron donor to C-2",
+        "correct": false,
+        "why": "Nitrogen acts as an electron acceptor due to its high electronegativity."
+      }
+    ],
+    "accept": [],
+    "pattern": "C-2 and C-4 attack allow negative charge to be stabilized on nitrogen; C-2 is kinetically favored.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-078",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "If the C-2 position of quinoline is blocked by a methyl group (quinaldine / 2-methylquinoline), where does Chichibabin amination occur?",
+    "options": [
+      {
+        "text": "At C-4, yielding 4-amino-2-methylquinoline",
+        "correct": true,
+        "why": "C-4 is also activated toward nucleophilic attack because negative charge can be delocalized onto nitrogen; when C-2 is blocked, attack takes place at C-4."
+      },
+      {
+        "text": "At C-3",
+        "correct": false,
+        "why": "C-3 remains unactivated toward nucleophilic attack."
+      },
+      {
+        "text": "At C-6",
+        "correct": false,
+        "why": "Positions on the benzene ring do not undergo nucleophilic amination."
+      },
+      {
+        "text": "On the methyl group, forming a nitrene",
+        "correct": false,
+        "why": "Nucleophilic aromatic substitution occurs at C-4."
+      }
+    ],
+    "accept": [],
+    "pattern": "If C-2 of quinoline is blocked, nucleophilic substitution shifts to C-4.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-079",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "What is the product when quinoline is treated with n-butyllithium (n-BuLi) followed by aqueous workup and air oxidation?",
+    "options": [
+      {
+        "text": "2-Butylquinoline",
+        "correct": true,
+        "why": "Alkyllithium reagents act as strong nucleophiles attacking the electron-deficient C-2 position of quinoline."
+      },
+      {
+        "text": "3-Butylquinoline",
+        "correct": false,
+        "why": "C-3 is not activated toward nucleophiles."
+      },
+      {
+        "text": "5-Butylquinoline",
+        "correct": false,
+        "why": "The benzene ring does not undergo nucleophilic addition."
+      },
+      {
+        "text": "Quinoline N-oxide",
+        "correct": false,
+        "why": "Organolithiums do not oxidize nitrogen to N-oxides."
+      }
+    ],
+    "accept": [],
+    "pattern": "Organolithiums (RLi) attack quinoline at C-2 to give 2-substituted quinolines.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-080",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "Where does electrophilic aromatic substitution (e.g., nitration with HNO3/H2SO4) occur on quinoline?",
+    "options": [
+      {
+        "text": "At positions 5 and 8 on the benzene ring",
+        "correct": true,
+        "why": "In strongly acidic media, quinoline is protonated to the quinolinium cation. The positively charged pyridine ring is strongly deactivated, directing electrophiles to positions 5 and 8 of the less-deactivated benzene ring."
+      },
+      {
+        "text": "At position 2 on the pyridine ring",
+        "correct": false,
+        "why": "Position 2 is electron-deficient and unreactive toward electrophiles."
+      },
+      {
+        "text": "At position 3 on the pyridine ring",
+        "correct": false,
+        "why": "The entire heterocyclic ring is deactivated by protonation."
+      },
+      {
+        "text": "Exclusively at position 6 on the benzene ring",
+        "correct": false,
+        "why": "EAS occurs at positions 5 and 8, which provide the most resonance-stabilized Wheland intermediates."
+      }
+    ],
+    "accept": [],
+    "pattern": "Quinoline EAS in acid occurs at positions 5 and 8 on the carbocyclic ring (pyridinium ring is deactivated).",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-081",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "Why does electrophilic substitution of quinoline under acidic conditions occur on the benzene ring rather than the pyridine ring?",
+    "options": [
+      {
+        "text": "Protonation of nitrogen creates a quinolinium ion that severely deactivates the heterocyclic ring toward electrophiles",
+        "correct": true,
+        "why": "The full positive charge on nitrogen in the quinolinium ion strongly repels incoming electrophiles from the pyridine ring, leaving the benzene ring as the preferred site of attack."
+      },
+      {
+        "text": "The benzene ring is non-aromatic",
+        "correct": false,
+        "why": "The benzene ring is fully aromatic."
+      },
+      {
+        "text": "The pyridine ring is sterically blocked by the solvent",
+        "correct": false,
+        "why": "The selectivity is electronic, caused by protonation deactivation."
+      },
+      {
+        "text": "Nitrogen acts as an electrophile against the benzene ring",
+        "correct": false,
+        "why": "Nitrogen does not act as an external electrophile."
+      }
+    ],
+    "accept": [],
+    "pattern": "Acidic EAS: Quinoline -> quinolinium ion -> pyridine ring strongly deactivated -> EAS at C-5 and C-8 of benzene ring.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-082",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "What products are obtained upon nitrating quinoline with mixed nitric and sulfuric acids at 0 °C?",
+    "options": [
+      {
+        "text": "An almost equal mixture of 5-nitroquinoline and 8-nitroquinoline",
+        "correct": true,
+        "why": "Attack at positions 5 and 8 gives resonance-stabilized Wheland intermediates that preserve the aromaticity of the adjacent ring, yielding roughly equal amounts of 5- and 8-nitro isomers."
+      },
+      {
+        "text": "Pure 2-nitroquinoline",
+        "correct": false,
+        "why": "C-2 is deactivated toward electrophilic attack."
+      },
+      {
+        "text": "3-Nitroquinoline and 4-nitroquinoline",
+        "correct": false,
+        "why": "Positions 3 and 4 belong to the deactivated heterocyclic ring."
+      },
+      {
+        "text": "6-Nitroquinoline exclusively",
+        "correct": false,
+        "why": "Position 6 yields less stable intermediates than positions 5 and 8."
+      }
+    ],
+    "accept": [],
+    "pattern": "Quinoline + HNO3/H2SO4 -> 5-nitroquinoline + 8-nitroquinoline.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-083",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "What is the product when quinoline is oxidized vigorously with alkaline potassium permanganate (KMnO4)?",
+    "options": [
+      {
+        "text": "Pyridine-2,3-dicarboxylic acid (quinolinic acid)",
+        "correct": true,
+        "why": "The electron-rich benzene ring is cleaved preferentially by the oxidant, leaving the electron-deficient pyridine ring intact as quinolinic acid."
+      },
+      {
+        "text": "Phthalic acid",
+        "correct": false,
+        "why": "Phthalic acid would require destruction of the pyridine ring, but the benzene ring is more electron-rich and oxidized faster."
+      },
+      {
+        "text": "Quinoline N-oxide",
+        "correct": false,
+        "why": "Alkaline KMnO4 cleaves the carbocyclic ring rather than forming simple N-oxides."
+      },
+      {
+        "text": "Benzoic acid",
+        "correct": false,
+        "why": "Oxidation of quinoline yields pyridine-2,3-dicarboxylic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Oxidation of quinoline cleaves the more electron-rich benzene ring -> quinolinic acid (pyridine-2,3-dicarboxylic acid).",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(v)",
+    "check": true
+  },
+  {
+    "id": "CHM421-084",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "In isoquinoline, at which position does Chichibabin amination with sodium amide preferentially occur?",
+    "options": [
+      {
+        "text": "C-1",
+        "correct": true,
+        "why": "Position 1 lies between the benzene ring and nitrogen; attack by NH2- at C-1 allows immediate negative charge delocalization onto the adjacent nitrogen atom."
+      },
+      {
+        "text": "C-3",
+        "correct": false,
+        "why": "C-1 is much more activated toward nucleophiles than C-3 in isoquinoline."
+      },
+      {
+        "text": "C-4",
+        "correct": false,
+        "why": "C-4 is not activated for nucleophilic addition."
+      },
+      {
+        "text": "C-5",
+        "correct": false,
+        "why": "Positions on the benzene ring are unreactive toward nucleophiles."
+      }
+    ],
+    "accept": [],
+    "pattern": "Chichibabin amination of quinoline is at C-2; of isoquinoline is at C-1.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-085",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "In the Chichibabin amination of quinoline, the entering amide group attacks C-3 because of steric hindrance at C-2.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "The amide group attacks C-2 (not C-3) because negative charge can be delocalized onto the electronegative nitrogen atom."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Nucleophilic attack occurs at C-2, yielding 2-aminoquinoline."
+      }
+    ],
+    "accept": [],
+    "pattern": "Chichibabin amination targets C-2 (or C-4), never C-3.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-086",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "Quinoline is more susceptible to nucleophilic aromatic substitution than benzene.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Quinoline's pyridine ring is pi-deficient due to the electronegative nitrogen atom, making positions 2 and 4 highly susceptible to nucleophilic attack."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "Benzene is electron-rich and virtually inert to nucleophilic substitution, whereas quinoline undergoes it readily."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pi-deficient heterocycles (quinoline, pyridine) undergo nucleophilic substitution far more readily than benzene.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-087",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "fill",
+    "question": "What is the primary amine product formed when quinoline undergoes the Chichibabin reaction with sodium amide?",
+    "options": [],
+    "accept": [
+      "2-aminoquinoline",
+      "2 aminoquinoline"
+    ],
+    "why": "Nucleophilic attack of amide ion at C-2 followed by hydride elimination and hydrolysis gives 2-aminoquinoline.",
+    "pattern": "Quinoline + NaNH2 -> 2-aminoquinoline.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-088",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "Which ring of quinoline is selectively hydrogenated when reduced with tin and hydrochloric acid (Sn/HCl)?",
+    "options": [
+      {
+        "text": "The pyridine ring, producing 1,2,3,4-tetrahydroquinoline",
+        "correct": true,
+        "why": "The heterocyclic ring has lower resonance energy and is more easily reduced than the benzene ring, yielding 1,2,3,4-tetrahydroquinoline."
+      },
+      {
+        "text": "The benzene ring, producing 5,6,7,8-tetrahydroquinoline",
+        "correct": false,
+        "why": "Reducing the benzene ring requires severe catalytic conditions with platinum."
+      },
+      {
+        "text": "Both rings simultaneously, producing decahydroquinoline",
+        "correct": false,
+        "why": "Complete reduction requires strong catalytic hydrogenation (H2/Pt under pressure)."
+      },
+      {
+        "text": "Neither ring; quinoline cannot be reduced",
+        "correct": false,
+        "why": "Quinoline is readily reduced in its heterocyclic ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "Mild reduction of quinoline targets the heterocyclic pyridine ring -> 1,2,3,4-tetrahydroquinoline.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(v)",
+    "check": true
+  },
+  {
+    "id": "CHM421-089",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "Passing two moles of acetylene and one mole of ammonia through a red-hot tube [2 HC≡CH + NH3] yields which heterocycle?",
+    "options": [
+      {
+        "text": "Pyrrole",
+        "correct": true,
+        "why": "Thermal condensation of two molecules of acetylene with ammonia yields pyrrole with elimination of hydrogen gas: 2 C2H2 + NH3 -> C4H5N + H2."
+      },
+      {
+        "text": "Pyridine",
+        "correct": false,
+        "why": "Pyridine synthesis from alkynes typically requires three alkyne molecules or two alkynes plus hydrogen cyanide (HCN)."
+      },
+      {
+        "text": "Piperidine",
+        "correct": false,
+        "why": "Piperidine is a saturated six-membered ring."
+      },
+      {
+        "text": "Imidazole",
+        "correct": false,
+        "why": "Imidazole requires two nitrogen atoms."
+      }
+    ],
+    "accept": [],
+    "pattern": "2 HC≡CH + NH3 (heat/catalyst) -> Pyrrole + H2.",
+    "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-090",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "In the classical synthesis of pyrrole from acetylene and ammonia [2 HC≡CH + NH3 -> Pyrrole + ?], what inorganic byproduct is eliminated?",
+    "options": [
+      {
+        "text": "Hydrogen gas (H2)",
+        "correct": true,
+        "why": "Two acetylene molecules (C4H4) plus ammonia (NH3) give C4H7N. Pyrrole is C4H5N, meaning one molecule of H2 is eliminated."
+      },
+      {
+        "text": "Water (H2O)",
+        "correct": false,
+        "why": "No oxygen atoms are present in the reactants."
+      },
+      {
+        "text": "Nitrogen gas (N2)",
+        "correct": false,
+        "why": "Nitrogen is incorporated into the pyrrole ring."
+      },
+      {
+        "text": "Methane (CH4)",
+        "correct": false,
+        "why": "All four carbon atoms of the two acetylene molecules form the ring carbons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Balancing: 2 C2H2 + NH3 -> C4H5N + H2. Byproduct is H2.",
+    "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-091",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "What starting materials are utilized in the classical Paal-Knorr synthesis of substituted pyrroles?",
+    "options": [
+      {
+        "text": "A 1,4-dicarbonyl compound (1,4-diketone or 1,4-dialdehyde) and ammonia or a primary amine",
+        "correct": true,
+        "why": "Condensation of a 1,4-diketone with ammonia or a primary amine followed by cyclodehydration is the hallmark of the Paal-Knorr pyrrole synthesis."
+      },
+      {
+        "text": "A 1,3-dicarbonyl compound and hydrazine",
+        "correct": false,
+        "why": "1,3-Diketones with hydrazine yield pyrazoles."
+      },
+      {
+        "text": "An alpha-haloketone and an amine",
+        "correct": false,
+        "why": "This is part of the Hantzsch pyrrole synthesis."
+      },
+      {
+        "text": "A 1,5-diketone and ammonia",
+        "correct": false,
+        "why": "1,5-Dicarbonyls with ammonia yield dihydropyridines/pyridines."
+      }
+    ],
+    "accept": [],
+    "pattern": "Paal-Knorr pyrrole = 1,4-dicarbonyl + NH3 or RNH2.",
+    "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-092",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "What is the product obtained when 2,5-hexanedione (acetonylacetone) is heated with ammonia (NH3) under Paal-Knorr conditions?",
+    "options": [
+      {
+        "text": "2,5-Dimethylpyrrole",
+        "correct": true,
+        "why": "2,5-Hexanedione is a 1,4-diketone. Cyclization with ammonia introduces a nitrogen atom at position 1 and leaves methyl groups at C-2 and C-5."
+      },
+      {
+        "text": "2,5-Dimethylfuran",
+        "correct": false,
+        "why": "2,5-Dimethylfuran is formed when 2,5-hexanedione is treated with dehydrating agents (P2O5), not ammonia."
+      },
+      {
+        "text": "2,5-Dimethylthiophene",
+        "correct": false,
+        "why": "2,5-Dimethylthiophene is formed when treated with P4S10 or Lawesson's reagent."
+      },
+      {
+        "text": "2,5-Dimethylpyridine",
+        "correct": false,
+        "why": "1,4-Diketones yield five-membered rings, not six-membered pyridines."
+      }
+    ],
+    "accept": [],
+    "pattern": "2,5-hexanedione + NH3 -> 2,5-dimethylpyrrole.",
+    "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-093",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "Which reagent is used in the Paal-Knorr synthesis to convert a 1,4-diketone into a furan derivative?",
+    "options": [
+      {
+        "text": "Phosphorus pentoxide (P2O5) or concentrated sulfuric acid",
+        "correct": true,
+        "why": "Dehydrating agents like P2O5 or H2SO4 induce cyclodehydration of the bis-enol form of a 1,4-diketone to yield a furan."
+      },
+      {
+        "text": "Ammonia (NH3)",
+        "correct": false,
+        "why": "Ammonia yields a pyrrole."
+      },
+      {
+        "text": "Phosphorus pentasulfide (P4S10)",
+        "correct": false,
+        "why": "P4S10 introduces sulfur to yield a thiophene."
+      },
+      {
+        "text": "Sodium borohydride (NaBH4)",
+        "correct": false,
+        "why": "NaBH4 reduces ketones to alcohols without forming aromatic furans."
+      }
+    ],
+    "accept": [],
+    "pattern": "1,4-diketone + P2O5 (dehydration) -> Furan.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM421-094",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "Which reagent converts a 1,4-dicarbonyl compound into a thiophene derivative in the Paal-Knorr synthesis?",
+    "options": [
+      {
+        "text": "Phosphorus pentasulfide (P4S10) or Lawesson's reagent",
+        "correct": true,
+        "why": "Thionating agents like P4S10 or Lawesson's reagent replace carbonyl oxygens with sulfur, followed by cyclization to form thiophenes."
+      },
+      {
+        "text": "Sulfuric acid",
+        "correct": false,
+        "why": "Sulfuric acid acts as a dehydrating agent to form furans."
+      },
+      {
+        "text": "Thionyl chloride (SOCl2)",
+        "correct": false,
+        "why": "Thionyl chloride converts alcohols to alkyl chlorides."
+      },
+      {
+        "text": "Sodium sulfide in water",
+        "correct": false,
+        "why": "P4S10 or Lawesson's reagent is the standard reagent for Paal-Knorr thiophene synthesis."
+      }
+    ],
+    "accept": [],
+    "pattern": "1,4-diketone + P4S10 -> Thiophene.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(iv)",
+    "check": true
+  },
+  {
+    "id": "CHM421-095",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "The Knorr pyrrole synthesis involves the condensation of which two components?",
+    "options": [
+      {
+        "text": "An alpha-aminoketone and a compound containing an active methylene group (such as a beta-dicarbonyl)",
+        "correct": true,
+        "why": "The Knorr synthesis condenses an alpha-aminoketone with a beta-ketoester or beta-diketone to yield a pyrrole derivative."
+      },
+      {
+        "text": "Acetylene and ammonia",
+        "correct": false,
+        "why": "Acetylene + ammonia is the high-temperature catalytic synthesis."
+      },
+      {
+        "text": "Aniline and glycerol",
+        "correct": false,
+        "why": "Aniline and glycerol are used in the Skraup quinoline synthesis."
+      },
+      {
+        "text": "A 1,4-diketone and hydrazine",
+        "correct": false,
+        "why": "This yields a pyridazine derivative."
+      }
+    ],
+    "accept": [],
+    "pattern": "Knorr pyrrole synthesis: alpha-aminoketone + beta-dicarbonyl compound.",
+    "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM421-096",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "Which of the following describes the reactants used in the Skraup synthesis of quinoline?",
+    "options": [
+      {
+        "text": "Aniline, glycerol, concentrated sulfuric acid, and an oxidizing agent (such as nitrobenzene or FeSO4)",
+        "correct": true,
+        "why": "Glycerol is dehydrated by H2SO4 to acrolein, which undergoes conjugate addition with aniline followed by acid-catalyzed cyclization and oxidation to quinoline."
+      },
+      {
+        "text": "Acetylene, ammonia, and oxygen",
+        "correct": false,
+        "why": "These are not used in Skraup synthesis."
+      },
+      {
+        "text": "Benzaldehyde, acetone, and sodium hydroxide",
+        "correct": false,
+        "why": "This forms aldol condensation products."
+      },
+      {
+        "text": "1,4-Diketone and ammonia",
+        "correct": false,
+        "why": "This is the Paal-Knorr pyrrole synthesis."
+      }
+    ],
+    "accept": [],
+    "pattern": "Skraup synthesis of quinoline: Aniline + Glycerol + H2SO4 + Oxidizing agent (PhNO2).",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(v)",
+    "check": true
+  },
+  {
+    "id": "CHM421-097",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "What intermediate alpha,beta-unsaturated aldehyde is generated in situ from glycerol in the Skraup quinoline synthesis?",
+    "options": [
+      {
+        "text": "Acrolein (propenal)",
+        "correct": true,
+        "why": "Concentrated H2SO4 dehydrates glycerol (1,2,3-propanetriol) into acrolein (CH2=CH-CHO), which then reacts with aniline."
+      },
+      {
+        "text": "Crotonaldehyde",
+        "correct": false,
+        "why": "Crotonaldehyde is formed in the Doebner-Miller synthesis from acetaldehyde."
+      },
+      {
+        "text": "Cinnamaldehyde",
+        "correct": false,
+        "why": "Cinnamaldehyde contains a phenyl substituent."
+      },
+      {
+        "text": "Acetaldehyde",
+        "correct": false,
+        "why": "Glycerol dehydration yields the 3-carbon unsaturated aldehyde acrolein."
+      }
+    ],
+    "accept": [],
+    "pattern": "Skraup intermediate: Glycerol - 2 H2O -> Acrolein (CH2=CH-CHO).",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(v)",
+    "check": true
+  },
+  {
+    "id": "CHM421-098",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "In the Friedlander synthesis of quinolines, 2-aminobenzaldehyde is condensed with:",
+    "options": [
+      {
+        "text": "An aldehyde or ketone possessing an alpha-methylene group (-CH2-CO-)",
+        "correct": true,
+        "why": "Base-catalyzed condensation of 2-aminobenzaldehyde with a carbonyl having an active alpha-CH2 group yields substituted quinolines."
+      },
+      {
+        "text": "Ammonia and acetylene",
+        "correct": false,
+        "why": "Friedlander uses ortho-aminoaryl carbonyls."
+      },
+      {
+        "text": "Glycerol and sulfuric acid",
+        "correct": false,
+        "why": "Glycerol is used in the Skraup synthesis."
+      },
+      {
+        "text": "Formic acid and hydrogen peroxide",
+        "correct": false,
+        "why": "These are oxidizing reagents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Friedlander quinoline: 2-aminobenzaldehyde + carbonyl compound with alpha-hydrogens.",
+    "source": "CHM 421 Test 01/04/2026 Q1(b)(v)",
+    "check": true
+  },
+  {
+    "id": "CHM421-099",
+    "topic": "heterocyclic synthesis",
+    "type": "mcq",
+    "question": "Reaction of a 1,4-diketone with ammonia under Paal-Knorr conditions produces a six-membered pyridine ring.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "1,4-Diketones with ammonia produce five-membered pyrrole rings; six-membered pyridines require 1,5-dicarbonyl compounds."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "1,4-Diketones yield five-membered pyrroles, not six-membered pyridines."
+      }
+    ],
+    "accept": [],
+    "pattern": "1,4-dicarbonyl + NH3 = 5-membered pyrrole (not 6-membered pyridine).",
+    "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-100",
+    "topic": "heterocyclic synthesis",
+    "type": "fill",
+    "question": "What heterocycle is synthesized by passing two molecules of acetylene and one molecule of ammonia through a heated tube?",
+    "options": [],
+    "accept": [
+      "pyrrole"
+    ],
+    "why": "Two moles of acetylene (C2H2) condense with ammonia (NH3) at elevated temperatures over a catalyst to yield pyrrole and hydrogen gas.",
+    "pattern": "2 HC≡CH + NH3 -> pyrrole + H2.",
+    "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": false
+  }
+]

@@ -3,5 +3,10 @@
     "code": "CHM415",
     "title": "Inorganic Chemistry — C.A. Test Drill",
     "file": "CHM415.json"
+  },
+  {
+    "code": "CHM421",
+    "title": "Heterocyclic Chemistry — Test Drill",
+    "file": "CHM421.json"
   }
 ]
