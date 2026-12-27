@@ -23,5 +23,10 @@
     "code": "CHM422",
     "title": "Physical Organic Chemistry — Test Drill",
     "file": "CHM422.json"
+  },
+  {
+    "code": "CHM406",
+    "title": "Reaction Kinetics — Test Drill",
+    "file": "CHM406.json"
   }
 ]

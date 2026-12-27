@@ -1,0 +1,1485 @@
+[
+  {
+    "id": "CHM406-001",
+    "topic": "reaction rates and stoichiometry",
+    "type": "mcq",
+    "question": "What is the general definition of the rate of a chemical reaction for a reaction aA -> products?",
+    "options": [
+      {
+        "text": "The change in concentration of a reactant or product per unit time: Rate = -(1/a) * (d[A]/dt)",
+        "correct": true,
+        "why": "Rate is defined as the time rate of change of concentration divided by the stoichiometric coefficient, with a minus sign for reactants so that the rate is positive."
+      },
+      {
+        "text": "The total mass of reactants divided by the volume of the reaction vessel",
+        "correct": false,
+        "why": "This is mass concentration, not reaction rate."
+      },
+      {
+        "text": "The equilibrium constant divided by temperature",
+        "correct": false,
+        "why": "Equilibrium constant is a thermodynamic property."
+      },
+      {
+        "text": "The total time required for a reaction to reach completion",
+        "correct": false,
+        "why": "Total time is a duration, not a rate (which has units of concentration/time)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Reaction rate = change in concentration per unit time: Rate = -(1/a) * d[A]/dt.",
+    "source": "CHM 406 Exam 2024/2025 Q1(a)",
+    "check": false
+  },
+  {
+    "id": "CHM406-002",
+    "topic": "reaction rates and stoichiometry",
+    "type": "mcq",
+    "question": "For the gas-phase oxidation of ammonia: 4 NH3(g) + 5 O2(g) -> 4 NO(g) + 6 H2O(g), how is the rate of reaction correctly expressed in terms of reactants and products?",
+    "options": [
+      {
+        "text": "Rate = -(1/4)*d[NH3]/dt = -(1/5)*d[O2]/dt = +(1/4)*d[NO]/dt = +(1/6)*d[H2O]/dt",
+        "correct": true,
+        "why": "Each term is divided by its stoichiometric coefficient, with negative signs for consumed reactants and positive signs for produced products."
+      },
+      {
+        "text": "Rate = -4*d[NH3]/dt = -5*d[O2]/dt = +4*d[NO]/dt = +6*d[H2O]/dt",
+        "correct": false,
+        "why": "Stoichiometric coefficients must appear in the denominator as fractions (1/n), not multipliers."
+      },
+      {
+        "text": "Rate = +d[NH3]/dt = +d[O2]/dt = -d[NO]/dt = -d[H2O]/dt",
+        "correct": false,
+        "why": "Signs are reversed and coefficients are omitted."
+      },
+      {
+        "text": "Rate = d[NO]/dt * d[H2O]/dt / (d[NH3]/dt * d[O2]/dt)",
+        "correct": false,
+        "why": "This resembles an equilibrium expression, not differential rates."
+      }
+    ],
+    "accept": [],
+    "pattern": "Stoichiometric rate: divide each rate by its coefficient; minus for reactants, plus for products.",
+    "source": "CHM 406 Exam 2024/2025 Q1(b)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM406-003",
+    "topic": "reaction rates and stoichiometry",
+    "type": "mcq",
+    "question": "In the reaction 4 NH3 + 5 O2 -> 4 NO + 6 H2O, if oxygen is disappearing at a rate of 0.100 mol/(L·s), at what rate is water (H2O) appearing?",
+    "options": [
+      {
+        "text": "0.120 mol/(L·s)",
+        "correct": true,
+        "why": "-(1/5)*d[O2]/dt = +(1/6)*d[H2O]/dt => d[H2O]/dt = (6/5) * (-d[O2]/dt) = (6/5) * 0.100 = 0.120 mol/(L·s)."
+      },
+      {
+        "text": "0.100 mol/(L·s)",
+        "correct": false,
+        "why": "Water appears faster than oxygen disappears because its coefficient is 6 vs 5."
+      },
+      {
+        "text": "0.083 mol/(L·s)",
+        "correct": false,
+        "why": "(5/6) * 0.100 = 0.083 is the inverted ratio."
+      },
+      {
+        "text": "0.600 mol/(L·s)",
+        "correct": false,
+        "why": "Calculation error."
+      }
+    ],
+    "accept": [],
+    "pattern": "d[H2O]/dt = (6/5) * (-d[O2]/dt) = 1.2 * 0.100 = 0.120 M/s.",
+    "source": "CHM 406 Exam 2024/2025 Q1(b)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM406-004",
+    "topic": "reaction rates and stoichiometry",
+    "type": "mcq",
+    "question": "For the reduction of nitric oxide: 2 NO(g) + 2 H2(g) -> N2(g) + 2 H2O(g), which expression correctly equates the rates of consumption and formation?",
+    "options": [
+      {
+        "text": "Rate = -(1/2)*d[NO]/dt = -(1/2)*d[H2]/dt = +d[N2]/dt = +(1/2)*d[H2O]/dt",
+        "correct": true,
+        "why": "Stoichiometric coefficients: NO is 2, H2 is 2, N2 is 1, H2O is 2; reactants are negative, products are positive."
+      },
+      {
+        "text": "Rate = -2*d[NO]/dt = -2*d[H2]/dt = +d[N2]/dt = +2*d[H2O]/dt",
+        "correct": false,
+        "why": "Coefficients must be divided, not multiplied."
+      },
+      {
+        "text": "Rate = -d[NO]/dt = -d[H2]/dt = +d[N2]/dt",
+        "correct": false,
+        "why": "Omits the factor of 1/2 for NO and H2."
+      },
+      {
+        "text": "Rate = d[N2]/dt / d[NO]/dt",
+        "correct": false,
+        "why": "Incorrect mathematical formulation."
+      }
+    ],
+    "accept": [],
+    "pattern": "2 NO + 2 H2 -> N2 + 2 H2O: Rate = -(1/2)d[NO]/dt = -(1/2)d[H2]/dt = d[N2]/dt = (1/2)d[H2O]/dt.",
+    "source": "CHM 406 Exam 2024/2025 Q1(b)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM406-005",
+    "topic": "reaction rates and stoichiometry",
+    "type": "mcq",
+    "question": "What is the SI unit of the rate constant (k) for a second-order reaction whose rate equation is Rate = k * [A]^2?",
+    "options": [
+      {
+        "text": "L·mol^-1·s^-1  (or M^-1·s^-1)",
+        "correct": true,
+        "why": "Rate = k*[A]^2 => k = Rate / [A]^2 = (mol·L^-1·s^-1) / (mol·L^-1)^2 = L·mol^-1·s^-1 (M^-1·s^-1)."
+      },
+      {
+        "text": "s^-1",
+        "correct": false,
+        "why": "s^-1 is the unit for a first-order rate constant."
+      },
+      {
+        "text": "mol·L^-1·s^-1",
+        "correct": false,
+        "why": "mol·L^-1·s^-1 is the unit for a zero-order rate constant."
+      },
+      {
+        "text": "L^2·mol^-2·s^-1",
+        "correct": false,
+        "why": "L^2·mol^-2·s^-1 is the unit for a third-order rate constant."
+      }
+    ],
+    "accept": [],
+    "pattern": "General unit of k = (mol/L)^(1-n) * s^-1. For n = 2: L/(mol·s) = M^-1·s^-1.",
+    "source": "CHM 406 Exam 2024/2025 Q1(c)",
+    "check": false
+  },
+  {
+    "id": "CHM406-006",
+    "topic": "reaction rates and stoichiometry",
+    "type": "fill",
+    "question": "What are the units of the rate constant (k) for a first-order chemical reaction?",
+    "options": [],
+    "accept": [
+      "s^-1",
+      "1/s",
+      "s-1",
+      "per second"
+    ],
+    "why": "For n = 1: (mol/L)^(1-1) * s^-1 = s^-1.",
+    "pattern": "First-order rate constant unit is s^-1.",
+    "source": "CHM 406 Exam 2024/2025 Q1(c)",
+    "check": false
+  },
+  {
+    "id": "CHM406-007",
+    "topic": "mechanisms and molecularity",
+    "type": "mcq",
+    "question": "In chemical kinetics, how does 'reaction molecularity' differ fundamentally from 'reaction order'?",
+    "options": [
+      {
+        "text": "Molecularity is the theoretical number of reactant particles colliding in an elementary step (always a positive integer: 1, 2, or 3), whereas reaction order is an experimentally determined exponent in the rate law (can be zero, fractional, or negative)",
+        "correct": true,
+        "why": "Molecularity is deduced from an elementary mechanism; reaction order is determined empirically from rate measurements."
+      },
+      {
+        "text": "Molecularity is determined by experiment, while reaction order is theoretical",
+        "correct": false,
+        "why": "The definitions are reversed: order is empirical, molecularity is theoretical."
+      },
+      {
+        "text": "Molecularity can be fractional, but order is always an integer",
+        "correct": false,
+        "why": "Molecularity cannot be fractional (half a molecule cannot collide)."
+      },
+      {
+        "text": "They are completely identical and interchangeable terms",
+        "correct": false,
+        "why": "They have distinct physical and mathematical meanings."
+      }
+    ],
+    "accept": [],
+    "pattern": "Molecularity: theoretical, integer for elementary step. Order: experimental exponent, can be zero or fractional.",
+    "source": "CHM 406 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM406-008",
+    "topic": "mechanisms and molecularity",
+    "type": "mcq",
+    "question": "Consider the proposed two-step mechanism: Step 1: O3 + NO2 -> NO3 + O2 (Slow); Step 2: NO3 + NO2 -> N2O5 (Fast). What is the overall stoichiometric equation for this reaction?",
+    "options": [
+      {
+        "text": "O3 + 2 NO2 -> N2O5 + O2",
+        "correct": true,
+        "why": "Adding Step 1 and Step 2 and canceling the intermediate NO3 gives: O3 + 2 NO2 -> N2O5 + O2."
+      },
+      {
+        "text": "O3 + NO2 -> NO3 + O2",
+        "correct": false,
+        "why": "This is only Step 1."
+      },
+      {
+        "text": "2 O3 + NO2 -> N2O5 + 2 O2",
+        "correct": false,
+        "why": "Incorrect stoichiometry for ozone."
+      },
+      {
+        "text": "NO3 + NO2 -> N2O5",
+        "correct": false,
+        "why": "This is only Step 2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Add elementary steps and cancel intermediate NO3: O3 + 2 NO2 -> N2O5 + O2.",
+    "source": "CHM 406 Exam 2024/2025 Q2(b)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM406-009",
+    "topic": "mechanisms and molecularity",
+    "type": "mcq",
+    "question": "In the proposed mechanism: Step 1: O3 + NO2 -> NO3 + O2 (Slow); Step 2: NO3 + NO2 -> N2O5 (Fast), which species acts as a reactive intermediate?",
+    "options": [
+      {
+        "text": "NO3 (nitrate radical)",
+        "correct": true,
+        "why": "NO3 is formed in Step 1 and consumed in Step 2; it does not appear in the overall balanced equation."
+      },
+      {
+        "text": "O3 (ozone)",
+        "correct": false,
+        "why": "O3 is a starting reactant."
+      },
+      {
+        "text": "NO2 (nitrogen dioxide)",
+        "correct": false,
+        "why": "NO2 is a starting reactant."
+      },
+      {
+        "text": "N2O5 (dinitrogen pentoxide)",
+        "correct": false,
+        "why": "N2O5 is a final product."
+      }
+    ],
+    "accept": [],
+    "pattern": "An intermediate is produced in an early step and consumed in a later step: NO3.",
+    "source": "CHM 406 Exam 2024/2025 Q2(b)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM406-010",
+    "topic": "mechanisms and molecularity",
+    "type": "mcq",
+    "question": "For the mechanism: Step 1: O3 + NO2 -> NO3 + O2 (Slow); Step 2: NO3 + NO2 -> N2O5 (Fast), what is the rate law for the overall reaction and what is its overall reaction order?",
+    "options": [
+      {
+        "text": "Rate = k * [O3] * [NO2], and the overall order is 2 (second order)",
+        "correct": true,
+        "why": "The slow step is the rate-determining step: Rate = k1*[O3]*[NO2]. The exponents sum to 1 + 1 = 2."
+      },
+      {
+        "text": "Rate = k * [O3] * [NO2]^2, order = 3",
+        "correct": false,
+        "why": "The overall stoichiometry is 3, but the rate law is dictated by the slow step."
+      },
+      {
+        "text": "Rate = k * [NO3] * [NO2], order = 2",
+        "correct": false,
+        "why": "Intermediates cannot appear in final macroscopic rate laws."
+      },
+      {
+        "text": "Rate = k * [O3], order = 1",
+        "correct": false,
+        "why": "Both O3 and NO2 participate in the slow step."
+      }
+    ],
+    "accept": [],
+    "pattern": "Overall rate law is determined by the slow step: Rate = k[O3][NO2] (overall order = 2).",
+    "source": "CHM 406 Exam 2024/2025 Q2(b)(iii,iv)",
+    "check": false
+  },
+  {
+    "id": "CHM406-011",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "What is the integrated rate equation for a first-order chemical reaction -d[A]/dt = k*[A]?",
+    "options": [
+      {
+        "text": "ln([A]0 / [A]t) = k * t   or   [A]t = [A]0 * exp(-k * t)",
+        "correct": true,
+        "why": "Integrating d[A]/[A] = -k dt from [A]0 to [A]t yields ln([A]t / [A]0) = -kt, which rearranges to ln([A]0 / [A]t) = kt."
+      },
+      {
+        "text": "(1 / [A]t) - (1 / [A]0) = k * t",
+        "correct": false,
+        "why": "This is the integrated rate equation for a second-order reaction."
+      },
+      {
+        "text": "[A]0 - [A]t = k * t",
+        "correct": false,
+        "why": "This is the integrated rate equation for a zero-order reaction."
+      },
+      {
+        "text": "ln([A]0 / [A]t) = 2 * k * t^2",
+        "correct": false,
+        "why": "The time dependence is strictly linear in kt."
+      }
+    ],
+    "accept": [],
+    "pattern": "First-order integrated rate law: ln([A]0/[A]t) = kt or [A]t = [A]0*e^(-kt).",
+    "source": "CHM 406 Exam 2024/2025 Q3(a)",
+    "check": false
+  },
+  {
+    "id": "CHM406-012",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "What is the expression for the half-life (t1/2) of a first-order chemical reaction?",
+    "options": [
+      {
+        "text": "t1/2 = ln(2) / k ≈ 0.693 / k (independent of initial concentration)",
+        "correct": true,
+        "why": "When [A]t = [A]0 / 2, ln(2) = k*t1/2 => t1/2 = 0.693 / k, which has no dependence on [A]0."
+      },
+      {
+        "text": "t1/2 = 1 / (k * [A]0)",
+        "correct": false,
+        "why": "This is the half-life of a second-order reaction."
+      },
+      {
+        "text": "t1/2 = [A]0 / (2 * k)",
+        "correct": false,
+        "why": "This is the half-life of a zero-order reaction."
+      },
+      {
+        "text": "t1/2 = k / 0.693",
+        "correct": false,
+        "why": "Rate constant k belongs in the denominator."
+      }
+    ],
+    "accept": [],
+    "pattern": "First-order half-life: t1/2 = 0.693 / k (constant, independent of [A]0).",
+    "source": "CHM 406 Exam 2024/2025 Q3(a)",
+    "check": false
+  },
+  {
+    "id": "CHM406-013",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "In the decomposition of dinitrogen pentoxide at 45 °C: 2 N2O5 -> 4 NO2 + O2, the reaction is first-order in [N2O5]. If 90% of the N2O5 reacts in 3600 seconds, what is the value of the rate constant k?",
+    "options": [
+      {
+        "text": "6.40 x 10^-4 s^-1",
+        "correct": true,
+        "why": "When 90% reacts, 10% remains ([A]t = 0.10*[A]0). k = (1/t)*ln([A]0/[A]t) = (1/3600)*ln(1/0.10) = (2.3026 / 3600) = 6.396 x 10^-4 s^-1 ≈ 6.40 x 10^-4 s^-1."
+      },
+      {
+        "text": "2.50 x 10^-3 s^-1",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "1.28 x 10^-4 s^-1",
+        "correct": false,
+        "why": "Divided by wrong factor."
+      },
+      {
+        "text": "9.00 x 10^-4 s^-1",
+        "correct": false,
+        "why": "Used percentage directly instead of logarithmic ratio."
+      }
+    ],
+    "accept": [],
+    "pattern": "k = ln(1 / 0.10) / 3600 = 2.3026 / 3600 = 6.40e-4 s^-1.",
+    "source": "CHM 406 Exam 2024/2025 Q4(a)",
+    "check": false
+  },
+  {
+    "id": "CHM406-014",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "A first-order chemical reaction is 15% complete in 20.0 minutes. How long will it take for the reaction to be 60% complete?",
+    "options": [
+      {
+        "text": "112.8 minutes",
+        "correct": true,
+        "why": "k = ln(1 / 0.85) / 20.0 = 0.16252 / 20.0 = 0.008126 min^-1. For 60% complete, 40% remains: t = ln(1 / 0.40) / k = ln(2.5) / 0.008126 = 0.91629 / 0.008126 = 112.76 minutes."
+      },
+      {
+        "text": "80.0 minutes",
+        "correct": false,
+        "why": "Linear extrapolation (20 * 60/15) is invalid for exponential first-order kinetics."
+      },
+      {
+        "text": "45.2 minutes",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "150.0 minutes",
+        "correct": false,
+        "why": "Overestimate."
+      }
+    ],
+    "accept": [],
+    "pattern": "k = ln(1/0.85)/20 = 0.008126 min^-1 => t = ln(1/0.40)/k = 112.8 min.",
+    "source": "CHM 406 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM406-015",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "What is the integrated rate equation for a second-order reaction of the type 2A -> products (or A + B -> products with equal initial concentrations)?",
+    "options": [
+      {
+        "text": "(1 / [A]t) - (1 / [A]0) = k * t",
+        "correct": true,
+        "why": "Integrating -d[A]/[A]^2 = k dt gives 1/[A]t - 1/[A]0 = kt."
+      },
+      {
+        "text": "ln([A]0 / [A]t) = k * t",
+        "correct": false,
+        "why": "This is first-order."
+      },
+      {
+        "text": "[A]0 - [A]t = k * t",
+        "correct": false,
+        "why": "This is zero-order."
+      },
+      {
+        "text": "(1 / [A]t^2) - (1 / [A]0^2) = 2 * k * t",
+        "correct": false,
+        "why": "This corresponds to third-order kinetics."
+      }
+    ],
+    "accept": [],
+    "pattern": "Second-order integrated rate law: 1/[A]t - 1/[A]0 = kt.",
+    "source": "CHM 406 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-016",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "How does the half-life (t1/2) of a second-order reaction depend on the initial concentration [A]0?",
+    "options": [
+      {
+        "text": "It is inversely proportional to the initial concentration: t1/2 = 1 / (k * [A]0)",
+        "correct": true,
+        "why": "Setting [A]t = [A]0 / 2 in 1/[A]t - 1/[A]0 = kt gives 2/[A]0 - 1/[A]0 = 1/[A]0 = k*t1/2 => t1/2 = 1 / (k*[A]0)."
+      },
+      {
+        "text": "It is directly proportional to initial concentration: t1/2 = [A]0 / (2*k)",
+        "correct": false,
+        "why": "Direct proportionality applies to zero-order reactions."
+      },
+      {
+        "text": "It is completely independent of initial concentration",
+        "correct": false,
+        "why": "Independence of initial concentration applies only to first-order reactions."
+      },
+      {
+        "text": "It is inversely proportional to the square of initial concentration",
+        "correct": false,
+        "why": "Inverse square dependence applies to third-order reactions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Second-order half-life: t1/2 = 1 / (k * [A]0).",
+    "source": "CHM 406 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-017",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "According to the fundamental postulates of Collision Theory, what two conditions must colliding reactant molecules satisfy for a reaction to occur?",
+    "options": [
+      {
+        "text": "They must possess kinetic energy greater than or equal to the activation energy (E >= Ea), and they must collide with proper steric orientation",
+        "correct": true,
+        "why": "Collisions with insufficient energy or incorrect geometry are elastic and do not lead to chemical reaction."
+      },
+      {
+        "text": "They must be ionized and illuminated with UV light",
+        "correct": false,
+        "why": "Thermal collisions of neutral molecules can react without light."
+      },
+      {
+        "text": "They must be in the solid phase and at zero Kelvin",
+        "correct": false,
+        "why": "At 0 K molecules have zero thermal kinetic energy."
+      },
+      {
+        "text": "They must possess identical masses and zero velocity",
+        "correct": false,
+        "why": "Collisions require relative velocity."
+      }
+    ],
+    "accept": [],
+    "pattern": "Collision theory requirements: Energy >= Ea AND proper steric orientation.",
+    "source": "CHM 406 Exam 2024/2025 Q3(c)",
+    "check": false
+  },
+  {
+    "id": "CHM406-018",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "What is the role of a positive catalyst in a chemical reaction?",
+    "options": [
+      {
+        "text": "It provides an alternative reaction pathway with a lower activation energy (Ea), increasing both forward and reverse rates without being consumed or changing Keq",
+        "correct": true,
+        "why": "A catalyst speeds up the rate by lowering Ea; it does not change thermodynamic free energy (Delta G) or equilibrium constant (Keq = kf / kr)."
+      },
+      {
+        "text": "It shifts the equilibrium position to produce 100% yield of products",
+        "correct": false,
+        "why": "A catalyst accelerates the approach to equilibrium but does not alter the equilibrium position."
+      },
+      {
+        "text": "It increases the temperature of the reaction mixture",
+        "correct": false,
+        "why": "Catalysis is an electronic/pathway effect, not internal heating."
+      },
+      {
+        "text": "It is consumed stoichiometrically as a major reactant",
+        "correct": false,
+        "why": "A catalyst is regenerated at the end of the catalytic cycle."
+      }
+    ],
+    "accept": [],
+    "pattern": "Catalysts lower Ea for both forward and reverse paths; they do not alter Delta G or Keq.",
+    "source": "CHM 406 Exam 2024/2025 Q3(b)",
+    "check": false
+  },
+  {
+    "id": "CHM406-019",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "What is a major limitation of simple collision theory when applied to reactions of complex polyatomic organic molecules?",
+    "options": [
+      {
+        "text": "It treats molecules as hard, structureless spheres and fails to account for complex internal vibrational modes, conformational flexibility, and tight steric requirements",
+        "correct": true,
+        "why": "For polyatomic molecules, only a tiny fraction of collisions have the precise geometric alignment required, causing the experimental rate to be much lower than the simple hard-sphere collision frequency unless a steric factor P << 1 is introduced."
+      },
+      {
+        "text": "It violates the law of conservation of mass",
+        "correct": false,
+        "why": "Collision theory does not violate mass conservation."
+      },
+      {
+        "text": "It cannot predict the gas constant R",
+        "correct": false,
+        "why": "R is a universal physical constant."
+      },
+      {
+        "text": "It assumes that all chemical bonds are metallic",
+        "correct": false,
+        "why": "It models covalent bond rearrangements."
+      }
+    ],
+    "accept": [],
+    "pattern": "Collision theory limitation: assumes hard, structureless spheres; fails for complex polyatomic geometries.",
+    "source": "CHM 406 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-020",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "How does the rate constant (k) differ fundamentally from the equilibrium constant (K)?",
+    "options": [
+      {
+        "text": "The rate constant (k) measures reaction speed, has units depending on reaction order, and is altered by catalysts; the equilibrium constant (K = kf/kr) measures equilibrium composition, is thermodynamic, and is unaffected by catalysts",
+        "correct": true,
+        "why": "k is kinetic and time-dependent; K is thermodynamic and state-dependent."
+      },
+      {
+        "text": "The rate constant applies only to solids, while the equilibrium constant applies only to gases",
+        "correct": false,
+        "why": "Both apply across all phases."
+      },
+      {
+        "text": "Catalysts change K but leave k unchanged",
+        "correct": false,
+        "why": "Catalysts change k (kinetics) but leave K unchanged (thermodynamics)."
+      },
+      {
+        "text": "They are mathematically identical in every respect",
+        "correct": false,
+        "why": "k and K are fundamentally distinct."
+      }
+    ],
+    "accept": [],
+    "pattern": "k = kinetic speed (altered by catalyst); K = thermodynamic position (unaffected by catalyst).",
+    "source": "CHM 406 Exam 2024/2025 Q4(b)",
+    "check": false
+  },
+  {
+    "id": "CHM406-021",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "Which of the following is an example of heterogeneous catalysis involving gaseous reactants over a solid catalyst?",
+    "options": [
+      {
+        "text": "The Haber synthesis of ammonia from nitrogen and hydrogen gases over a solid iron catalyst: N2(g) + 3 H2(g) --Fe(s)--> 2 NH3(g)",
+        "correct": true,
+        "why": "Reactants are in the gas phase and the catalyst is in the solid phase (different phases = heterogeneous)."
+      },
+      {
+        "text": "Acid-catalyzed ester hydrolysis in liquid water",
+        "correct": false,
+        "why": "All components are in the liquid phase (homogeneous catalysis)."
+      },
+      {
+        "text": "Ozone destruction by gaseous chlorine radicals in the stratosphere",
+        "correct": false,
+        "why": "Reactants and catalyst are all gaseous (homogeneous)."
+      },
+      {
+        "text": "Combustion of methane in pure oxygen",
+        "correct": false,
+        "why": "This is an uncatalyzed gas-phase combustion."
+      }
+    ],
+    "accept": [],
+    "pattern": "Heterogeneous gas/solid catalysis: Haber process N2(g) + 3H2(g) -> 2NH3(g) over Fe(s).",
+    "source": "CHM 406 Exam 2024/2025 Q5(b)",
+    "check": false
+  },
+  {
+    "id": "CHM406-022",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "What is the statement of the Stark-Einstein law of photochemical equivalence?",
+    "options": [
+      {
+        "text": "Each molecule taking part in a primary photochemical process absorbs exactly one quantum (photon) of activating radiation (E = h*nu)",
+        "correct": true,
+        "why": "A one-to-one correspondence exists between the number of absorbed photons and the number of primary excited molecules."
+      },
+      {
+        "text": "Energy and mass are interconverted according to E = m*c^2",
+        "correct": false,
+        "why": "This is Einstein's mass-energy equivalence, not the photochemical law."
+      },
+      {
+        "text": "All photochemical reactions have a quantum yield of exactly 1.00",
+        "correct": false,
+        "why": "Secondary thermal chain reactions can yield Phi >> 1, and deactivations give Phi < 1."
+      },
+      {
+        "text": "Light speed slows down in chemical reactions",
+        "correct": false,
+        "why": "Speed of light in vacuum is a constant."
+      }
+    ],
+    "accept": [],
+    "pattern": "Stark-Einstein law: each reacting molecule absorbs one quantum (photon) of light in the primary step.",
+    "source": "CHM 406 Exam 2024/2025 Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM406-023",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "What does a photochemical quantum yield much greater than unity (Phi >> 1, e.g. Phi = 10^4 to 10^6 for H2 + Cl2) indicate?",
+    "options": [
+      {
+        "text": "A secondary free-radical chain reaction is taking place where one initially generated radical triggers thousands of product-forming propagation cycles",
+        "correct": true,
+        "why": "The primary absorbed photon cleaves Cl2 into 2 Cl· radicals, which initiate a long self-propagating chain reaction."
+      },
+      {
+        "text": "A single photon is exciting thousands of molecules simultaneously",
+        "correct": false,
+        "why": "Violates the Stark-Einstein law of one photon per primary activation."
+      },
+      {
+        "text": "The reaction is violating the first law of thermodynamics",
+        "correct": false,
+        "why": "Chemical bond energy powers the exothermic propagation steps."
+      },
+      {
+        "text": "The reaction is occurring at absolute zero",
+        "correct": false,
+        "why": "Photochemical chain reactions occur at ambient temperatures."
+      }
+    ],
+    "accept": [],
+    "pattern": "Quantum yield Phi >> 1 indicates a free-radical chain reaction.",
+    "source": "CHM 406 Exam 2024/2025 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-024",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "A catalyst alters the equilibrium constant (Keq) of a reversible chemical reaction.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "A catalyst accelerates both forward and reverse rates equally, leaving the equilibrium constant Keq = kf / kr unchanged."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "A catalyst does not alter the equilibrium constant or the equilibrium position."
+      }
+    ],
+    "accept": [],
+    "pattern": "Catalysts do NOT change the equilibrium constant (Keq).",
+    "source": "CHM 406 Exam 2024/2025 Q4(b)",
+    "check": false
+  },
+  {
+    "id": "CHM406-025",
+    "topic": "catalysis and photochemistry",
+    "type": "fill",
+    "question": "What parameter in photochemistry is defined as the ratio of the number of reactant molecules decomposed to the number of photons absorbed?",
+    "options": [],
+    "accept": [
+      "quantum yield",
+      "quantum efficiency",
+      "Phi",
+      "Φ"
+    ],
+    "why": "Quantum yield (Phi) = (number of molecules reacted) / (number of photons absorbed).",
+    "pattern": "Molecules reacted per photon absorbed = quantum yield.",
+    "source": "CHM 406 Exam 2024/2025 Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM406-026",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "A first-order chemical reaction has a rate constant k = 0.050 min^-1. What is the half-life (t1/2) of this reaction?",
+    "options": [
+      {
+        "text": "13.86 minutes",
+        "correct": true,
+        "why": "t1/2 = ln(2) / k = 0.69315 / 0.050 min^-1 = 13.863 minutes."
+      },
+      {
+        "text": "20.00 minutes",
+        "correct": false,
+        "why": "1 / 0.05 = 20 is the mean lifetime (tau), not the half-life."
+      },
+      {
+        "text": "10.00 minutes",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "6.93 minutes",
+        "correct": false,
+        "why": "Divided by 0.10 instead of 0.05."
+      }
+    ],
+    "accept": [],
+    "pattern": "First-order half-life: t1/2 = 0.693 / k = 0.693 / 0.05 = 13.86 min.",
+    "source": "CHM 406 Exam 2024/2025 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM406-027",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "For a first-order reaction, what is the exact relationship between the time required for 75% completion (t_75%) and its half-life (t1/2)?",
+    "options": [
+      {
+        "text": "t_75% = 2 * t1/2",
+        "correct": true,
+        "why": "After 1 half-life, 50% remains; after a second half-life, half of that remains (25% remains, meaning 75% has reacted). Thus t_75% = 2 * t1/2."
+      },
+      {
+        "text": "t_75% = 1.5 * t1/2",
+        "correct": false,
+        "why": "Linear scaling does not apply to exponential decay."
+      },
+      {
+        "text": "t_75% = 3 * t1/2",
+        "correct": false,
+        "why": "3 half-lives corresponds to 87.5% completion (12.5% remains)."
+      },
+      {
+        "text": "t_75% = 4 * t1/2",
+        "correct": false,
+        "why": "4 half-lives corresponds to 93.75% completion."
+      }
+    ],
+    "accept": [],
+    "pattern": "For first-order: t_75% = 2 * t1/2; t_87.5% = 3 * t1/2; t_93.75% = 4 * t1/2.",
+    "source": "CHM 406 Exam 2024/2025 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM406-028",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "For a second-order reaction with rate constant k = 0.20 L·mol^-1·s^-1 and initial concentration [A]0 = 0.50 mol/L, what is its half-life (t1/2)?",
+    "options": [
+      {
+        "text": "10.0 seconds",
+        "correct": true,
+        "why": "For second order: t1/2 = 1 / (k * [A]0) = 1 / (0.20 * 0.50) = 1 / 0.10 = 10.0 seconds."
+      },
+      {
+        "text": "5.0 seconds",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "3.47 seconds",
+        "correct": false,
+        "why": "This mistakenly uses the first-order formula (0.693 / 0.20)."
+      },
+      {
+        "text": "20.0 seconds",
+        "correct": false,
+        "why": "Missed factor of 2 in denominator."
+      }
+    ],
+    "accept": [],
+    "pattern": "t1/2 = 1 / (k * [A]0) = 1 / (0.20 * 0.50) = 10.0 s.",
+    "source": "CHM 406 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-029",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "Which of the following plots will yield a straight line for a FIRST-ORDER reaction?",
+    "options": [
+      {
+        "text": "ln[A] versus time (t)",
+        "correct": true,
+        "why": "From ln[A]t = -k*t + ln[A]0, plotting ln[A] vs t yields a straight line with slope = -k and y-intercept = ln[A]0."
+      },
+      {
+        "text": "1/[A] versus time (t)",
+        "correct": false,
+        "why": "1/[A] vs t yields a straight line for a second-order reaction."
+      },
+      {
+        "text": "[A] versus time (t)",
+        "correct": false,
+        "why": "[A] vs t yields a straight line for a zero-order reaction."
+      },
+      {
+        "text": "1/[A]^2 versus time (t)",
+        "correct": false,
+        "why": "1/[A]^2 vs t yields a straight line for a third-order reaction."
+      }
+    ],
+    "accept": [],
+    "pattern": "Linear plots: Zero-order = [A] vs t; First-order = ln[A] vs t; Second-order = 1/[A] vs t.",
+    "source": "CHM 406 Exam 2024/2025 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM406-030",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "Which plot yields a straight line with positive slope (+k) for a SECOND-ORDER reaction?",
+    "options": [
+      {
+        "text": "1/[A] versus time (t)",
+        "correct": true,
+        "why": "From 1/[A]t = +k*t + 1/[A]0, plotting 1/[A] vs t gives a straight line with slope = +k and y-intercept = 1/[A]0."
+      },
+      {
+        "text": "ln[A] versus time (t)",
+        "correct": false,
+        "why": "ln[A] vs t is linear for first-order reactions."
+      },
+      {
+        "text": "[A] versus time (t)",
+        "correct": false,
+        "why": "[A] vs t is linear for zero-order reactions."
+      },
+      {
+        "text": "sqrt([A]) versus time (t)",
+        "correct": false,
+        "why": "This is non-linear."
+      }
+    ],
+    "accept": [],
+    "pattern": "Second-order graphical linearization: 1/[A] vs t gives slope = +k.",
+    "source": "CHM 406 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-031",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "According to the Arrhenius equation k = A * exp(-Ea / RT), what does a plot of ln(k) versus 1/T yield?",
+    "options": [
+      {
+        "text": "A straight line with slope = -Ea / R and y-intercept = ln(A)",
+        "correct": true,
+        "why": "Taking the natural log gives ln(k) = (-Ea/R)*(1/T) + ln(A), where slope = -Ea/R."
+      },
+      {
+        "text": "A straight line with slope = +Ea / R",
+        "correct": false,
+        "why": "The slope is negative (-Ea / R)."
+      },
+      {
+        "text": "A parabolic curve",
+        "correct": false,
+        "why": "ln(k) is strictly linear with 1/T."
+      },
+      {
+        "text": "A horizontal line with zero slope",
+        "correct": false,
+        "why": "Rate constants vary exponentially with temperature."
+      }
+    ],
+    "accept": [],
+    "pattern": "Arrhenius plot: ln(k) vs 1/T has slope = -Ea/R and intercept = ln(A).",
+    "source": "CHM 406 Exam 2024/2025 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-032",
+    "topic": "mechanisms and molecularity",
+    "type": "mcq",
+    "question": "What is the steady-state approximation (SSA) frequently applied in analyzing complex reaction mechanisms?",
+    "options": [
+      {
+        "text": "The assumption that the rate of change of the concentration of a highly reactive intermediate is approximately zero (d[Intermediate]/dt ≈ 0)",
+        "correct": true,
+        "why": "Because reactive intermediates are consumed almost as quickly as they are formed, their net concentration remains small and nearly constant throughout the bulk of the reaction."
+      },
+      {
+        "text": "The assumption that the reaction rate is zero at all times",
+        "correct": false,
+        "why": "The reaction still produces final products at a steady pace."
+      },
+      {
+        "text": "The assumption that all reactants have identical molecular weights",
+        "correct": false,
+        "why": "SSA concerns intermediate kinetic rates, not molecular mass."
+      },
+      {
+        "text": "The assumption that temperature drops to 0 °C",
+        "correct": false,
+        "why": "SSA applies at any constant temperature."
+      }
+    ],
+    "accept": [],
+    "pattern": "Steady-state approximation: d[Intermediate]/dt ≈ 0 (rate of formation = rate of consumption).",
+    "source": "CHM 406 Exam 2024/2025 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-033",
+    "topic": "reaction rates and stoichiometry",
+    "type": "mcq",
+    "question": "What is a 'pseudo-first-order' reaction?",
+    "options": [
+      {
+        "text": "A bimolecular second-order reaction (Rate = k[A][B]) where one reactant [B] is present in such vast excess that its concentration remains practically constant, simplifying the rate law to Rate = k'[A]",
+        "correct": true,
+        "why": "For example, ester hydrolysis in dilute aqueous acid: [H2O] is ~55.5 M and essentially constant, so Rate = k[ester][H2O] = k'[ester]."
+      },
+      {
+        "text": "A reaction that only occurs in the gas phase",
+        "correct": false,
+        "why": "Pseudo-first-order reactions are very common in solution."
+      },
+      {
+        "text": "A reaction that has negative activation energy",
+        "correct": false,
+        "why": "Activation energy is independent of pseudo-first-order conditions."
+      },
+      {
+        "text": "A reaction that violates the 18-electron rule",
+        "correct": false,
+        "why": "This is an inorganic transition metal rule."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pseudo-first-order: second-order reaction simplified to first-order by keeping one reactant in vast excess.",
+    "source": "CHM 406 Exam 2024/2025 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-034",
+    "topic": "mechanisms and molecularity",
+    "type": "mcq",
+    "question": "Can the molecularity of an elementary reaction step ever be zero or fractional?",
+    "options": [
+      {
+        "text": "No, molecularity must always be a positive whole integer (1, 2, or 3) because it represents physical colliding molecules",
+        "correct": true,
+        "why": "Zero molecules cannot collide to react, and half a molecule does not exist in an elementary collision."
+      },
+      {
+        "text": "Yes, molecularity is often zero in photochemical reactions",
+        "correct": false,
+        "why": "Reaction order can be zero, but molecularity cannot."
+      },
+      {
+        "text": "Yes, fractional molecularity is common in surface reactions",
+        "correct": false,
+        "why": "Fractional exponents apply to empirical rate laws, not molecularity."
+      },
+      {
+        "text": "Molecularity can have any positive or negative value",
+        "correct": false,
+        "why": "Molecularity is strictly a positive integer (1, 2, or 3)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Molecularity is strictly an integer: 1 (unimolecular), 2 (bimolecular), or 3 (termolecular). Never zero or fractional.",
+    "source": "CHM 406 Exam 2025/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM406-035",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "The half-life of a first-order chemical reaction decreases as the initial concentration of reactant increases.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "For a first-order reaction, t1/2 = 0.693 / k, which is strictly independent of initial concentration."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "First-order half-life is completely constant and independent of initial concentration."
+      }
+    ],
+    "accept": [],
+    "pattern": "First-order half-life is independent of initial concentration.",
+    "source": "CHM 406 Exam 2024/2025 Q3(a)",
+    "check": false
+  },
+  {
+    "id": "CHM406-036",
+    "topic": "collision theory and catalysis",
+    "type": "fill",
+    "question": "What famous equation in chemical kinetics describes the exponential dependence of rate constant on temperature and activation energy: k = A * exp(-Ea / RT)?",
+    "options": [],
+    "accept": [
+      "Arrhenius equation",
+      "Arrhenius"
+    ],
+    "why": "Svante Arrhenius formulated this equation in 1889, earning the 1903 Nobel Prize.",
+    "pattern": "k = A * exp(-Ea/RT) is the Arrhenius equation.",
+    "source": "CHM 406 Exam 2024/2025 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-037",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "If the rate constant of a reaction doubles when the temperature increases from 300 K to 310 K, what is the approximate activation energy (Ea) of the reaction? (R = 8.314 J/(mol·K))",
+    "options": [
+      {
+        "text": "53.6 kJ/mol",
+        "correct": true,
+        "why": "ln(k2/k1) = ln(2) = 0.69315. From ln(k2/k1) = (Ea/R) * (1/T1 - 1/T2) = (Ea/8.314) * (10 / 93000) = Ea * 1.2929e-5 => Ea = 0.69315 / 1.2929e-5 = 53,612 J/mol = 53.6 kJ/mol."
+      },
+      {
+        "text": "25.0 kJ/mol",
+        "correct": false,
+        "why": "Underestimate."
+      },
+      {
+        "text": "105.2 kJ/mol",
+        "correct": false,
+        "why": "Twice the true value."
+      },
+      {
+        "text": "12.8 kJ/mol",
+        "correct": false,
+        "why": "Calculation error."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ea = R * ln(2) / (1/300 - 1/310) = 8.314 * 0.69315 / (1.075e-4) = 53.6 kJ/mol.",
+    "source": "CHM 406 Exam 2024/2025 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-038",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "What is the integrated rate equation for a ZERO-ORDER chemical reaction?",
+    "options": [
+      {
+        "text": "[A]t = [A]0 - k * t",
+        "correct": true,
+        "why": "Integrating -d[A]/dt = k gives [A]t - [A]0 = -kt, which rearranges to [A]t = [A]0 - kt."
+      },
+      {
+        "text": "ln([A]0 / [A]t) = k * t",
+        "correct": false,
+        "why": "This is first-order."
+      },
+      {
+        "text": "1/[A]t - 1/[A]0 = k * t",
+        "correct": false,
+        "why": "This is second-order."
+      },
+      {
+        "text": "[A]t = [A]0 * exp(-k*t)",
+        "correct": false,
+        "why": "This is exponential first-order decay."
+      }
+    ],
+    "accept": [],
+    "pattern": "Zero-order integrated rate law: [A]t = [A]0 - kt.",
+    "source": "CHM 406 Exam 2024/2025 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-039",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "What is the half-life expression for a ZERO-ORDER chemical reaction?",
+    "options": [
+      {
+        "text": "t1/2 = [A]0 / (2 * k)",
+        "correct": true,
+        "why": "Setting [A]t = [A]0 / 2 in [A]0 - [A]t = kt gives [A]0 / 2 = k * t1/2 => t1/2 = [A]0 / (2k)."
+      },
+      {
+        "text": "t1/2 = 0.693 / k",
+        "correct": false,
+        "why": "This is first-order."
+      },
+      {
+        "text": "t1/2 = 1 / (k * [A]0)",
+        "correct": false,
+        "why": "This is second-order."
+      },
+      {
+        "text": "t1/2 = 2 * k / [A]0",
+        "correct": false,
+        "why": "Inverted formula."
+      }
+    ],
+    "accept": [],
+    "pattern": "Zero-order half-life: t1/2 = [A]0 / (2k) (directly proportional to initial concentration).",
+    "source": "CHM 406 Exam 2024/2025 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-040",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "For which reaction order is the half-life DIRECTLY proportional to the initial concentration of reactant?",
+    "options": [
+      {
+        "text": "Zero-order",
+        "correct": true,
+        "why": "For zero-order, t1/2 = [A]0 / (2k), so doubling [A]0 doubles the half-life."
+      },
+      {
+        "text": "First-order",
+        "correct": false,
+        "why": "First-order half-life is constant (0.693/k)."
+      },
+      {
+        "text": "Second-order",
+        "correct": false,
+        "why": "Second-order half-life is inversely proportional to [A]0."
+      },
+      {
+        "text": "Third-order",
+        "correct": false,
+        "why": "Third-order half-life is inversely proportional to [A]0^2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Half-life concentration dependence: Zero-order = proportional to [A]0; 1st-order = independent; 2nd-order = inversely proportional.",
+    "source": "CHM 406 Exam 2024/2025 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-041",
+    "topic": "collision theory and catalysis",
+    "type": "mcq",
+    "question": "In the modified collision theory expression for the rate constant k = P * Z * exp(-Ea / RT), what does the factor 'P' represent?",
+    "options": [
+      {
+        "text": "The steric (orientation) factor, accounting for the requirement of proper geometric alignment during collision",
+        "correct": true,
+        "why": "P is the steric factor (typically between 1 and 10^-6), representing the fraction of collisions with the correct mutual orientation."
+      },
+      {
+        "text": "The total atmospheric pressure of the gas mixture",
+        "correct": false,
+        "why": "P in rate equations denotes the steric probability factor, not pressure."
+      },
+      {
+        "text": "The Planck constant",
+        "correct": false,
+        "why": "Planck's constant is h."
+      },
+      {
+        "text": "The parity of the nuclear wavefunction",
+        "correct": false,
+        "why": "Nuclear parity is not involved in molecular collision theory."
+      }
+    ],
+    "accept": [],
+    "pattern": "P is the steric factor (probability of proper orientation).",
+    "source": "CHM 406 Exam 2024/2025 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-042",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "What is the correct sequence of steps involved in heterogeneous catalysis on a solid surface according to Langmuir-Hinshelwood adsorption theory?",
+    "options": [
+      {
+        "text": "Diffusion of reactants to the surface -> Adsorption -> Chemical reaction of adsorbed species -> Desorption of products -> Diffusion of products away from the surface",
+        "correct": true,
+        "why": "Heterogeneous catalysis requires transport to the surface, chemisorption, surface reaction, desorption, and diffusion into the fluid phase."
+      },
+      {
+        "text": "Desorption -> Reaction -> Adsorption -> Diffusion",
+        "correct": false,
+        "why": "Adsorption must precede reaction and desorption."
+      },
+      {
+        "text": "Melting of catalyst -> Dissolution -> Sublimation",
+        "correct": false,
+        "why": "Solid catalysts remain solid throughout."
+      },
+      {
+        "text": "Ionization -> Electrolysis -> Evaporation",
+        "correct": false,
+        "why": "This describes electrochemical processes."
+      }
+    ],
+    "accept": [],
+    "pattern": "Heterogeneous surface steps: Diffusion -> Adsorption -> Reaction -> Desorption -> Diffusion away.",
+    "source": "CHM 406 Exam 2024/2025 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-043",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "What does the Grotthuss-Draper law (the first law of photochemistry) state?",
+    "options": [
+      {
+        "text": "Only light that is absorbed by a chemical system can be effective in producing a photochemical change",
+        "correct": true,
+        "why": "Transmitted or reflected light that passes through without being absorbed cannot cause electronic excitation or reaction."
+      },
+      {
+        "text": "Every molecule absorbs two photons at the same time",
+        "correct": false,
+        "why": "This violates one-photon selection under standard light intensities."
+      },
+      {
+        "text": "Photochemical reactions always run backwards in the dark",
+        "correct": false,
+        "why": "Many photochemical products are stable indefinitely."
+      },
+      {
+        "text": "Photons have zero energy",
+        "correct": false,
+        "why": "Photons carry energy E = h*nu."
+      }
+    ],
+    "accept": [],
+    "pattern": "Grotthuss-Draper law: only absorbed light can initiate a photochemical reaction.",
+    "source": "CHM 406 Exam 2024/2025 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-044",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "What term is given to one mole (6.022 x 10^23) of photons in photochemistry?",
+    "options": [
+      {
+        "text": "One Einstein",
+        "correct": true,
+        "why": "One Einstein is defined as one mole of photons of specified frequency: E = N_A * h * nu."
+      },
+      {
+        "text": "One Joule",
+        "correct": false,
+        "why": "A Joule is the SI unit of energy, not a quantity of photons."
+      },
+      {
+        "text": "One Faraday",
+        "correct": false,
+        "why": "One Faraday is one mole of electric charge (96,485 C)."
+      },
+      {
+        "text": "One Curie",
+        "correct": false,
+        "why": "One Curie is a unit of radioactivity."
+      }
+    ],
+    "accept": [],
+    "pattern": "One mole of photons is called an Einstein.",
+    "source": "CHM 406 Exam 2024/2025 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-045",
+    "topic": "catalysis and photochemistry",
+    "type": "mcq",
+    "question": "What law relates the absorbance (A) of a solution to the molar absorptivity (epsilon), concentration (c), and optical path length (l): A = epsilon * c * l?",
+    "options": [
+      {
+        "text": "Beer-Lambert law",
+        "correct": true,
+        "why": "The Beer-Lambert law governs light attenuation through an absorbing solute in solution."
+      },
+      {
+        "text": "Raoult's law",
+        "correct": false,
+        "why": "Raoult's law applies to vapor pressures of ideal solutions."
+      },
+      {
+        "text": "Henry's law",
+        "correct": false,
+        "why": "Henry's law describes gas solubility in liquids."
+      },
+      {
+        "text": "Hess's law",
+        "correct": false,
+        "why": "Hess's law applies to thermochemical enthalpy summation."
+      }
+    ],
+    "accept": [],
+    "pattern": "A = epsilon * c * l is the Beer-Lambert law.",
+    "source": "CHM 406 Exam 2024/2025 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM406-046",
+    "topic": "mechanisms and molecularity",
+    "type": "mcq",
+    "question": "In the Lindemann-Hinshelwood mechanism for gas-phase unimolecular reactions, what happens to the apparent reaction order as the pressure drops to very low values?",
+    "options": [
+      {
+        "text": "The reaction transitions from first-order at high pressure to second-order at low pressure",
+        "correct": true,
+        "why": "At low pressure, bimolecular collisional activation (A + M -> A* + M) is rate-determining, making the rate proportional to [A]^2 (second order)."
+      },
+      {
+        "text": "It transitions from first-order to zero-order",
+        "correct": false,
+        "why": "At low pressure, collisional activation is rate-limiting, giving second order."
+      },
+      {
+        "text": "It remains strictly first-order at all pressures",
+        "correct": false,
+        "why": "Unimolecular gas reactions undergo a fall-off to second order at low pressures."
+      },
+      {
+        "text": "The reaction ceases to obey any kinetic law",
+        "correct": false,
+        "why": "The Lindemann mechanism predicts a smooth fall-off curve."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lindemann mechanism: 1st order at high pressure, falls off to 2nd order at low pressure.",
+    "source": "CHM 406 Exam 2024/2025 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM406-047",
+    "topic": "reaction rates and stoichiometry",
+    "type": "mcq",
+    "question": "The rate of a chemical reaction always doubles when temperature increases by 10 °C regardless of activation energy.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "The rule of thumb (rate doubling per 10 °C) applies only for reactions with activation energy around 50 kJ/mol at room temperature; reactions with high Ea increase much faster."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "The temperature sensitivity depends strictly on activation energy Ea via the Arrhenius equation."
+      }
+    ],
+    "accept": [],
+    "pattern": "The temperature effect on rate depends on activation energy Ea via exp(-Ea/RT).",
+    "source": "CHM 406 Exam 2024/2025 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM406-048",
+    "topic": "integrated rate laws and calculations",
+    "type": "mcq",
+    "question": "The half-life of a second-order reaction increases as the initial concentration of reactant increases.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "For second order, t1/2 = 1 / (k*[A]0); higher initial concentration decreases the half-life."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Second-order half-life is inversely proportional to initial concentration, so increasing [A]0 decreases t1/2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Second-order half-life decreases as initial concentration increases (t1/2 = 1/(k[A]0)).",
+    "source": "CHM 406 Exam 2025/2026 Q2(b)",
+    "check": false
+  },
+  {
+    "id": "CHM406-049",
+    "topic": "integrated rate laws and calculations",
+    "type": "fill",
+    "question": "What is the SI unit for the rate constant (k) of a zero-order chemical reaction?",
+    "options": [],
+    "accept": [
+      "mol/(L·s)",
+      "mol L^-1 s^-1",
+      "M/s",
+      "M s^-1",
+      "mol/L/s",
+      "mol·L^-1·s^-1"
+    ],
+    "why": "For zero order, Rate = k, so k has units of reaction rate: mol/(L·s) or M·s^-1.",
+    "pattern": "Zero-order rate constant has units of rate: mol/(L·s) or M·s^-1.",
+    "source": "CHM 406 Exam 2024/2025 Q1(c)",
+    "check": false
+  },
+  {
+    "id": "CHM406-050",
+    "topic": "catalysis and photochemistry",
+    "type": "fill",
+    "question": "What unit of photochemical radiation corresponds to exactly one mole of photons?",
+    "options": [],
+    "accept": [
+      "einstein",
+      "Einstein"
+    ],
+    "why": "An Einstein is defined as one mole of photons.",
+    "pattern": "One mole of photons = 1 Einstein.",
+    "source": "CHM 406 Exam 2024/2025 Q5(c)",
+    "check": true
+  }
+]
