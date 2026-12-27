@@ -1,0 +1,1343 @@
+[
+  {
+    "id": "CHM214-001",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "What is meant by the term 'bond strength' (or bond dissociation energy) in chemical bonding?",
+    "options": [
+      {
+        "text": "The energy required to break one mole of a specific covalent bond in the gas phase into neutral fragments",
+        "correct": true,
+        "why": "Bond strength is quantified by homolytic bond dissociation energy (Delta H_diss) in kJ/mol for gas-phase molecules."
+      },
+      {
+        "text": "The distance between the nuclei of two bonded atoms at equilibrium",
+        "correct": false,
+        "why": "This defines bond length, not bond strength."
+      },
+      {
+        "text": "The total number of shared valence electrons in the molecule",
+        "correct": false,
+        "why": "This describes valence electron count, not bond strength."
+      },
+      {
+        "text": "The dipole moment of the bond measured in Debye",
+        "correct": false,
+        "why": "Dipole moment measures bond polarity, not strength."
+      }
+    ],
+    "accept": [],
+    "pattern": "Bond strength = energy required to cleave 1 mole of bonds in the gas phase.",
+    "source": "CHM 214 Exam Q1(a)",
+    "check": false
+  },
+  {
+    "id": "CHM214-002",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "What is the definition of 'bond length'?",
+    "options": [
+      {
+        "text": "The equilibrium internuclear distance between the centers of two bonded atoms at the minimum of the potential energy curve",
+        "correct": true,
+        "why": "Bond length corresponds to the internuclear separation where attractive electrostatic forces and repulsive nuclear forces achieve equilibrium minimum energy."
+      },
+      {
+        "text": "The radius of the outer electron orbital of the central atom",
+        "correct": false,
+        "why": "This is atomic orbital radius, not internuclear bond length."
+      },
+      {
+        "text": "The diameter of the unit cell along the c-axis",
+        "correct": false,
+        "why": "This is a crystal lattice parameter, not a molecular bond length."
+      },
+      {
+        "text": "The wavelength of light absorbed by the chemical bond",
+        "correct": false,
+        "why": "Wavelength is a spectroscopic property."
+      }
+    ],
+    "accept": [],
+    "pattern": "Bond length = equilibrium internuclear distance at potential energy minimum.",
+    "source": "CHM 214 Exam Q1(a)",
+    "check": false
+  },
+  {
+    "id": "CHM214-003",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "Why is the bond angle in formaldehyde (CH2=O) approximately 120°, whereas in tin(II) chloride (SnCl2) it is approximately 95°?",
+    "options": [
+      {
+        "text": "Carbon in CH2=O is sp2-hybridized with three electron domains (trigonal planar ~120°), whereas tin in SnCl2 is a heavy Period 5 element with a sterically repulsive lone pair with high s-character utilizing largely unhybridized p-orbitals (~90-95°)",
+        "correct": true,
+        "why": "SnCl2 has a lone pair and two bonding pairs; the large valence s-orbital is unhybridized (inert pair effect) and bonds are formed primarily by p-orbitals near 90°, modified by Cl-Cl repulsion to 95°."
+      },
+      {
+        "text": "Formaldehyde is an ionic lattice, while SnCl2 is a gas",
+        "correct": false,
+        "why": "Formaldehyde is a covalent gas at room temperature."
+      },
+      {
+        "text": "Tin has no valence electrons in SnCl2",
+        "correct": false,
+        "why": "Tin(II) possesses a stereochemically active valence lone pair."
+      },
+      {
+        "text": "Chlorine is much smaller than oxygen",
+        "correct": false,
+        "why": "Chlorine has a significantly larger radius than oxygen."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH2=O is sp2 trigonal planar (~120°); SnCl2 is bent with heavy atom unhybridized p-bonds (~95°).",
+    "source": "CHM 214 Exam Q1(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-004",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "How are chemical bonds broadly categorized based on bond energy?",
+    "options": [
+      {
+        "text": "Primary bonds (strong, 100 to 1000 kJ/mol: ionic, covalent, metallic) and Secondary bonds (weak, < 40 kJ/mol: hydrogen bonding, van der Waals forces)",
+        "correct": true,
+        "why": "Primary bonds involve true electron sharing, transfer, or delocalization with high energies; secondary bonds are weaker intermolecular electrostatic attractions."
+      },
+      {
+        "text": "Solid bonds and liquid bonds",
+        "correct": false,
+        "why": "Bonds are not categorized by macroscopic states of matter."
+      },
+      {
+        "text": "Nuclear bonds and gravitational bonds",
+        "correct": false,
+        "why": "Chemical bonds are entirely electromagnetic in origin."
+      },
+      {
+        "text": "Single bonds and triple bonds only",
+        "correct": false,
+        "why": "This describes bond order within covalent bonds, not overall energetic classes."
+      }
+    ],
+    "accept": [],
+    "pattern": "Bonds by energy: Primary (ionic, covalent, metallic; 100-1000 kJ/mol) vs Secondary (hydrogen, van der Waals; < 40 kJ/mol).",
+    "source": "CHM 214 Exam Q2(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-005",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "What is the total number of valence electrons and the VSEPR molecular geometry of nitrogen trifluoride, NF3?",
+    "options": [
+      {
+        "text": "26 valence electrons; trigonal pyramidal geometry",
+        "correct": true,
+        "why": "Valence electrons: N (5) + 3*F (3*7 = 21) = 26 electrons. N has 3 single bonds and 1 lone pair, giving a tetrahedral electron geometry and trigonal pyramidal molecular shape."
+      },
+      {
+        "text": "24 valence electrons; trigonal planar geometry",
+        "correct": false,
+        "why": "26 electrons, not 24; the lone pair on N makes it pyramidal."
+      },
+      {
+        "text": "28 valence electrons; T-shaped geometry",
+        "correct": false,
+        "why": "26 electrons total."
+      },
+      {
+        "text": "20 valence electrons; tetrahedral geometry",
+        "correct": false,
+        "why": "Nitrogen has 5 valence electrons and each fluorine has 7."
+      }
+    ],
+    "accept": [],
+    "pattern": "NF3: 5 + 3(7) = 26 valence electrons; 3 bonding pairs + 1 lone pair = trigonal pyramidal.",
+    "source": "CHM 214 Exam Q2(c)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM214-006",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "In the Lewis structure of dichlorodifluoromethane (Freon-12, CCl2F2), how many total valence electrons and how many non-bonding lone pairs are present?",
+    "options": [
+      {
+        "text": "32 valence electrons and 12 non-bonding lone pairs (3 on each halogen)",
+        "correct": true,
+        "why": "C (4) + 2*Cl (14) + 2*F (14) = 32 electrons. Four single bonds use 8 electrons; each halogen has 3 lone pairs (4 * 3 = 12 lone pairs = 24 electrons)."
+      },
+      {
+        "text": "28 valence electrons and 8 lone pairs",
+        "correct": false,
+        "why": "Total count is 32 electrons."
+      },
+      {
+        "text": "32 valence electrons and 0 lone pairs",
+        "correct": false,
+        "why": "Halogens possess unshared valence electron pairs."
+      },
+      {
+        "text": "30 valence electrons and 10 lone pairs",
+        "correct": false,
+        "why": "Calculation error."
+      }
+    ],
+    "accept": [],
+    "pattern": "CCl2F2: 4 + 2(7) + 2(7) = 32 electrons; 4 bonding pairs + 12 lone pairs on halogens.",
+    "source": "CHM 214 Exam Q2(c)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM214-007",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "What is the molecular geometry around the oxygen atom in methanol (CH3OH)?",
+    "options": [
+      {
+        "text": "Bent (angular) with a bond angle of approximately 108.5°",
+        "correct": true,
+        "why": "The oxygen atom has 4 electron domains (2 bonding pairs to C and H, and 2 lone pairs), adopting a bent geometry derived from a tetrahedral arrangement."
+      },
+      {
+        "text": "Linear with an angle of 180°",
+        "correct": false,
+        "why": "Two lone pairs compress the C-O-H angle below the tetrahedral angle."
+      },
+      {
+        "text": "Trigonal planar with an angle of 120°",
+        "correct": false,
+        "why": "Oxygen is sp3-hybridized, not sp2."
+      },
+      {
+        "text": "Square planar",
+        "correct": false,
+        "why": "Square planar applies to d8 transition metal complexes."
+      }
+    ],
+    "accept": [],
+    "pattern": "Methanol oxygen has 2 bonds and 2 lone pairs -> bent molecular geometry (~108.5°).",
+    "source": "CHM 214 Exam Q2(c)(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM214-008",
+    "topic": "lattice energy and born-haber cycle",
+    "type": "mcq",
+    "question": "What is the definition of 'lattice energy' of an ionic crystalline solid?",
+    "options": [
+      {
+        "text": "The enthalpy change when one mole of an ionic crystalline compound is formed from its constituent gaseous ions at infinite separation: M^n+(g) + X^m-(g) -> MX(s)",
+        "correct": true,
+        "why": "Lattice energy is defined as the exothermic energy released upon formation of the solid lattice from isolated gaseous ions (or the endothermic energy required to dissociate it)."
+      },
+      {
+        "text": "The energy required to melt one mole of solid metal into liquid",
+        "correct": false,
+        "why": "This is enthalpy of fusion, not lattice energy."
+      },
+      {
+        "text": "The energy required to vaporize liquid water at 100 °C",
+        "correct": false,
+        "why": "This is enthalpy of vaporization."
+      },
+      {
+        "text": "The ionization energy required to remove one electron from a neutral atom",
+        "correct": false,
+        "why": "This is ionization energy, not lattice energy."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lattice energy: gaseous ions -> 1 mole of crystalline ionic solid (M^n+(g) + X^m-(g) -> MX(s)).",
+    "source": "CHM 214 Exam Q3(a)",
+    "check": false
+  },
+  {
+    "id": "CHM214-009",
+    "topic": "lattice energy and born-haber cycle",
+    "type": "mcq",
+    "question": "In the Born-Haber cycle for the formation of one mole of aluminium oxide (Al2O3(s)) from its elements (2 Al(s) + 3/2 O2(g) -> Al2O3(s)), what is the total energy required to vaporize and ionize 2 moles of aluminium into 2 Al^3+(g) ions? (Given: heat of atomization = +324.3 kJ/mol; IE1 = +578, IE2 = +1817, IE3 = +2745 kJ/mol)",
+    "options": [
+      {
+        "text": "+10,928.6 kJ",
+        "correct": true,
+        "why": "Atomization for 2 Al = 2 * 324.3 = 648.6 kJ. Total ionization for 1 Al = 578 + 1817 + 2745 = 5140 kJ/mol. For 2 Al = 2 * 5140 = 10,280 kJ. Total = 648.6 + 10,280 = 10,928.6 kJ."
+      },
+      {
+        "text": "+5,464.3 kJ",
+        "correct": false,
+        "why": "This is the energy for only one mole of Al, whereas Al2O3 requires two moles of Al."
+      },
+      {
+        "text": "+2,745.0 kJ",
+        "correct": false,
+        "why": "This is only the third ionization energy of one mole of Al."
+      },
+      {
+        "text": "+1,297.2 kJ",
+        "correct": false,
+        "why": "Calculation error."
+      }
+    ],
+    "accept": [],
+    "pattern": "Aluminium contribution: 2 * 324.3 (atomization) + 2 * (578 + 1817 + 2745) = 648.6 + 10,280 = 10,928.6 kJ.",
+    "source": "CHM 214 Exam Q3(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-010",
+    "topic": "lattice energy and born-haber cycle",
+    "type": "mcq",
+    "question": "In the Born-Haber cycle for Al2O3(s), what is the total enthalpy change to convert 3/2 moles of O2(g) into 3 moles of gaseous oxide ions, 3 O^2-(g)? (Given: heat of dissociation of O2 = +249.2 kJ per mole of O atoms; EA1 = -141.4 kJ/mol; EA2 = +790.8 kJ/mol)",
+    "options": [
+      {
+        "text": "+2,695.8 kJ",
+        "correct": true,
+        "why": "Dissociation for 3 O atoms = 3 * 249.2 = 747.6 kJ. Net EA for 1 O = -141.4 + 790.8 = +649.4 kJ/mol. For 3 O atoms = 3 * 649.4 = 1948.2 kJ. Total = 747.6 + 1948.2 = +2695.8 kJ."
+      },
+      {
+        "text": "+1,347.9 kJ",
+        "correct": false,
+        "why": "This is half of the required value."
+      },
+      {
+        "text": "+649.4 kJ",
+        "correct": false,
+        "why": "This is the electron affinity for only one mole of oxygen."
+      },
+      {
+        "text": "-424.2 kJ",
+        "correct": false,
+        "why": "Failed to account for endothermic second electron affinity."
+      }
+    ],
+    "accept": [],
+    "pattern": "Oxygen contribution: 3 * 249.2 (dissociation) + 3 * (-141.4 + 790.8) = 747.6 + 1948.2 = 2695.8 kJ.",
+    "source": "CHM 214 Exam Q3(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-011",
+    "topic": "lattice energy and born-haber cycle",
+    "type": "mcq",
+    "question": "Using the Born-Haber cycle with Delta H_f = -1675.7 kJ/mol and total gas-ion formation enthalpy = +13,624.4 kJ/mol, what is the lattice energy (U) of aluminium oxide (Al2O3)?",
+    "options": [
+      {
+        "text": "-15,300.1 kJ/mol",
+        "correct": true,
+        "why": "From Delta H_f = Delta H_gas_ions + U => -1675.7 = 13,624.4 + U => U = -1675.7 - 13,624.4 = -15,300.1 kJ/mol."
+      },
+      {
+        "text": "-11,948.7 kJ/mol",
+        "correct": false,
+        "why": "Arithmetic error."
+      },
+      {
+        "text": "+15,300.1 kJ/mol",
+        "correct": false,
+        "why": "Lattice formation energy is exothermic (negative)."
+      },
+      {
+        "text": "-1,675.7 kJ/mol",
+        "correct": false,
+        "why": "This is only the enthalpy of formation."
+      }
+    ],
+    "accept": [],
+    "pattern": "U = Delta H_f - Delta H_gas_ions = -1675.7 - 13624.4 = -15,300.1 kJ/mol.",
+    "source": "CHM 214 Exam Q3(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-012",
+    "topic": "lattice energy and born-haber cycle",
+    "type": "mcq",
+    "question": "Why is the second electron affinity of oxygen (O-(g) + e- -> O^2-(g)) a positive, endothermic quantity (+790.8 kJ/mol)?",
+    "options": [
+      {
+        "text": "Strong electrostatic repulsion between the incoming negative electron and the already negatively charged O- anion requires work to overcome",
+        "correct": true,
+        "why": "Adding an electron to an existing anion is always endothermic due to inter-electronic Coulombic repulsion."
+      },
+      {
+        "text": "Oxygen loses an electron during this process",
+        "correct": false,
+        "why": "Electron affinity is electron gain, not loss."
+      },
+      {
+        "text": "The oxide ion is smaller than the neutral oxygen atom",
+        "correct": false,
+        "why": "The oxide anion O^2- (140 pm) is much larger than neutral O (66 pm)."
+      },
+      {
+        "text": "O^2- has an unfilled valence shell",
+        "correct": false,
+        "why": "O^2- possesses a stable closed octet [Ne] configuration."
+      }
+    ],
+    "accept": [],
+    "pattern": "Second electron affinity is always endothermic due to anion-electron electrostatic repulsion.",
+    "source": "CHM 214 Exam Q3(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-013",
+    "topic": "resonance and oxidation states",
+    "type": "mcq",
+    "question": "How does resonance explain the bonding and geometry in the sulfate ion (SO4^2-)?",
+    "options": [
+      {
+        "text": "The negative charge and double-bond character are delocalized equally across all four S-O bonds, giving four identical bonds of equal length with an average bond order of 1.5",
+        "correct": true,
+        "why": "Multiple equivalent Lewis structures with two S=O double bonds and two S-O- single bonds combine to give four identical bonds of length ~149 pm and an average formal charge of -0.5 on each oxygen."
+      },
+      {
+        "text": "The ion continuously flips between two completely different molecules",
+        "correct": false,
+        "why": "Resonance is a single hybrid state, not rapid interconversion."
+      },
+      {
+        "text": "Two S-O bonds are permanently long and two are permanently short",
+        "correct": false,
+        "why": "X-ray crystallography shows all four S-O bonds are strictly identical in length."
+      },
+      {
+        "text": "Sulfur carries a formal charge of +4 in the real molecule",
+        "correct": false,
+        "why": "Delocalization lowers the formal charge on sulfur."
+      }
+    ],
+    "accept": [],
+    "pattern": "Sulfate ion resonance: 4 equivalent S-O bonds, bond order = 1.5, each oxygen carries -0.5 formal charge.",
+    "source": "CHM 214 Exam Q4(a)",
+    "check": false
+  },
+  {
+    "id": "CHM214-014",
+    "topic": "resonance and oxidation states",
+    "type": "mcq",
+    "question": "What is 'hypervalence' in chemical bonding?",
+    "options": [
+      {
+        "text": "A situation in which a central atom from Period 3 or higher accommodates more than eight electrons in its valence shell (an expanded octet)",
+        "correct": true,
+        "why": "Elements like P, S, Cl, and Xe can expand their valence shells beyond 8 electrons (e.g. SF6 has 12 e-, PCl5 has 10 e-)."
+      },
+      {
+        "text": "A molecule with an extremely high boiling point",
+        "correct": false,
+        "why": "Boiling point is a physical phase transition property."
+      },
+      {
+        "text": "A compound with negative mass",
+        "correct": false,
+        "why": "Hypervalence refers to electronic valence shell expansion."
+      },
+      {
+        "text": "A molecule that has fewer than eight electrons (electron-deficient)",
+        "correct": false,
+        "why": "Fewer than 8 electrons is hypovalent (electron-deficient, like BF3)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hypervalence = central atom has more than 8 valence electrons (expanded octet).",
+    "source": "CHM 214 Exam Q4(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-015",
+    "topic": "resonance and oxidation states",
+    "type": "mcq",
+    "question": "Which of the following molecules is an example of a hypervalent species with an expanded valence octet?",
+    "options": [
+      {
+        "text": "Sulfur hexafluoride (SF6, with 12 valence electrons around sulfur)",
+        "correct": true,
+        "why": "In SF6, sulfur forms 6 covalent bonds, sharing 12 valence electrons in an octahedral geometry."
+      },
+      {
+        "text": "Methane (CH4, with 8 valence electrons around carbon)",
+        "correct": false,
+        "why": "CH4 strictly obeys the standard octet rule."
+      },
+      {
+        "text": "Water (H2O, with 8 valence electrons around oxygen)",
+        "correct": false,
+        "why": "Water obeys the octet rule (2 bonds + 2 lone pairs)."
+      },
+      {
+        "text": "Ammonia (NH3, with 8 valence electrons around nitrogen)",
+        "correct": false,
+        "why": "Nitrogen strictly adheres to the octet rule."
+      }
+    ],
+    "accept": [],
+    "pattern": "SF6 is the classic hypervalent molecule (12 valence electrons around sulfur).",
+    "source": "CHM 214 Exam Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-016",
+    "topic": "resonance and oxidation states",
+    "type": "mcq",
+    "question": "What is the oxidation state of the central iodine atom in the paraperiodate ion, H2IO6^3-?",
+    "options": [
+      {
+        "text": "+7",
+        "correct": true,
+        "why": "Let x = oxidation state of I: 2*(+1) + x + 6*(-2) = -3 => 2 + x - 12 = -3 => x - 10 = -3 => x = +7."
+      },
+      {
+        "text": "+5",
+        "correct": false,
+        "why": "+5 is the oxidation state in iodate (IO3-)."
+      },
+      {
+        "text": "+3",
+        "correct": false,
+        "why": "Calculation error."
+      },
+      {
+        "text": "+1",
+        "correct": false,
+        "why": "Underestimate."
+      }
+    ],
+    "accept": [],
+    "pattern": "In H2IO6^3-: 2(+1) + x + 6(-2) = -3 => x = +7.",
+    "source": "CHM 214 Exam Q4(c)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM214-017",
+    "topic": "resonance and oxidation states",
+    "type": "mcq",
+    "question": "What is the oxidation state of the central chlorine atom in perchloric acid, HClO4?",
+    "options": [
+      {
+        "text": "+7",
+        "correct": true,
+        "why": "Let x = oxidation state of Cl: 1*(+1) + x + 4*(-2) = 0 => 1 + x - 8 = 0 => x - 7 = 0 => x = +7."
+      },
+      {
+        "text": "+5",
+        "correct": false,
+        "why": "+5 is the oxidation state in chloric acid (HClO3)."
+      },
+      {
+        "text": "+3",
+        "correct": false,
+        "why": "+3 is the oxidation state in chlorous acid (HClO2)."
+      },
+      {
+        "text": "-1",
+        "correct": false,
+        "why": "-1 is the oxidation state in hydrochloric acid (HCl)."
+      }
+    ],
+    "accept": [],
+    "pattern": "In HClO4: +1 + x + 4(-2) = 0 => x = +7.",
+    "source": "CHM 214 Exam Q4(c)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM214-018",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "What is the definition of a 'unit cell' in solid-state chemistry?",
+    "options": [
+      {
+        "text": "The smallest repeating three-dimensional structural unit of a crystal lattice that, when translated in all directions, generates the entire crystal",
+        "correct": true,
+        "why": "Translating the unit cell along its basis vectors reproduces the full crystal symmetry and atom positions."
+      },
+      {
+        "text": "A single atom isolated in outer space",
+        "correct": false,
+        "why": "A unit cell contains one or more atoms arranged in a specific lattice."
+      },
+      {
+        "text": "A liquid drop that has condensed on a glass surface",
+        "correct": false,
+        "why": "Unit cells describe periodic crystalline solids, not liquids."
+      },
+      {
+        "text": "The empty void between crystal grains",
+        "correct": false,
+        "why": "This describes grain boundary or defect voids."
+      }
+    ],
+    "accept": [],
+    "pattern": "Unit cell = smallest repeating 3D unit that generates the entire crystal lattice by translation.",
+    "source": "CHM 214 Exam Q5(a)",
+    "check": false
+  },
+  {
+    "id": "CHM214-019",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "Which of the following correctly lists the SEVEN fundamental shapes of crystal systems in crystallography?",
+    "options": [
+      {
+        "text": "Cubic, Tetragonal, Orthorhombic, Hexagonal, Rhombohedral (Trigonal), Monoclinic, and Triclinic",
+        "correct": true,
+        "why": "These are the 7 crystal systems defined by the relationships between axial lengths (a, b, c) and interaxial angles (alpha, beta, gamma)."
+      },
+      {
+        "text": "Spherical, Cylindrical, Conical, Toroidal, Parabolic, Ellipsoidal, and Planar",
+        "correct": false,
+        "why": "These are curved geometric surfaces, not crystal systems."
+      },
+      {
+        "text": "Simple, Body-centered, Face-centered, End-centered, Primitive, Complex, and Random",
+        "correct": false,
+        "why": "These refer to Bravais lattice centering types, not crystal systems."
+      },
+      {
+        "text": "Linear, Bent, Trigonal, Pyramidal, T-shaped, Octahedral, and Seesaw",
+        "correct": false,
+        "why": "These are molecular VSEPR geometries, not solid crystal systems."
+      }
+    ],
+    "accept": [],
+    "pattern": "7 crystal systems: Cubic, Tetragonal, Orthorhombic, Hexagonal, Rhombohedral, Monoclinic, Triclinic.",
+    "source": "CHM 214 Exam Q1(c)",
+    "check": false
+  },
+  {
+    "id": "CHM214-020",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "What are the four centering types of unit cells in the Bravais lattice classification?",
+    "options": [
+      {
+        "text": "Primitive (P), Body-centered (I), Face-centered (F), and Base-centered (C)",
+        "correct": true,
+        "why": "The 14 Bravais lattices are formed by combining the 7 crystal systems with these 4 centering types: Primitive (lattice points at corners only), Body-centered (corners + 1 at center), Face-centered (corners + 6 on faces), and Base/End-centered (corners + 2 on opposite faces)."
+      },
+      {
+        "text": "Hexagonal, Cubic, Octahedral, and Tetrahedral",
+        "correct": false,
+        "why": "These are crystal systems or polyhedra."
+      },
+      {
+        "text": "Ionic, Covalent, Metallic, and Molecular",
+        "correct": false,
+        "why": "These are solid bonding classifications."
+      },
+      {
+        "text": "Alpha, Beta, Gamma, and Delta",
+        "correct": false,
+        "why": "These are allotrope designations or angles."
+      }
+    ],
+    "accept": [],
+    "pattern": "4 unit cell centering types: Primitive (P), Body-centered (I), Face-centered (F), Base-centered (C).",
+    "source": "CHM 214 Exam Q5(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-021",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "How many net lattice points (or atoms) belong to a single Body-Centered Cubic (BCC) unit cell?",
+    "options": [
+      {
+        "text": "2 atoms (8 corners * 1/8 + 1 body center = 1 + 1 = 2)",
+        "correct": true,
+        "why": "Each of the 8 corner atoms is shared by 8 adjacent cells (8 * 1/8 = 1), and the single center atom belongs entirely to that unit cell (1 * 1 = 1), giving a net total of 2 atoms."
+      },
+      {
+        "text": "1 atom",
+        "correct": false,
+        "why": "1 atom is the count for a simple (primitive) cubic unit cell."
+      },
+      {
+        "text": "4 atoms",
+        "correct": false,
+        "why": "4 atoms is the count for a Face-Centered Cubic (FCC) unit cell."
+      },
+      {
+        "text": "9 atoms",
+        "correct": false,
+        "why": "Corner atoms are shared and cannot be counted as whole integers."
+      }
+    ],
+    "accept": [],
+    "pattern": "Net atoms per cubic unit cell: Primitive = 1; BCC = 2; FCC = 4.",
+    "source": "CHM 214 Exam Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-022",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "How many net atoms belong to a single Face-Centered Cubic (FCC) unit cell?",
+    "options": [
+      {
+        "text": "4 atoms (8 corners * 1/8 + 6 faces * 1/2 = 1 + 3 = 4)",
+        "correct": true,
+        "why": "8 corners provide 8 * (1/8) = 1 atom; 6 face centers provide 6 * (1/2) = 3 atoms; total = 1 + 3 = 4 atoms."
+      },
+      {
+        "text": "2 atoms",
+        "correct": false,
+        "why": "2 atoms is the count for BCC."
+      },
+      {
+        "text": "1 atom",
+        "correct": false,
+        "why": "1 atom is the count for simple cubic."
+      },
+      {
+        "text": "14 atoms",
+        "correct": false,
+        "why": "14 counts each site as independent without sharing fractions."
+      }
+    ],
+    "accept": [],
+    "pattern": "FCC net atoms = 8*(1/8) + 6*(1/2) = 1 + 3 = 4 atoms.",
+    "source": "CHM 214 Exam Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-023",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "In the sodium chloride (rock salt, NaCl) crystal structure, what is the coordination number of the Na+ and Cl- ions?",
+    "options": [
+      {
+        "text": "6:6 (each Na+ is coordinated to 6 Cl- ions, and each Cl- is coordinated to 6 Na+ ions in an octahedral geometry)",
+        "correct": true,
+        "why": "Chloride ions form an FCC lattice with sodium ions occupying all octahedral interstitial sites, giving a 6:6 coordination environment."
+      },
+      {
+        "text": "8:8 (cubic coordination)",
+        "correct": false,
+        "why": "8:8 coordination occurs in the CsCl structure."
+      },
+      {
+        "text": "4:4 (tetrahedral coordination)",
+        "correct": false,
+        "why": "4:4 coordination occurs in the zinc blende (ZnS) structure."
+      },
+      {
+        "text": "8:4",
+        "correct": false,
+        "why": "8:4 coordination occurs in the fluorite (CaF2) structure."
+      }
+    ],
+    "accept": [],
+    "pattern": "NaCl rock salt structure has 6:6 octahedral coordination.",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM214-024",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "What is the coordination number of cesium (Cs+) and chloride (Cl-) ions in the cesium chloride (CsCl) structure?",
+    "options": [
+      {
+        "text": "8:8 (each Cs+ is coordinated to 8 Cl- at the corners of a cube)",
+        "correct": true,
+        "why": "Because Cs+ is a large cation (r+/r- > 0.732), it accommodates 8 chloride neighbors in a body-centered cubic-like arrangement with 8:8 coordination."
+      },
+      {
+        "text": "6:6",
+        "correct": false,
+        "why": "6:6 is rock salt."
+      },
+      {
+        "text": "4:4",
+        "correct": false,
+        "why": "4:4 is zinc blende."
+      },
+      {
+        "text": "12:12",
+        "correct": false,
+        "why": "12:12 occurs in metallic close-packing, not ionic lattices."
+      }
+    ],
+    "accept": [],
+    "pattern": "CsCl crystal structure has 8:8 cubic coordination.",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM214-025",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "Which of the following compounds crystallizes in the fluorite (CaF2) structure with 8:4 coordination (Ca2+ coordinated to 8 F-, and F- coordinated to 4 Ca2+)?",
+    "options": [
+      {
+        "text": "Calcium fluoride, CaF2",
+        "correct": true,
+        "why": "Ca2+ cations form an FCC array with all tetrahedral interstitial sites occupied by F- anions, giving 8:4 coordination."
+      },
+      {
+        "text": "Sodium chloride, NaCl",
+        "correct": false,
+        "why": "NaCl has 6:6 coordination."
+      },
+      {
+        "text": "Cesium chloride, CsCl",
+        "correct": false,
+        "why": "CsCl has 8:8 coordination."
+      },
+      {
+        "text": "Zinc sulfide, ZnS",
+        "correct": false,
+        "why": "ZnS has 4:4 coordination."
+      }
+    ],
+    "accept": [],
+    "pattern": "CaF2 crystallizes in the fluorite structure (8:4 coordination).",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM214-026",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "What crystal structure is adopted by lithium oxide (Li2O), where the positions of anions and cations are the exact reverse of fluorite?",
+    "options": [
+      {
+        "text": "Antifluorite structure (4:8 coordination)",
+        "correct": true,
+        "why": "In antifluorite (e.g. Li2O, Na2O), oxide anions form an FCC lattice and small lithium cations occupy all tetrahedral holes, giving 4:8 coordination."
+      },
+      {
+        "text": "Rutile structure",
+        "correct": false,
+        "why": "Rutile (TiO2) has 6:3 coordination."
+      },
+      {
+        "text": "Perovskite structure",
+        "correct": false,
+        "why": "Perovskite is a ternary oxide (ABO3)."
+      },
+      {
+        "text": "Wurtzite structure",
+        "correct": false,
+        "why": "Wurtzite has 4:4 hexagonal coordination."
+      }
+    ],
+    "accept": [],
+    "pattern": "Li2O has the antifluorite structure (reversed fluorite lattice, 4:8 coordination).",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM214-027",
+    "topic": "molecular geometry and bonding",
+    "type": "fill",
+    "question": "What is the approximate experimental bond angle (in degrees) between the two Sn-Cl bonds in tin(II) chloride, SnCl2?",
+    "options": [],
+    "accept": [
+      "95",
+      "95 degrees",
+      "95°"
+    ],
+    "why": "In SnCl2, the bond angle is approximately 95° due to the high s-character of the lone pair and use of largely unhybridized p-orbitals.",
+    "pattern": "SnCl2 bond angle is 95°.",
+    "source": "CHM 214 Exam Q1(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-028",
+    "topic": "resonance and oxidation states",
+    "type": "fill",
+    "question": "What is the calculated oxidation state of iodine in the paraperiodate ion, H2IO6^3-?",
+    "options": [],
+    "accept": [
+      "+7",
+      "7",
+      "+ 7"
+    ],
+    "why": "2(+1) + x + 6(-2) = -3 gives x - 10 = -3, so x = +7.",
+    "pattern": "Oxidation state of I in H2IO6^3- is +7.",
+    "source": "CHM 214 Exam Q4(c)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM214-029",
+    "topic": "lattice energy and born-haber cycle",
+    "type": "fill",
+    "question": "According to the Born-Haber cycle for aluminium oxide, what is the calculated lattice energy (U) in kJ/mol?",
+    "options": [],
+    "accept": [
+      "-15300.1",
+      "-15,300.1",
+      "-15300.1 kJ/mol",
+      "-15300"
+    ],
+    "why": "U = Delta H_f - Delta H_gas_ions = -1675.7 - 13624.4 = -15,300.1 kJ/mol.",
+    "pattern": "Al2O3 lattice energy is -15,300.1 kJ/mol.",
+    "source": "CHM 214 Exam Q3(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-030",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "Zinc sulfide (ZnS) can crystallize in two distinct polymorphic crystal structures: cubic zinc blende (sphalerite) and hexagonal:",
+    "options": [
+      {
+        "text": "Wurtzite",
+        "correct": true,
+        "why": "Zinc blende is cubic close-packed (FCC) S2- with Zn2+ in half of tetrahedral holes; wurtzite is hexagonal close-packed (HCP) S2- with Zn2+ in half of tetrahedral holes."
+      },
+      {
+        "text": "Rutile",
+        "correct": false,
+        "why": "Rutile is a form of TiO2."
+      },
+      {
+        "text": "Corundum",
+        "correct": false,
+        "why": "Corundum is Al2O3."
+      },
+      {
+        "text": "Spinel",
+        "correct": false,
+        "why": "Spinel is MgAl2O4."
+      }
+    ],
+    "accept": [],
+    "pattern": "ZnS polymorphs: Cubic = Zinc blende (sphalerite); Hexagonal = Wurtzite.",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM214-031",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "Which crystal system is characterized by three mutually perpendicular axes of unequal lengths: a != b != c and alpha = beta = gamma = 90°?",
+    "options": [
+      {
+        "text": "Orthorhombic",
+        "correct": true,
+        "why": "Orthorhombic has three unequal orthogonal axes (a != b != c, all angles 90°)."
+      },
+      {
+        "text": "Tetragonal",
+        "correct": false,
+        "why": "Tetragonal has two equal axes: a = b != c."
+      },
+      {
+        "text": "Cubic",
+        "correct": false,
+        "why": "Cubic has three equal axes: a = b = c."
+      },
+      {
+        "text": "Monoclinic",
+        "correct": false,
+        "why": "Monoclinic has one oblique angle: beta != 90°."
+      }
+    ],
+    "accept": [],
+    "pattern": "a != b != c, alpha = beta = gamma = 90° is Orthorhombic.",
+    "source": "CHM 214 Exam Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM214-032",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "Which crystal system has the lowest symmetry, with all three axes of unequal lengths and none of the interaxial angles equal to 90° (a != b != c, alpha != beta != gamma != 90°)?",
+    "options": [
+      {
+        "text": "Triclinic",
+        "correct": true,
+        "why": "Triclinic possesses the lowest possible symmetry among the 7 crystal systems, with no equal lengths and no right angles."
+      },
+      {
+        "text": "Monoclinic",
+        "correct": false,
+        "why": "Monoclinic has two 90° angles (alpha = gamma = 90°)."
+      },
+      {
+        "text": "Rhombohedral",
+        "correct": false,
+        "why": "Rhombohedral has three equal lengths (a = b = c)."
+      },
+      {
+        "text": "Hexagonal",
+        "correct": false,
+        "why": "Hexagonal has alpha = beta = 90°, gamma = 120°."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lowest symmetry crystal system: Triclinic (a != b != c, alpha != beta != gamma != 90°).",
+    "source": "CHM 214 Exam Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM214-033",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "According to the radius ratio rule (r+ / r-), an ionic compound with a cation-to-anion radius ratio between 0.414 and 0.732 is predicted to adopt which coordination number and geometry?",
+    "options": [
+      {
+        "text": "6 (Octahedral geometry, like the NaCl rock salt structure)",
+        "correct": true,
+        "why": "A radius ratio of 0.414 to 0.732 fits geometrically into an octahedral hole (coordination number 6)."
+      },
+      {
+        "text": "8 (Cubic geometry, like CsCl)",
+        "correct": false,
+        "why": "Cubic coordination requires r+/r- between 0.732 and 1.000."
+      },
+      {
+        "text": "4 (Tetrahedral geometry, like ZnS)",
+        "correct": false,
+        "why": "Tetrahedral coordination requires r+/r- between 0.225 and 0.414."
+      },
+      {
+        "text": "12 (Cuboctahedral close-packing)",
+        "correct": false,
+        "why": "12:12 occurs when cation and anion radii are virtually identical (r+/r- = 1.0)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Radius ratio 0.414 - 0.732 predicts CN = 6 (octahedral, NaCl type).",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM214-034",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "What coordination number is predicted when the radius ratio (r+ / r-) exceeds 0.732?",
+    "options": [
+      {
+        "text": "8 (Cubic coordination, like CsCl)",
+        "correct": true,
+        "why": "When r+/r- > 0.732, eight anions can touch the cation without overlapping, favoring 8:8 cubic coordination."
+      },
+      {
+        "text": "6 (Octahedral)",
+        "correct": false,
+        "why": "Octahedral is preferred below 0.732 down to 0.414."
+      },
+      {
+        "text": "4 (Tetrahedral)",
+        "correct": false,
+        "why": "Tetrahedral applies below 0.414."
+      },
+      {
+        "text": "3 (Trigonal planar)",
+        "correct": false,
+        "why": "Trigonal applies between 0.155 and 0.225."
+      }
+    ],
+    "accept": [],
+    "pattern": "Radius ratio > 0.732 predicts CN = 8 (cubic, CsCl type).",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM214-035",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "What is the VSEPR molecular geometry of sulfur tetrafluoride (SF4), which has 5 electron domains around sulfur (4 bonding pairs and 1 lone pair)?",
+    "options": [
+      {
+        "text": "Seesaw geometry",
+        "correct": true,
+        "why": "A trigonal bipyramidal electron arrangement with one equatorial lone pair adopts a seesaw molecular geometry."
+      },
+      {
+        "text": "Square planar",
+        "correct": false,
+        "why": "Square planar has 4 bonding pairs and 2 lone pairs (like XeF4)."
+      },
+      {
+        "text": "Tetrahedral",
+        "correct": false,
+        "why": "Tetrahedral has 4 bonding pairs and 0 lone pairs."
+      },
+      {
+        "text": "T-shaped",
+        "correct": false,
+        "why": "T-shaped has 3 bonding pairs and 2 lone pairs (like ClF3)."
+      }
+    ],
+    "accept": [],
+    "pattern": "SF4: 4 bonds + 1 lone pair = seesaw geometry.",
+    "source": "CHM 214 Exam Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-036",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "What is the molecular shape of xenon tetrafluoride (XeF4), which has 6 electron domains around xenon (4 bonding pairs and 2 lone pairs)?",
+    "options": [
+      {
+        "text": "Square planar",
+        "correct": true,
+        "why": "In an octahedral electron domain arrangement, placing the two lone pairs in opposite axial positions leaves a flat, square planar molecular geometry."
+      },
+      {
+        "text": "Tetrahedral",
+        "correct": false,
+        "why": "Tetrahedral has no lone pairs on the central atom."
+      },
+      {
+        "text": "Seesaw",
+        "correct": false,
+        "why": "Seesaw has only 1 lone pair."
+      },
+      {
+        "text": "Trigonal bipyramidal",
+        "correct": false,
+        "why": "Trigonal bipyramidal has 5 electron domains."
+      }
+    ],
+    "accept": [],
+    "pattern": "XeF4: 4 bonds + 2 lone pairs = square planar geometry.",
+    "source": "CHM 214 Exam Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-037",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "What is the molecular geometry of chlorine trifluoride (ClF3), which has 5 electron domains around chlorine (3 bonding pairs and 2 equatorial lone pairs)?",
+    "options": [
+      {
+        "text": "T-shaped",
+        "correct": true,
+        "why": "Placing the two lone pairs in equatorial positions of a trigonal bipyramid minimizes 90° lone-pair repulsions, leaving a T-shaped molecular geometry."
+      },
+      {
+        "text": "Trigonal planar",
+        "correct": false,
+        "why": "Trigonal planar has 0 lone pairs."
+      },
+      {
+        "text": "Trigonal pyramidal",
+        "correct": false,
+        "why": "Trigonal pyramidal has 1 lone pair."
+      },
+      {
+        "text": "Linear",
+        "correct": false,
+        "why": "Linear with 5 domains requires 3 lone pairs (like I3-)."
+      }
+    ],
+    "accept": [],
+    "pattern": "ClF3: 3 bonds + 2 lone pairs = T-shaped geometry.",
+    "source": "CHM 214 Exam Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-038",
+    "topic": "resonance and oxidation states",
+    "type": "mcq",
+    "question": "Why cannot second-period elements such as nitrogen (in NF5) and oxygen (in OF4) expand their valence octets to become hypervalent?",
+    "options": [
+      {
+        "text": "Period 2 elements lack low-lying, energetically accessible d-orbitals in their valence shell (n = 2 contains only 2s and 2p orbitals)",
+        "correct": true,
+        "why": "The n = 2 principal shell contains only 2s and three 2p orbitals (maximum capacity = 8 electrons); 3d orbitals are too high in energy to participate in bonding."
+      },
+      {
+        "text": "Period 2 elements have too many protons",
+        "correct": false,
+        "why": "Proton count does not prevent octet expansion."
+      },
+      {
+        "text": "Nitrogen and oxygen are noble gases",
+        "correct": false,
+        "why": "They are reactive non-metals."
+      },
+      {
+        "text": "Fluorine atoms refuse to bond with nitrogen",
+        "correct": false,
+        "why": "NF3 is a stable compound."
+      }
+    ],
+    "accept": [],
+    "pattern": "Period 2 elements cannot expand their octet because they lack accessible d-orbitals in n=2.",
+    "source": "CHM 214 Exam Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-039",
+    "topic": "unit cells and crystal systems",
+    "type": "mcq",
+    "question": "In a simple (primitive) cubic crystal lattice, what fraction of an atom located at a corner of the unit cell belongs to that particular unit cell?",
+    "options": [
+      {
+        "text": "1/8",
+        "correct": true,
+        "why": "Each corner is shared equally among 8 contiguous unit cells meeting at that vertex, contributing exactly 1/8 of an atom to each cell."
+      },
+      {
+        "text": "1/4",
+        "correct": false,
+        "why": "1/4 is the fraction for an edge-centered atom."
+      },
+      {
+        "text": "1/2",
+        "correct": false,
+        "why": "1/2 is the fraction for a face-centered atom."
+      },
+      {
+        "text": "1 (the entire atom)",
+        "correct": false,
+        "why": "Only an atom at the body center belongs entirely to one unit cell."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lattice site fractions: Corner = 1/8; Edge = 1/4; Face = 1/2; Body center = 1.",
+    "source": "CHM 214 Exam Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-040",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "In the face-centered cubic sodium chloride (NaCl) structure, how many formula units (Z) of NaCl are contained per unit cell?",
+    "options": [
+      {
+        "text": "4 formula units",
+        "correct": true,
+        "why": "An FCC unit cell contains 4 Cl- ions (8*1/8 + 6*1/2 = 4) and 4 Na+ ions (12*1/4 on edges + 1 at center = 4), giving Z = 4."
+      },
+      {
+        "text": "1 formula unit",
+        "correct": false,
+        "why": "Z = 1 is the value for CsCl."
+      },
+      {
+        "text": "2 formula units",
+        "correct": false,
+        "why": "Z = 2 is typical of BCC packing."
+      },
+      {
+        "text": "8 formula units",
+        "correct": false,
+        "why": "Z = 8 is the formula unit count for the fluorite or spinel structure."
+      }
+    ],
+    "accept": [],
+    "pattern": "NaCl unit cell contains 4 formula units (Z = 4).",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM214-041",
+    "topic": "lattice energy and born-haber cycle",
+    "type": "mcq",
+    "question": "Which step in the Born-Haber cycle for an ionic solid is always strongly exothermic (releases heat)?",
+    "options": [
+      {
+        "text": "The lattice energy (formation of the crystal from gaseous ions)",
+        "correct": true,
+        "why": "Bringing gaseous cations and anions together from infinity to form a stable crystal lattice releases large electrostatic Coulombic energy (Delta H_latt << 0)."
+      },
+      {
+        "text": "The heat of atomization (sublimation) of the metal",
+        "correct": false,
+        "why": "Sublimation requires energy to break metallic bonds (endothermic)."
+      },
+      {
+        "text": "The ionization energy of the metal",
+        "correct": false,
+        "why": "Removing electrons against nuclear attraction is always endothermic."
+      },
+      {
+        "text": "The bond dissociation energy of the halogen gas",
+        "correct": false,
+        "why": "Breaking covalent bonds is always endothermic."
+      }
+    ],
+    "accept": [],
+    "pattern": "Exothermic steps in Born-Haber cycle: Lattice formation and first electron affinity of most non-metals.",
+    "source": "CHM 214 Exam Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM214-042",
+    "topic": "molecular geometry and bonding",
+    "type": "mcq",
+    "question": "The bond angle in formaldehyde (CH2=O) is approximately 95° because of lone pair repulsions on carbon.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "The bond angle in CH2=O is ~120° (sp2 trigonal planar); carbon has no lone pairs."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "CH2=O has a 120° bond angle; 95° is the bond angle of bent SnCl2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Formaldehyde is trigonal planar (~120°), not 95°.",
+    "source": "CHM 214 Exam Q1(b)",
+    "check": false
+  },
+  {
+    "id": "CHM214-043",
+    "topic": "ionic crystal structures",
+    "type": "mcq",
+    "question": "In the cesium chloride (CsCl) crystal structure, the coordination number of both ions is 8:8.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "Each Cs+ ion is surrounded by 8 Cl- ions at the vertices of a cube, and each Cl- ion is surrounded by 8 Cs+ ions (8:8 coordination)."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "CsCl indeed exhibits 8:8 cubic coordination."
+      }
+    ],
+    "accept": [],
+    "pattern": "CsCl crystal structure has 8:8 coordination.",
+    "source": "CHM 214 Exam Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM214-044",
+    "topic": "unit cells and crystal systems",
+    "type": "fill",
+    "question": "How many net atoms belong to a single simple (primitive) cubic unit cell?",
+    "options": [],
+    "accept": [
+      "1",
+      "one",
+      "1 atom"
+    ],
+    "why": "8 corners * (1/8 atom per corner) = 1 net atom.",
+    "pattern": "Primitive cubic unit cell contains 1 net atom.",
+    "source": "CHM 214 Exam Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM214-045",
+    "topic": "molecular geometry and bonding",
+    "type": "fill",
+    "question": "What is the formal bond order of the carbon-oxygen bond in carbon monoxide, C≡O?",
+    "options": [],
+    "accept": [
+      "3",
+      "three",
+      "triple bond"
+    ],
+    "why": "Carbon monoxide has a triple bond (one sigma and two pi bonds), giving a bond order of 3.",
+    "pattern": "CO bond order is 3.",
+    "source": "CHM 214 Exam Q1(a)",
+    "check": true
+  }
+]
