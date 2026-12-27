@@ -8,5 +8,10 @@
     "code": "CHM421",
     "title": "Heterocyclic Chemistry — Test Drill",
     "file": "CHM421.json"
+  },
+  {
+    "code": "CHM423",
+    "title": "Organometallic Chemistry — Test Drill",
+    "file": "CHM423.json"
   }
 ]

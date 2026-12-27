@@ -1,0 +1,2186 @@
+[
+  {
+    "id": "CHM423-001",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "How are organometallic compounds primarily classified based on the nature of the metal-carbon bond?",
+    "options": [
+      {
+        "text": "Ionic, covalent sigma-bonded, multicenter (electron-deficient), and pi-bonded complexes",
+        "correct": true,
+        "why": "Classification is based on bond polarity and interaction type: ionic (highly electropositive metals), covalent sigma-bonded, electron-deficient multicenter, and pi-complexes (e.g. metallocenes, carbonyls)."
+      },
+      {
+        "text": "Solid, liquid, gas, and supercritical",
+        "correct": false,
+        "why": "This is a physical state classification, not a chemical organometallic classification."
+      },
+      {
+        "text": "Primary, secondary, tertiary, and quaternary",
+        "correct": false,
+        "why": "These terms describe organic carbon or amine centers, not organometallic bond types."
+      },
+      {
+        "text": "Monoatomic, diatomic, triatomic, and polyatomic",
+        "correct": false,
+        "why": "These terms describe molecular atom counts, not M-C bond classifications."
+      }
+    ],
+    "accept": [],
+    "pattern": "Classify organometallic compounds by bond type: ionic, covalent sigma, multicenter (electron-deficient), and pi-bonded.",
+    "source": "CHM423 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-002",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "Which of the following elements typically forms ionic organometallic compounds with carbon?",
+    "options": [
+      {
+        "text": "Sodium (Na) and Potassium (K)",
+        "correct": true,
+        "why": "Metals with very low Pauling electronegativity (< 1.0), such as alkali metals Na and K, form ionic organometallic salts like sodium cyclopentadienide."
+      },
+      {
+        "text": "Silicon (Si) and Germanium (Ge)",
+        "correct": false,
+        "why": "Si and Ge form strongly covalent sigma bonds with carbon (organosilanes)."
+      },
+      {
+        "text": "Platinum (Pt) and Palladium (Pd)",
+        "correct": false,
+        "why": "Transition metals form covalent sigma or pi-coordinated complexes."
+      },
+      {
+        "text": "Mercury (Hg)",
+        "correct": false,
+        "why": "Organomercury compounds possess stable covalent sigma bonds."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ionic organometallics are formed by electropositive alkali and heavy alkaline earth metals.",
+    "source": "CHM423 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-003",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "Which of the following is a characteristic property of ionic organometallic compounds?",
+    "options": [
+      {
+        "text": "They are insoluble in non-polar hydrocarbon solvents and hydrolyze vigorously with water",
+        "correct": true,
+        "why": "Ionic organometallics behave as salts: insolubility in hydrocarbons, electrical conductivity in coordinating polar solvents, and immediate protonation/hydrolysis by moisture."
+      },
+      {
+        "text": "They have very low melting points and distill without decomposition",
+        "correct": false,
+        "why": "Ionic salts have high melting points and decompose before boiling."
+      },
+      {
+        "text": "They are completely stable to air and moisture",
+        "correct": false,
+        "why": "Carbanions are strong bases and react violently with air and water."
+      },
+      {
+        "text": "They are volatile non-conducting liquids",
+        "correct": false,
+        "why": "They are crystalline solids and conduct electricity in appropriate solutions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ionic organometallics behave as salts: insoluble in nonpolar media, highly sensitive to air and moisture.",
+    "source": "CHM423 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-004",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "What is the defining structural feature of multicenter (electron-deficient) organometallic compounds such as trimethylaluminium dimer, Al2(CH3)6?",
+    "options": [
+      {
+        "text": "They contain 3-center 2-electron (3c-2e) bridging bonds between metal atoms and carbon",
+        "correct": true,
+        "why": "Al2Me6 has two bridging methyl groups where an Al-C-Al unit shares only two electrons over three atomic centers, compensating for valence electron deficiency."
+      },
+      {
+        "text": "They contain metal-metal triple bonds",
+        "correct": false,
+        "why": "Al2Me6 has no direct Al-Al bond; bridging methyl groups hold the dimer together."
+      },
+      {
+        "text": "They possess an octet of electrons on every terminal atom without sharing",
+        "correct": false,
+        "why": "They are electron-deficient because the monomer has only 6 valence electrons around aluminium."
+      },
+      {
+        "text": "They are completely ionic lattices",
+        "correct": false,
+        "why": "They are covalent bridging clusters."
+      }
+    ],
+    "accept": [],
+    "pattern": "Electron-deficient organometallics like Al2Me6 dimerize using 3-center 2-electron (3c-2e) bridging bonds.",
+    "source": "CHM423 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-005",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "In the dimeric structure of trimethylaluminium, Al2(CH3)6, how many bridging and terminal methyl groups are present?",
+    "options": [
+      {
+        "text": "Two bridging methyl groups and four terminal methyl groups",
+        "correct": true,
+        "why": "The two Al atoms are bridged by 2 methyl groups via 3c-2e bonds, and each Al atom bears 2 terminal conventional 2c-2e methyl groups (total 6 methyls)."
+      },
+      {
+        "text": "Four bridging methyl groups and two terminal methyl groups",
+        "correct": false,
+        "why": "Only two methyl groups bridge the two metal centers."
+      },
+      {
+        "text": "Three bridging methyl groups and three terminal methyl groups",
+        "correct": false,
+        "why": "This is unsymmetrical and incorrect for Al2Me6."
+      },
+      {
+        "text": "Six bridging methyl groups and zero terminal methyl groups",
+        "correct": false,
+        "why": "Only two methyl groups act as bridges."
+      }
+    ],
+    "accept": [],
+    "pattern": "Al2Me6 contains 2 bridging methyls (3c-2e) and 4 terminal methyls (2c-2e).",
+    "source": "CHM423 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-006",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "What type of bonding interaction occurs in pi-bonded organometallic complexes according to the Dewar-Chatt-Duncanson model?",
+    "options": [
+      {
+        "text": "Ligand-to-metal sigma donation accompanied by metal-to-ligand pi-backdonation",
+        "correct": true,
+        "why": "Synergic bonding: filled pi-bonding orbital of the unsaturated ligand donates electron density into an empty metal d-orbital, while filled metal d-orbitals back-donate into the empty pi-antibonding (pi*) orbital of the ligand."
+      },
+      {
+        "text": "Purely ionic electrostatic attraction with no orbital overlap",
+        "correct": false,
+        "why": "Pi-complexes involve significant covalent orbital overlap."
+      },
+      {
+        "text": "Sigma-backdonation from ligand to metal only",
+        "correct": false,
+        "why": "Backdonation is from filled metal d-orbitals to ligand pi* orbitals."
+      },
+      {
+        "text": "Complete transfer of four electrons from metal to ligand forming a dicarbanion",
+        "correct": false,
+        "why": "Coordination is synergic and partial, not full ionic electron transfer."
+      }
+    ],
+    "accept": [],
+    "pattern": "Dewar-Chatt-Duncanson model: sigma-donation (ligand -> metal) + pi-backbonding (metal d -> ligand pi*).",
+    "source": "CHM423 C.A. Test Q3",
+    "check": true
+  },
+  {
+    "id": "CHM423-007",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "How does pi-backbonding from a transition metal into the pi-antibonding (pi*) orbital of carbon monoxide affect the C-O bond strength and stretching frequency?",
+    "options": [
+      {
+        "text": "It weakens the C-O bond, lengthening it and lowering its infrared stretching frequency (nu_CO)",
+        "correct": true,
+        "why": "Populating the C-O pi* orbital reduces the C-O bond order below 3, decreasing its force constant and shifting nu(CO) to lower wavenumber."
+      },
+      {
+        "text": "It strengthens the C-O bond, raising its infrared stretching frequency",
+        "correct": false,
+        "why": "Putting electrons into antibonding orbitals weakens, not strengthens, the bond."
+      },
+      {
+        "text": "It has zero effect on the C-O bond length or vibrational frequency",
+        "correct": false,
+        "why": "Pi-backbonding has a pronounced and readily measured effect on IR spectra."
+      },
+      {
+        "text": "It breaks the M-C bond entirely",
+        "correct": false,
+        "why": "Pi-backbonding strengthens the M-C bond while weakening the C-O bond."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pi-backbonding into CO pi* weakens C-O (lowers IR frequency) and strengthens M-C.",
+    "source": "CHM423 C.A. Test Q9",
+    "check": true
+  },
+  {
+    "id": "CHM423-008",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "Which of the following complexes is historically celebrated as the first synthesized organometallic pi-complex?",
+    "options": [
+      {
+        "text": "Zeise's salt, K[PtCl3(eta2-C2H4)]·H2O",
+        "correct": true,
+        "why": "Zeise synthesized potassium trichloro(ethylene)platinate(II) in 1827, the first known alkene-metal complex."
+      },
+      {
+        "text": "Ferrocene, Fe(C5H5)2",
+        "correct": false,
+        "why": "Ferrocene was discovered much later, in 1951."
+      },
+      {
+        "text": "Nickel tetracarbonyl, Ni(CO)4",
+        "correct": false,
+        "why": "Ni(CO)4 was discovered by Mond in 1890."
+      },
+      {
+        "text": "Tetraethyllead, Pb(C2H5)4",
+        "correct": false,
+        "why": "PbEt4 is a sigma-bonded organometallic, not an alkene pi-complex."
+      }
+    ],
+    "accept": [],
+    "pattern": "Zeise's salt K[PtCl3(eta2-C2H4)] is the classic prototype of alkene pi-coordination.",
+    "source": "CHM423 C.A. Test Q3",
+    "check": true
+  },
+  {
+    "id": "CHM423-009",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "Which metal is present in Gilman reagents (e.g. (CH3)2CuLi)?",
+    "options": [
+      {
+        "text": "Copper and Lithium",
+        "correct": true,
+        "why": "Gilman reagents are lithium diorganocuprates, R2CuLi, widely used in conjugate addition reactions."
+      },
+      {
+        "text": "Magnesium and Bromine",
+        "correct": false,
+        "why": "RMgX is a Grignard reagent."
+      },
+      {
+        "text": "Aluminium and Titanium",
+        "correct": false,
+        "why": "Al and Ti form Ziegler-Natta catalyst systems."
+      },
+      {
+        "text": "Zinc and Iodine",
+        "correct": false,
+        "why": "Organozinc reagents are Reformatsky or Frankland reagents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Gilman reagent = R2CuLi (organocuprate).",
+    "source": "CHM423 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-010",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "Organolithium reagents are completely monomeric and ionic in nonpolar hydrocarbon solvents.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "In nonpolar media like hexane, organolithiums such as n-BuLi or MeLi aggregate into covalent tetramers (Li4R4) or hexamers (Li6R6) via multicenter bonding."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Organolithiums aggregate into oligomers (tetramers or hexamers) with multicenter covalent bonding in nonpolar solvents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Organolithiums aggregate into tetramers/hexamers in hydrocarbon solvents.",
+    "source": "CHM423 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-011",
+    "topic": "classification and bonding",
+    "type": "fill",
+    "question": "What term describes the bonding model consisting of ligand-to-metal sigma-donation and metal-to-ligand pi-backdonation in transition metal alkene complexes?",
+    "options": [],
+    "accept": [
+      "Dewar-Chatt-Duncanson",
+      "Dewar Chatt Duncanson",
+      "Dewar-Chatt-Duncanson model"
+    ],
+    "why": "The Dewar-Chatt-Duncanson model explains the synergic bonding in transition metal-olefin and metal-carbonyl complexes.",
+    "pattern": "The classic model for metal-alkene/carbonyl synergic bonding is the Dewar-Chatt-Duncanson model.",
+    "source": "CHM423 C.A. Test Q9",
+    "check": true
+  },
+  {
+    "id": "CHM423-012",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Why is the 18-electron rule important in organotransition metal chemistry?",
+    "options": [
+      {
+        "text": "It predicts the stability, stoichiometry, and reactivity of transition metal complexes by analogy to the octet rule for main group elements",
+        "correct": true,
+        "why": "Transition metals have nine valence orbitals (one s, three p, five d); filling them completely with 18 electrons yields a closed-shell noble-gas configuration with enhanced thermodynamic stability."
+      },
+      {
+        "text": "It requires all transition metals to have exactly 18 protons in their nucleus",
+        "correct": false,
+        "why": "It refers to valence electrons, not atomic number or nuclear protons."
+      },
+      {
+        "text": "It guarantees that complexes with 18 electrons are completely inert to all chemical reactions",
+        "correct": false,
+        "why": "18-electron complexes are often stable, but can undergo ligand dissociation or substitution reactions."
+      },
+      {
+        "text": "It applies exclusively to tetrahedral main group compounds",
+        "correct": false,
+        "why": "Main group elements obey the octet (8-electron) rule; the 18-electron rule applies to transition metals."
+      }
+    ],
+    "accept": [],
+    "pattern": "The 18-electron rule is the transition metal analog of the octet rule (9 valence orbitals: 1s + 3p + 5d = 18 electrons).",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-013",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Using the neutral (covalent) method of electron counting, how many electrons does a terminal carbon monoxide (CO) ligand donate to a metal center?",
+    "options": [
+      {
+        "text": "2 electrons",
+        "correct": true,
+        "why": "CO is a neutral 2-electron donor through the lone pair on carbon."
+      },
+      {
+        "text": "1 electron",
+        "correct": false,
+        "why": "Radical ligands like alkyl or halide contribute 1 electron in the neutral method."
+      },
+      {
+        "text": "4 electrons",
+        "correct": false,
+        "why": "Diene ligands donate 4 electrons; neutral CO donates 2 electrons."
+      },
+      {
+        "text": "6 electrons",
+        "correct": false,
+        "why": "Arene rings donate 6 electrons; CO donates 2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Terminal CO is a neutral 2-electron donor.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-014",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Using the neutral counting method, what is the total valence electron count for chromium hexacarbonyl, Cr(CO)6?",
+    "options": [
+      {
+        "text": "18 electrons",
+        "correct": true,
+        "why": "Chromium is in Group 6 (6 valence electrons); six CO ligands contribute 6 x 2 = 12 electrons; total = 6 + 12 = 18 electrons."
+      },
+      {
+        "text": "16 electrons",
+        "correct": false,
+        "why": "6 + 12 = 18, not 16."
+      },
+      {
+        "text": "12 electrons",
+        "correct": false,
+        "why": "12 is only the contribution from the ligands."
+      },
+      {
+        "text": "20 electrons",
+        "correct": false,
+        "why": "Group 6 Cr plus 12 electrons equals 18."
+      }
+    ],
+    "accept": [],
+    "pattern": "Cr(CO)6: Cr (Group 6 = 6e) + 6 x CO (12e) = 18 electrons.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-015",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "What is the total valence electron count of iron pentacarbonyl, Fe(CO)5?",
+    "options": [
+      {
+        "text": "18 electrons",
+        "correct": true,
+        "why": "Iron is in Group 8 (8 valence electrons); five CO ligands contribute 5 x 2 = 10 electrons; total = 8 + 10 = 18 electrons."
+      },
+      {
+        "text": "16 electrons",
+        "correct": false,
+        "why": "Fe(CO)5 satisfies the 18-electron rule."
+      },
+      {
+        "text": "14 electrons",
+        "correct": false,
+        "why": "8 + 10 = 18, not 14."
+      },
+      {
+        "text": "20 electrons",
+        "correct": false,
+        "why": "5 CO ligands contribute 10 electrons, not 12."
+      }
+    ],
+    "accept": [],
+    "pattern": "Fe(CO)5: Fe (Group 8 = 8e) + 5 x CO (10e) = 18 electrons.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-016",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "What is the total valence electron count for nickel tetracarbonyl, Ni(CO)4?",
+    "options": [
+      {
+        "text": "18 electrons",
+        "correct": true,
+        "why": "Nickel is in Group 10 (10 valence electrons); four CO ligands donate 4 x 2 = 8 electrons; total = 10 + 8 = 18 electrons."
+      },
+      {
+        "text": "14 electrons",
+        "correct": false,
+        "why": "10 + 8 = 18, not 14."
+      },
+      {
+        "text": "16 electrons",
+        "correct": false,
+        "why": "Ni(CO)4 is an 18-electron complex."
+      },
+      {
+        "text": "12 electrons",
+        "correct": false,
+        "why": "The nickel d-electrons must be included (10 + 8 = 18)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ni(CO)4: Ni (Group 10 = 10e) + 4 x CO (8e) = 18 electrons.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-017",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Under the neutral counting method, how many electrons does an eta5-cyclopentadienyl (eta5-Cp) ligand donate?",
+    "options": [
+      {
+        "text": "5 electrons",
+        "correct": true,
+        "why": "In the neutral method, the neutral Cp radical (C5H5) donates 5 electrons. (In the ionic method, Cp- donates 6 electrons to an oxidized metal)."
+      },
+      {
+        "text": "2 electrons",
+        "correct": false,
+        "why": "An eta2-alkene donates 2 electrons."
+      },
+      {
+        "text": "3 electrons",
+        "correct": false,
+        "why": "An eta3-allyl ligand donates 3 electrons."
+      },
+      {
+        "text": "6 electrons",
+        "correct": false,
+        "why": "6 electrons is the donation of neutral benzene (eta6-C6H6) or ionic Cp-."
+      }
+    ],
+    "accept": [],
+    "pattern": "Neutral method: eta5-Cp = 5 electrons; eta3-allyl = 3 electrons; eta1-alkyl = 1 electron.",
+    "source": "CHM423 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-018",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Using the neutral method, what is the total valence electron count of ferrocene, Fe(eta5-C5H5)2?",
+    "options": [
+      {
+        "text": "18 electrons",
+        "correct": true,
+        "why": "Fe atom = 8 electrons (Group 8); two eta5-Cp ligands = 2 x 5 = 10 electrons; total = 8 + 10 = 18 electrons."
+      },
+      {
+        "text": "16 electrons",
+        "correct": false,
+        "why": "Ferrocene obeys the 18-electron rule, giving it great stability."
+      },
+      {
+        "text": "20 electrons",
+        "correct": false,
+        "why": "Cobaltocene has 19 electrons and nickelocene has 20 electrons; ferrocene has 18."
+      },
+      {
+        "text": "12 electrons",
+        "correct": false,
+        "why": "Each Cp ring contributes 5 electrons in neutral counting, totaling 18 with Fe."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene: Fe (8e) + 2 x Cp (10e) = 18 electrons.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-019",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Square-planar complexes of d8 transition metals (such as Rh(I), Ir(I), Pd(II), and Pt(II)) typically deviate from the 18-electron rule and are stable with how many valence electrons?",
+    "options": [
+      {
+        "text": "16 electrons",
+        "correct": true,
+        "why": "In square-planar geometry, the dx2-y2 orbital is strongly antibonding and pushed very high in energy; leaving it empty yields a stable 16-electron configuration."
+      },
+      {
+        "text": "12 electrons",
+        "correct": false,
+        "why": "12 electrons would leave bonding orbitals empty."
+      },
+      {
+        "text": "14 electrons",
+        "correct": false,
+        "why": "14-electron intermediates exist transiently, but 16-electron square planar complexes are standard."
+      },
+      {
+        "text": "20 electrons",
+        "correct": false,
+        "why": "Populating the dx2-y2 orbital causes severe destabilization."
+      }
+    ],
+    "accept": [],
+    "pattern": "d8 square-planar complexes (e.g. Wilkinson's catalyst, Vaska's complex) are stable 16-electron exceptions.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-020",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "What is the total valence electron count of Vaska's complex, trans-[IrCl(CO)(PPh3)2]?",
+    "options": [
+      {
+        "text": "16 electrons",
+        "correct": true,
+        "why": "Ir(I) is d8 (Group 9 Ir minus 1 = 8e in ionic method); Cl- is 2e; CO is 2e; two PPh3 ligands donate 2 x 2 = 4e; total = 8 + 2 + 2 + 4 = 16 electrons."
+      },
+      {
+        "text": "18 electrons",
+        "correct": false,
+        "why": "It is a 16-electron complex, which enables it to undergo facile oxidative addition to reach 18 electrons."
+      },
+      {
+        "text": "14 electrons",
+        "correct": false,
+        "why": "Total count is 16."
+      },
+      {
+        "text": "20 electrons",
+        "correct": false,
+        "why": "It does not have 20 electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Vaska's complex trans-[IrCl(CO)(PPh3)2] is a classic 16-electron d8 square planar complex.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-021",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Why does manganese prefer to form the binuclear decacarbonyl Mn2(CO)10 rather than the monomeric pentacarbonyl Mn(CO)5?",
+    "options": [
+      {
+        "text": "A monomeric Mn(CO)5 complex would have only 17 valence electrons, so dimerizing with an Mn-Mn single bond gives each Mn atom 18 electrons",
+        "correct": true,
+        "why": "Mn is Group 7 (7e) + 5 CO (10e) = 17 electrons (a radical). Forming an Mn-Mn bond shares 1 electron per metal, completing 18 electrons on each Mn."
+      },
+      {
+        "text": "Mn(CO)5 would have 19 electrons and must lose an electron",
+        "correct": false,
+        "why": "Mn(CO)5 has 17 electrons, not 19."
+      },
+      {
+        "text": "Carbon monoxide cannot coordinate to monomeric manganese",
+        "correct": false,
+        "why": "CO coordinates readily; dimerization solves the 17-electron radical deficiency."
+      },
+      {
+        "text": "Manganese is a Group 8 metal",
+        "correct": false,
+        "why": "Manganese is in Group 7."
+      }
+    ],
+    "accept": [],
+    "pattern": "Mn(CO)5 is 17e; dimerization via an M-M single bond completes the 18e count: Mn2(CO)10.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-022",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "What is the total valence electron count of the tetracarbonylcobaltate anion, [Co(CO)4]-?",
+    "options": [
+      {
+        "text": "18 electrons",
+        "correct": true,
+        "why": "Co (Group 9 = 9e) + 4 CO (8e) + 1 negative charge (1e) = 18 electrons."
+      },
+      {
+        "text": "16 electrons",
+        "correct": false,
+        "why": "Neutral Co(CO)4 would be 17e; the -1 charge gives 18e."
+      },
+      {
+        "text": "17 electrons",
+        "correct": false,
+        "why": "17e is neutral Co(CO)4; the anion has 18 electrons."
+      },
+      {
+        "text": "20 electrons",
+        "correct": false,
+        "why": "9 + 8 + 1 = 18 electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "[Co(CO)4]-: Co (9) + 4 CO (8) + charge (1) = 18 electrons.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-023",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "What is meant by the term 'hapticity' (symbol eta) in organometallic nomenclature?",
+    "options": [
+      {
+        "text": "The number of contiguous ligand atoms directly bonded or coordinated to the metal center",
+        "correct": true,
+        "why": "Hapticity (designated by eta^n) specifies how many contiguous atoms of a pi- or polyhapto ligand are within bonding distance of the metal center."
+      },
+      {
+        "text": "The oxidation state of the central transition metal",
+        "correct": false,
+        "why": "Oxidation state is denoted by Roman numerals, not eta."
+      },
+      {
+        "text": "The total number of ligands surrounding the metal (coordination number)",
+        "correct": false,
+        "why": "Coordination number counts coordinated ligand sites, whereas hapticity specifies contiguous atoms of a single ligand."
+      },
+      {
+        "text": "The rate of ligand substitution in solution",
+        "correct": false,
+        "why": "Rate of exchange describes kinetic lability, not hapticity."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hapticity (eta^n) = number of contiguous atoms of a ligand coordinated to the central metal.",
+    "source": "CHM423 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-024",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "When an allyl ligand coordinates through only one carbon atom via a sigma bond, its hapticity is designated as:",
+    "options": [
+      {
+        "text": "eta1-allyl (monohapto-allyl)",
+        "correct": true,
+        "why": "Bonding through a single carbon atom is eta1 (1-electron neutral donor); delocalized coordination over all three carbons is eta3 (3-electron neutral donor)."
+      },
+      {
+        "text": "eta3-allyl (trihapto-allyl)",
+        "correct": false,
+        "why": "eta3 coordination involves all three carbons interacting with the metal."
+      },
+      {
+        "text": "eta2-allyl",
+        "correct": false,
+        "why": "eta2 represents coordination of an isolated C=C double bond."
+      },
+      {
+        "text": "eta5-allyl",
+        "correct": false,
+        "why": "An allyl ligand has only 3 carbon atoms."
+      }
+    ],
+    "accept": [],
+    "pattern": "1 carbon attached = eta1; 3 contiguous carbons attached = eta3.",
+    "source": "CHM423 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-025",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "What is 'fluxionality' (stereochemical non-rigidity) in organometallic molecules?",
+    "options": [
+      {
+        "text": "A phenomenon where a molecule undergoes rapid intramolecular rearrangements between equivalent structures faster than the spectroscopic detection timescale",
+        "correct": true,
+        "why": "Fluxional molecules undergo dynamic degenerate rearrangements (e.g. ring whizzing or Berry pseudorotation) so fast at room temperature that NMR sees a time-averaged single signal."
+      },
+      {
+        "text": "Permanent thermal decomposition of the organometallic complex into free metal",
+        "correct": false,
+        "why": "Fluxionality is an intramolecular equilibrium, not decomposition."
+      },
+      {
+        "text": "The slow exchange of ligands between two completely different metal atoms",
+        "correct": false,
+        "why": "Fluxionality is intramolecular, not intermolecular."
+      },
+      {
+        "text": "The irreversible loss of carbon monoxide upon heating",
+        "correct": false,
+        "why": "This describes decarbonylation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Fluxionality = rapid intramolecular rearrangement among equivalent structures.",
+    "source": "CHM423 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-026",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "In organometallic chemistry, the colloquial term 'ring whizzing' specifically refers to:",
+    "options": [
+      {
+        "text": "The rapid 1,2-shift of a metal atom around the periphery of a monohapto (eta1) cyclopentadienyl ring",
+        "correct": true,
+        "why": "In eta1-Cp complexes, the metal rapidly migrates around the 5 carbon atoms of the ring via successive 1,2-shifts ('ring whizzing'), rendering all five C-H protons equivalent on the NMR timescale at room temperature."
+      },
+      {
+        "text": "The rotation of a propeller blade on a coordination complex",
+        "correct": false,
+        "why": "Ring whizzing describes metal-carbon migration on an unsaturated ring."
+      },
+      {
+        "text": "The explosion of a cyclic polyene upon reaction with oxygen",
+        "correct": false,
+        "why": "This is not what the chemical term denotes."
+      },
+      {
+        "text": "The irreversible cleavage of a cyclopentadienyl ring to linear 1,3-pentadiene",
+        "correct": false,
+        "why": "The ring remains intact during fluxional migration."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ring whizzing = rapid migration of metal around an eta1-Cp ring via 1,2-shifts.",
+    "source": "CHM423 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-027",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "At room temperature, the 1H-NMR spectrum of an eta1-cyclopentadienyl complex such as (eta5-C5H5)Fe(CO)2(eta1-C5H5) displays for the eta1-ring:",
+    "options": [
+      {
+        "text": "A single sharp peak due to rapid fluxional ring whizzing averaging all five protons",
+        "correct": true,
+        "why": "At room temperature, the 1,2-shift migration is much faster than the NMR timescale, collapsing the expected three multiplets into one average sharp singlet."
+      },
+      {
+        "text": "Three distinct multiplets in a 1:2:2 ratio",
+        "correct": false,
+        "why": "The static 1:2:2 pattern is observed only when the solution is cooled to low temperature (e.g. -80 °C)."
+      },
+      {
+        "text": "No signal because the compound is paramagnetic",
+        "correct": false,
+        "why": "The compound is diamagnetic (18 electrons)."
+      },
+      {
+        "text": "Five completely separate singlets",
+        "correct": false,
+        "why": "Symmetry would give at most three signals for a static eta1-Cp ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "Fast ring whizzing at room temperature yields a single time-averaged 1H-NMR signal.",
+    "source": "CHM423 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-028",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "What mechanism is responsible for fluxional Berry pseudorotation in 5-coordinate trigonal bipyramidal complexes like Fe(CO)5?",
+    "options": [
+      {
+        "text": "Simultaneous pairwise exchange of two axial and two equatorial ligands through a square pyramidal transition state",
+        "correct": true,
+        "why": "Berry pseudorotation converts two axial and two equatorial ligands into basal ligands of a square pyramid, which then relaxes back to a trigonal bipyramid with exchanged positions."
+      },
+      {
+        "text": "Complete dissociation of one CO ligand to form a tetrahedral intermediate",
+        "correct": false,
+        "why": "Berry pseudorotation is a non-dissociative intramolecular rearrangement."
+      },
+      {
+        "text": "Oxidative addition followed by reductive elimination",
+        "correct": false,
+        "why": "No oxidation state change occurs."
+      },
+      {
+        "text": "Migration of iron outside the carbonyl coordination sphere",
+        "correct": false,
+        "why": "The iron atom remains at the center."
+      }
+    ],
+    "accept": [],
+    "pattern": "Berry pseudorotation exchanges axial and equatorial ligands via a square-pyramidal intermediate/transition state.",
+    "source": "CHM423 Exam 2025/2026 Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-029",
+    "topic": "hapticity and fluxionality",
+    "type": "fill",
+    "question": "What Greek letter is used to designate the hapticity of a ligand in organometallic nomenclature?",
+    "options": [],
+    "accept": [
+      "eta",
+      "η"
+    ],
+    "why": "The Greek letter eta (η) denotes hapticity, indicating the number of contiguous atoms bonded to the metal.",
+    "pattern": "Hapticity is denoted by the Greek letter eta (η).",
+    "source": "CHM423 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-030",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "What are 'sandwich compounds' in organometallic chemistry?",
+    "options": [
+      {
+        "text": "Complexes where a transition metal atom is situated between two parallel planar aromatic ring systems",
+        "correct": true,
+        "why": "Sandwich compounds (metallocenes) feature a central metal coordinated equally to the pi-electron clouds of two parallel carbocyclic rings (e.g. Cp2M)."
+      },
+      {
+        "text": "Compounds containing three metal atoms bonded in a linear chain",
+        "correct": false,
+        "why": "These are linear trinuclear clusters, not sandwich complexes."
+      },
+      {
+        "text": "Complexes with alternating layers of metal and halide ions",
+        "correct": false,
+        "why": "This describes inorganic ionic lattice sheets (like CdI2)."
+      },
+      {
+        "text": "Open-chain alkene complexes with two double bonds",
+        "correct": false,
+        "why": "Sandwich compounds require parallel ring systems."
+      }
+    ],
+    "accept": [],
+    "pattern": "Sandwich compound = metal sandwiched between two parallel aromatic pi-rings.",
+    "source": "CHM423 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-031",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "What is the molecular formula and formal oxidation state of iron in ferrocene, Fe(C5H5)2?",
+    "options": [
+      {
+        "text": "Fe(C5H5)2, with iron in the +2 oxidation state [Fe(II)]",
+        "correct": true,
+        "why": "Ferrocene is composed of an Fe2+ cation (d6) sandwiched between two aromatic cyclopentadienyl anions (C5H5-, 6 pi-electrons each)."
+      },
+      {
+        "text": "Fe(C5H5)2, with iron in the +3 oxidation state [Fe(III)]",
+        "correct": false,
+        "why": "Iron(III) metallocene is the blue ferricenium cation [FeCp2]+."
+      },
+      {
+        "text": "Fe(C5H5)2, with iron in the 0 oxidation state [Fe(0)]",
+        "correct": false,
+        "why": "In the ionic formalism, Cp is an anion (-1), so Fe is +2."
+      },
+      {
+        "text": "Fe2(C5H5)4, with iron in the +1 oxidation state",
+        "correct": false,
+        "why": "Ferrocene is mononuclear: Fe(C5H5)2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene = Fe(II) (d6) + two Cp- (6 pi electrons each) = 18 electrons.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-032",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "In the gas phase at room temperature, what is the preferred conformation of ferrocene?",
+    "options": [
+      {
+        "text": "Eclipsed conformation with D5h symmetry",
+        "correct": true,
+        "why": "Gas-phase electron diffraction shows that ferrocene has an eclipsed conformation (D5h) with a very low barrier to internal rotation (~4 kJ/mol)."
+      },
+      {
+        "text": "Staggered conformation with D5d symmetry",
+        "correct": false,
+        "why": "The staggered (D5d) conformation is favored in certain low-temperature crystalline forms, but gas-phase ferrocene is eclipsed (D5h)."
+      },
+      {
+        "text": "Perpendicular rings with C2v symmetry",
+        "correct": false,
+        "why": "The two cyclopentadienyl rings are strictly parallel."
+      },
+      {
+        "text": "Bent sandwich structure with Cs symmetry",
+        "correct": false,
+        "why": "Bent metallocenes occur when additional ligands are present (e.g. Cp2TiCl2), but ferrocene is linear and parallel."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene gas-phase conformation is eclipsed (D5h); crystal can be staggered (D5d).",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-033",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "Which of the following represents a standard laboratory preparation of ferrocene?",
+    "options": [
+      {
+        "text": "Reaction of anhydrous iron(II) chloride with sodium cyclopentadienide: FeCl2 + 2 NaC5H5 -> Fe(C5H5)2 + 2 NaCl",
+        "correct": true,
+        "why": "Anhydrous FeCl2 reacts cleanly with 2 equivalents of NaCp in THF to precipitate NaCl and yield ferrocene as orange crystals."
+      },
+      {
+        "text": "Direct reaction of iron powder with cyclopentane at room temperature",
+        "correct": false,
+        "why": "Cyclopentane is an unreactive alkane and does not react with iron."
+      },
+      {
+        "text": "Oxidation of ferric oxide with liquid benzene",
+        "correct": false,
+        "why": "Benzene does not reduce Fe2O3 to ferrocene."
+      },
+      {
+        "text": "Electrolysis of aqueous iron(III) sulfate in pure ethanol",
+        "correct": false,
+        "why": "No cyclopentadiene source is present."
+      }
+    ],
+    "accept": [],
+    "pattern": "FeCl2 + 2 NaCp -> FeCp2 + 2 NaCl (metathesis/salt elimination).",
+    "source": "CHM423 Exam 2025/2026 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-034",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "How does the chemical reactivity of ferrocene toward electrophilic aromatic substitution compare with that of benzene?",
+    "options": [
+      {
+        "text": "Ferrocene is super-aromatic, undergoing Friedel-Crafts acylation millions of times faster than benzene",
+        "correct": true,
+        "why": "The electron-rich pi-clouds of the Cp rings in ferrocene are highly activated, reacting with electrophiles much faster than benzene."
+      },
+      {
+        "text": "Ferrocene is completely inert to electrophilic substitution",
+        "correct": false,
+        "why": "Ferrocene undergoes Friedel-Crafts acylation, alkylation, and sulfonation with great ease."
+      },
+      {
+        "text": "Ferrocene reacts only via free-radical addition to break the rings",
+        "correct": false,
+        "why": "Ferrocene displays aromatic substitution, preserving the sandwich structure."
+      },
+      {
+        "text": "Ferrocene reacts at the same rate as chlorobenzene",
+        "correct": false,
+        "why": "Ferrocene is far more reactive than deactivated chlorobenzene."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene is super-aromatic: undergoes Friedel-Crafts acylation ~10^6 times faster than benzene.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-035",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "Why can't ferrocene be nitrated or halogenated using standard strong oxidizing electrophilic reagents (e.g. HNO3/H2SO4 or Cl2/FeCl3)?",
+    "options": [
+      {
+        "text": "Strong oxidizing agents oxidize iron(II) to iron(III), forming the blue ferricenium cation [FeCp2]+ which is deactivated against electrophilic attack",
+        "correct": true,
+        "why": "Fe(II) in ferrocene is easily oxidized to Fe(III). The resulting ferricenium cation carries a positive charge that resists electrophilic substitution."
+      },
+      {
+        "text": "The Cp rings contain no C-H bonds",
+        "correct": false,
+        "why": "Each Cp ring has five C-H bonds."
+      },
+      {
+        "text": "Ferrocene is insoluble in all acidic media",
+        "correct": false,
+        "why": "Ferrocene dissolves in concentrated acids with oxidation or protonation."
+      },
+      {
+        "text": "Nitric acid causes instant polymerization into polystyrene",
+        "correct": false,
+        "why": "No styrene monomer is present."
+      }
+    ],
+    "accept": [],
+    "pattern": "Oxidizing acids (HNO3) oxidize Fe(II) to Fe(III) (ferricenium cation), shutting down EAS.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-036",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "What is the product when ferrocene is treated with acetyl chloride in the presence of aluminium chloride (AlCl3) in a 1:1 molar ratio?",
+    "options": [
+      {
+        "text": "Acetylferrocene",
+        "correct": true,
+        "why": "Monosubstitution at one Cp ring gives acetylferrocene. Excess reagent yields 1,1'-diacetylferrocene."
+      },
+      {
+        "text": "1,1'-Diacetylferrocene exclusively",
+        "correct": false,
+        "why": "1:1 stoichiometry yields predominantly acetylferrocene."
+      },
+      {
+        "text": "Benzophenone",
+        "correct": false,
+        "why": "Acetylation introduces -COCH3, not a phenyl group."
+      },
+      {
+        "text": "Ferricenium chloride",
+        "correct": false,
+        "why": "AlCl3 and acetyl chloride effect Friedel-Crafts acylation without oxidizing Fe(II)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene + CH3COCl/AlCl3 -> Acetylferrocene (Friedel-Crafts acylation).",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-037",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "Which of the following metallocenes is paramagnetic and possesses 20 valence electrons, violating the 18-electron rule?",
+    "options": [
+      {
+        "text": "Nickelocene, Ni(eta5-C5H5)2",
+        "correct": true,
+        "why": "Ni is Group 10; 10 + 10 = 20 electrons. The two extra electrons occupy metal-ligand antibonding e1g* orbitals, making nickelocene a paramagnetic diradical."
+      },
+      {
+        "text": "Ferrocene, Fe(eta5-C5H5)2",
+        "correct": false,
+        "why": "Ferrocene has 18 electrons and is diamagnetic."
+      },
+      {
+        "text": "Cobaltocene, Co(eta5-C5H5)2",
+        "correct": false,
+        "why": "Cobaltocene has 19 electrons."
+      },
+      {
+        "text": "Ruthenocene, Ru(eta5-C5H5)2",
+        "correct": false,
+        "why": "Ruthenocene is an 18-electron diamagnetic metallocene."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene = 18e (diamagnetic); Cobaltocene = 19e; Nickelocene = 20e (paramagnetic diradical).",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-038",
+    "topic": "ferrocene and metallocenes",
+    "type": "fill",
+    "question": "What is the trivial name of the orange crystalline bis(eta5-cyclopentadienyl)iron(II) sandwich complex discovered in 1951?",
+    "options": [],
+    "accept": [
+      "ferrocene"
+    ],
+    "why": "Bis(eta5-cyclopentadienyl)iron(II) is universally known as ferrocene.",
+    "pattern": "Fe(C5H5)2 is ferrocene.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-039",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What is 'transmetalation' in organometallic chemistry?",
+    "options": [
+      {
+        "text": "A reaction in which an organic group is transferred from one metal atom to another: R-M + M' -> R-M' + M",
+        "correct": true,
+        "why": "Transmetalation involves exchange of an organic ligand between two metals, driven primarily by the difference in electronegativities of the two metals."
+      },
+      {
+        "text": "The conversion of a transition metal into a main group metal by radioactive decay",
+        "correct": false,
+        "why": "Transmetalation is a chemical ligand exchange, not nuclear transmutation."
+      },
+      {
+        "text": "The reduction of a metal salt to bulk metal by hydrogen gas",
+        "correct": false,
+        "why": "This is inorganic reduction, not transmetalation."
+      },
+      {
+        "text": "The loss of a metal from a complex to yield a free hydrocarbon",
+        "correct": false,
+        "why": "This describes reductive elimination."
+      }
+    ],
+    "accept": [],
+    "pattern": "Transmetalation: R-M + M' -> R-M' + M (transfer of organic group between metals).",
+    "source": "CHM423 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-040",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What is the primary thermodynamic driving force for transmetalation reactions such as: 4 PhLi + SnCl4 -> Ph4Sn + 4 LiCl?",
+    "options": [
+      {
+        "text": "Transfer of the organic group from a more electropositive metal (Li) to a more electronegative element (Sn), and formation of a stable ionic salt (LiCl)",
+        "correct": true,
+        "why": "Lithium (electronegativity 0.98) readily transfers its organic group to less electropositive tin (electronegativity 1.96), yielding high lattice-energy LiCl."
+      },
+      {
+        "text": "The liberation of toxic phosgene gas",
+        "correct": false,
+        "why": "No phosgene is formed."
+      },
+      {
+        "text": "Decrease in the total entropy of the universe",
+        "correct": false,
+        "why": "Thermodynamic favorability requires total entropy increase."
+      },
+      {
+        "text": "Oxidation of tin from +4 to +6",
+        "correct": false,
+        "why": "Tin remains in the +4 oxidation state."
+      }
+    ],
+    "accept": [],
+    "pattern": "Transmetalation driving force: organic group moves from more electropositive metal to less electropositive metal.",
+    "source": "CHM423 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-041",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What is 'carbonylation' in organometallic chemistry?",
+    "options": [
+      {
+        "text": "A reaction involving the insertion of carbon monoxide (CO) into a metal-carbon bond to produce an acyl-metal intermediate",
+        "correct": true,
+        "why": "Migratory insertion of coordinated CO into an adjacent metal-alkyl bond forms an acyl complex: R-M-CO -> M-C(=O)R."
+      },
+      {
+        "text": "The burning of coal in air to produce carbon dioxide",
+        "correct": false,
+        "why": "This is combustion."
+      },
+      {
+        "text": "The conversion of graphite into diamond under high pressure",
+        "correct": false,
+        "why": "This is phase transformation."
+      },
+      {
+        "text": "The reaction of an alkane with carbon black",
+        "correct": false,
+        "why": "This is not carbonylation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Carbonylation = migratory insertion of CO into a metal-carbon bond -> acyl-metal complex.",
+    "source": "CHM423 Exam 2025/2026 Q2(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-042",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "Which industrial process uses a rhodium or iridium catalyst for the carbonylation of methanol to produce acetic acid?",
+    "options": [
+      {
+        "text": "Monsanto (or Cativa) acetic acid process",
+        "correct": true,
+        "why": "The Monsanto process converts CH3OH and CO into CH3COOH using cis-[Rh(CO)2I2]- as the active catalytic species."
+      },
+      {
+        "text": "Haber-Bosch process",
+        "correct": false,
+        "why": "Haber-Bosch synthesizes ammonia from N2 and H2."
+      },
+      {
+        "text": "Ostwald process",
+        "correct": false,
+        "why": "Ostwald oxidizes ammonia to nitric acid."
+      },
+      {
+        "text": "Fischer-Tropsch process",
+        "correct": false,
+        "why": "Fischer-Tropsch converts syngas (CO/H2) into hydrocarbons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Methanol + CO -> Acetic acid is the Monsanto / Cativa carbonylation process.",
+    "source": "CHM423 Exam 2025/2026 Q2(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-043",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What are the major advantages of homogeneous organometallic catalysts over traditional heterogeneous catalysts?",
+    "options": [
+      {
+        "text": "High selectivity, mild operating conditions, and 100% of the metal atoms acting as accessible active sites",
+        "correct": true,
+        "why": "In homogeneous catalysis, all catalyst molecules dissolve uniformly, providing identical active sites, high chemo-, regio-, and enantioselectivity, and easier mechanistic elucidation."
+      },
+      {
+        "text": "They are indestructible and never decompose at 1000 °C",
+        "correct": false,
+        "why": "Homogeneous catalysts are thermally sensitive and can decompose if overheated."
+      },
+      {
+        "text": "They can be separated effortlessly by simple filtration",
+        "correct": false,
+        "why": "Separation from product solution is actually their main operational drawback compared to heterogeneous catalysts."
+      },
+      {
+        "text": "They contain zero expensive noble metals",
+        "correct": false,
+        "why": "Many homogeneous catalysts use precious metals like Rh, Pd, Ru, or Ir."
+      }
+    ],
+    "accept": [],
+    "pattern": "Homogeneous catalyst advantages: high selectivity, mild conditions, single well-defined active site.",
+    "source": "CHM423 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-044",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What is the key transformation achieved in the industrial hydroformylation (oxo process) catalyzed by rhodium or cobalt carbonyl hydrides?",
+    "options": [
+      {
+        "text": "Conversion of an alkene, carbon monoxide, and hydrogen into an aldehyde: RCH=CH2 + CO + H2 -> RCH2CH2CHO",
+        "correct": true,
+        "why": "Hydroformylation adds -H and -CHO across a C=C double bond to produce aldehydes."
+      },
+      {
+        "text": "Hydrogenation of an alkyne to an alkane",
+        "correct": false,
+        "why": "This is simple hydrogenation, not hydroformylation."
+      },
+      {
+        "text": "Oxidation of an alcohol to a carboxylic acid",
+        "correct": false,
+        "why": "This is alcohol oxidation."
+      },
+      {
+        "text": "Polymerization of ethylene to polyethylene",
+        "correct": false,
+        "why": "This is Ziegler-Natta polymerization."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hydroformylation (Oxo process): Alkene + CO + H2 -> Aldehyde.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-045",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "Which named transition-metal-catalyzed reaction couples an organozinc reagent with an aryl or vinyl halide using a palladium or nickel catalyst?",
+    "options": [
+      {
+        "text": "Negishi coupling",
+        "correct": true,
+        "why": "Negishi cross-coupling involves transmetalation of organozinc reagents (R-ZnX) to palladium(II) intermediates, followed by reductive elimination."
+      },
+      {
+        "text": "Suzuki coupling",
+        "correct": false,
+        "why": "Suzuki coupling uses organoboron reagents (boronic acids)."
+      },
+      {
+        "text": "Stille coupling",
+        "correct": false,
+        "why": "Stille coupling uses organotin (organostannane) reagents."
+      },
+      {
+        "text": "Heck reaction",
+        "correct": false,
+        "why": "The Heck reaction couples aryl halides with alkenes without transmetalation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Cross-coupling with organozinc reagents = Negishi coupling.",
+    "source": "CHM423 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-046",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What fundamental organometallic elementary step is the microscopic reverse of oxidative addition?",
+    "options": [
+      {
+        "text": "Reductive elimination",
+        "correct": true,
+        "why": "In reductive elimination, two cis-ligands couple and leave the metal, decreasing both the metal's oxidation state by 2 and its valence electron count by 2."
+      },
+      {
+        "text": "Migratory insertion",
+        "correct": false,
+        "why": "The reverse of migratory insertion is beta-hydride (or alpha) elimination."
+      },
+      {
+        "text": "Transmetalation",
+        "correct": false,
+        "why": "Transmetalation is ligand metathesis between two metals."
+      },
+      {
+        "text": "Ligand association",
+        "correct": false,
+        "why": "The reverse of association is ligand dissociation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Elementary steps: Oxidative addition <--> Reductive elimination.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-047",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What catalyst is traditionally used in the homogeneous hydrogenation of alkenes at room temperature and 1 atm H2?",
+    "options": [
+      {
+        "text": "Wilkinson's catalyst, RhCl(PPh3)3",
+        "correct": true,
+        "why": "Chlorotris(triphenylphosphine)rhodium(I) is Wilkinson's catalyst, a classic 16-electron square planar hydrogenation catalyst."
+      },
+      {
+        "text": "Ziegler-Natta catalyst, TiCl4/AlEt3",
+        "correct": false,
+        "why": "Ziegler-Natta is used for olefin polymerization."
+      },
+      {
+        "text": "Grubbs catalyst",
+        "correct": false,
+        "why": "Grubbs catalysts are ruthenium alkylidenes for olefin metathesis."
+      },
+      {
+        "text": "Iron pentacarbonyl, Fe(CO)5",
+        "correct": false,
+        "why": "Fe(CO)5 is not an efficient alkene hydrogenation catalyst at 1 atm."
+      }
+    ],
+    "accept": [],
+    "pattern": "Wilkinson's catalyst RhCl(PPh3)3 = homogeneous alkene hydrogenation.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-048",
+    "topic": "catalysis and reactions",
+    "type": "fill",
+    "question": "What industrial process uses a heterogeneous or homogeneous titanium-aluminium catalyst system (e.g. TiCl4 and Al(C2H5)3) to polymerize ethylene and propylene?",
+    "options": [],
+    "accept": [
+      "Ziegler-Natta",
+      "Ziegler Natta",
+      "Ziegler-Natta process",
+      "Ziegler-Natta polymerization"
+    ],
+    "why": "The Ziegler-Natta catalyst system polymerizes alkenes into high-density polyethylene and stereoregular polypropylene.",
+    "pattern": "TiCl4 + AlEt3 = Ziegler-Natta polymerization.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-049",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "By definition, which of the following compounds is considered a true organometallic compound?",
+    "options": [
+      {
+        "text": "Tetraethyllead, Pb(C2H5)4",
+        "correct": true,
+        "why": "It contains direct covalent metal-carbon bonds between lead and ethyl carbons."
+      },
+      {
+        "text": "Sodium methoxide, NaOCH3",
+        "correct": false,
+        "why": "Sodium is bonded to oxygen (metal alkoxide), not directly to carbon."
+      },
+      {
+        "text": "Calcium carbide, CaC2",
+        "correct": false,
+        "why": "CaC2 is traditionally classified as an inorganic ionic carbide."
+      },
+      {
+        "text": "Potassium cyanide, KCN",
+        "correct": false,
+        "why": "Cyanides are classically classified as inorganic salts."
+      }
+    ],
+    "accept": [],
+    "pattern": "An organometallic compound must contain at least one direct metal-to-carbon bond.",
+    "source": "CHM423 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-050",
+    "topic": "classification and bonding",
+    "type": "mcq",
+    "question": "What equilibrium describes the dynamic association and dismutation of Grignard reagents in ether solution: 2 RMgX <=> R2Mg + MgX2?",
+    "options": [
+      {
+        "text": "Schlenk equilibrium",
+        "correct": true,
+        "why": "The Schlenk equilibrium governs the distribution between RMgX, dialkylmagnesium (R2Mg), and magnesium halide (MgX2) in solution."
+      },
+      {
+        "text": "Keto-enol equilibrium",
+        "correct": false,
+        "why": "This describes tautomerism of carbonyl compounds."
+      },
+      {
+        "text": "Haber equilibrium",
+        "correct": false,
+        "why": "Haber refers to ammonia synthesis."
+      },
+      {
+        "text": "Le Chatelier equilibrium",
+        "correct": false,
+        "why": "Le Chatelier is a general thermodynamic principle, not the specific name of the Grignard equilibrium."
+      }
+    ],
+    "accept": [],
+    "pattern": "2 RMgX <=> R2Mg + MgX2 is the Schlenk equilibrium.",
+    "source": "CHM423 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-051",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "What value of 'x' satisfies the 18-electron rule for the homoleptic molybdenum carbonyl complex, Mo(CO)x?",
+    "options": [
+      {
+        "text": "6",
+        "correct": true,
+        "why": "Molybdenum is in Group 6 (6 valence electrons). Each CO donates 2 electrons. 6 + 2x = 18 => 2x = 12 => x = 6, yielding Mo(CO)6."
+      },
+      {
+        "text": "5",
+        "correct": false,
+        "why": "6 + 2(5) = 16 electrons."
+      },
+      {
+        "text": "4",
+        "correct": false,
+        "why": "6 + 2(4) = 14 electrons."
+      },
+      {
+        "text": "7",
+        "correct": false,
+        "why": "6 + 2(7) = 20 electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Mo (Group 6) + 2x = 18 => x = 6: Mo(CO)6.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-052",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "Why does neutral vanadium hexacarbonyl, V(CO)6, exist as a monomer with 17 valence electrons rather than forming an 18-electron dimer, V2(CO)12?",
+    "options": [
+      {
+        "text": "Severe steric hindrance between the twelve bulky carbonyl ligands prevents the formation of a direct V-V bond",
+        "correct": true,
+        "why": "Vanadium has a relatively small covalent radius; six octahedrally arranged CO ligands shield the metal center so effectively that two V(CO)6 units cannot approach close enough to form a V-V bond."
+      },
+      {
+        "text": "Vanadium is an alkali metal",
+        "correct": false,
+        "why": "Vanadium is a transition metal in Group 5."
+      },
+      {
+        "text": "V(CO)6 cannot be synthesized",
+        "correct": false,
+        "why": "V(CO)6 is an isolable blue-green crystalline solid."
+      },
+      {
+        "text": "CO ligands decompose in the presence of vanadium",
+        "correct": false,
+        "why": "V(CO)6 is a stable, isolable compound."
+      }
+    ],
+    "accept": [],
+    "pattern": "V(CO)6 is 17e and monomeric because steric crowding blocks V-V dimerization.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-053",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "In the neutral electron counting method, how many electrons are contributed by a linear nitrosyl (M-N≡O) ligand versus a bent nitrosyl (M-N=O) ligand?",
+    "options": [
+      {
+        "text": "Linear NO donates 3 electrons; bent NO donates 1 electron",
+        "correct": true,
+        "why": "Linear NO acts as an sp-hybridized 3-electron donor; bent NO acts as an sp2-hybridized 1-electron radical donor."
+      },
+      {
+        "text": "Linear NO donates 2 electrons; bent NO donates 2 electrons",
+        "correct": false,
+        "why": "They have different geometries and donor counts."
+      },
+      {
+        "text": "Linear NO donates 1 electron; bent NO donates 3 electrons",
+        "correct": false,
+        "why": "The counts are reversed."
+      },
+      {
+        "text": "Linear NO donates 4 electrons; bent NO donates 0 electrons",
+        "correct": false,
+        "why": "Neutral linear NO is a 3e donor."
+      }
+    ],
+    "accept": [],
+    "pattern": "Nitrosyl (neutral method): Linear NO = 3 electrons; Bent NO = 1 electron.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-054",
+    "topic": "18-electron rule and counting",
+    "type": "mcq",
+    "question": "In diiron nonacarbonyl, Fe2(CO)9, how are the nine carbonyl ligands arranged between the two iron atoms?",
+    "options": [
+      {
+        "text": "Three bridging carbonyl ligands (mu2-CO) and six terminal carbonyl ligands (three on each iron)",
+        "correct": true,
+        "why": "Fe2(CO)9 contains three face-sharing bridging CO groups and an Fe-Fe single bond, giving each Fe an 18-electron valence shell."
+      },
+      {
+        "text": "Nine terminal carbonyl ligands with no bridging ligands",
+        "correct": false,
+        "why": "Three carbonyls bridge the two iron centers."
+      },
+      {
+        "text": "Five bridging carbonyl ligands and four terminal carbonyl ligands",
+        "correct": false,
+        "why": "Fe2(CO)9 has exactly 3 bridging COs."
+      },
+      {
+        "text": "All nine carbonyl ligands bridge the two iron atoms",
+        "correct": false,
+        "why": "Only 3 are bridging; 6 are terminal."
+      }
+    ],
+    "accept": [],
+    "pattern": "Fe2(CO)9: 3 bridging CO + 6 terminal CO + 1 Fe-Fe bond = 18e per iron.",
+    "source": "CHM423 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-055",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "What is 'ring slippage' in cyclopentadienyl or arene transition metal complexes?",
+    "options": [
+      {
+        "text": "A reversible change in ligand hapticity (e.g. eta5 -> eta3 or eta3 -> eta1) that temporarily lowers electron count to allow coordination of an incoming substrate",
+        "correct": true,
+        "why": "Ring slippage allows 18-electron Cp complexes to undergo associative ligand substitution by temporarily reducing hapticity (e.g. eta5 to eta3, freeing 2 electrons)."
+      },
+      {
+        "text": "The physical falling of the ligand off the metal onto the benchtop",
+        "correct": false,
+        "why": "Ring slippage is an intramolecular coordination shift, not loss of ligand."
+      },
+      {
+        "text": "Permanent cleavage of the carbocyclic ring",
+        "correct": false,
+        "why": "The ring remains intact."
+      },
+      {
+        "text": "The rotation of a methyl group around a single bond",
+        "correct": false,
+        "why": "Ring slippage alters the hapticity of a coordinated ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ring slippage = reversible decrease in hapticity (e.g. eta5 -> eta3) to create a vacant coordination site.",
+    "source": "CHM423 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-056",
+    "topic": "hapticity and fluxionality",
+    "type": "mcq",
+    "question": "How many electrons are donated by a neutral benzene ring acting as an eta6-ligand in complexes like (eta6-C6H6)Cr(CO)3?",
+    "options": [
+      {
+        "text": "6 electrons",
+        "correct": true,
+        "why": "All 6 pi-electrons of the aromatic benzene ring coordinate to the metal center in an eta6-arene complex."
+      },
+      {
+        "text": "2 electrons",
+        "correct": false,
+        "why": "2 electrons would be eta2 coordination."
+      },
+      {
+        "text": "4 electrons",
+        "correct": false,
+        "why": "4 electrons would be eta4 coordination."
+      },
+      {
+        "text": "8 electrons",
+        "correct": false,
+        "why": "Benzene has only 6 pi-electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "eta6-benzene = 6-electron neutral donor.",
+    "source": "CHM423 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-057",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "How many peaks appear in the 1H-NMR spectrum of unsubstituted ferrocene dissolved in CDCl3?",
+    "options": [
+      {
+        "text": "Exactly one sharp singlet, because all ten C-H protons are chemically and magnetically equivalent",
+        "correct": true,
+        "why": "Due to the high symmetry and rapid internal rotation of the parallel Cp rings, all 10 protons are equivalent, appearing as a sharp singlet near delta 4.15 ppm."
+      },
+      {
+        "text": "Two multiplets in a 1:1 ratio",
+        "correct": false,
+        "why": "All ten protons are completely equivalent."
+      },
+      {
+        "text": "Five distinct peaks",
+        "correct": false,
+        "why": "There is no differentiation between the positions on the ring."
+      },
+      {
+        "text": "Ten separate peaks",
+        "correct": false,
+        "why": "Symmetry collapses all ten to one signal."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene 1H-NMR has exactly 1 singlet (all 10 protons are equivalent).",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-058",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "How many peaks appear in the proton-decoupled 13C-NMR spectrum of unsubstituted ferrocene?",
+    "options": [
+      {
+        "text": "Exactly one peak, because all ten ring carbons are chemically equivalent",
+        "correct": true,
+        "why": "All ten carbon atoms in the two Cp rings are equivalent, yielding a single 13C-NMR resonance around delta 68 ppm."
+      },
+      {
+        "text": "Two peaks",
+        "correct": false,
+        "why": "All ring carbons are identical by symmetry."
+      },
+      {
+        "text": "Five peaks",
+        "correct": false,
+        "why": "Only substituted ferrocenes exhibit multiple carbon peaks."
+      },
+      {
+        "text": "Ten peaks",
+        "correct": false,
+        "why": "Symmetry ensures equivalence."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene 13C-NMR shows exactly 1 peak (all 10 carbons are equivalent).",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-059",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "Why does Friedel-Crafts diacylation of ferrocene with excess acetyl chloride and AlCl3 yield 1,1'-diacetylferrocene rather than 1,2-diacetylferrocene?",
+    "options": [
+      {
+        "text": "The first acetyl group is electron-withdrawing, strongly deactivating its own Cp ring and directing the second electrophilic attack to the other, more electron-rich Cp ring",
+        "correct": true,
+        "why": "The introduced acetyl group (-COCH3) withdraws pi-electron density, deactivating the substituted ring; the electrophile therefore attacks the unsubstituted second ring, giving 1,1'-diacetylferrocene."
+      },
+      {
+        "text": "The iron atom physically blocks any reaction on the first ring",
+        "correct": false,
+        "why": "Attack occurs on the cyclopentadienyl carbon framework, not iron."
+      },
+      {
+        "text": "1,2-Diacetylferrocene would violate the 18-electron rule",
+        "correct": false,
+        "why": "Ligand substituents do not change the valence electron count of the metal center."
+      },
+      {
+        "text": "Acetyl chloride reacts only once per molecule",
+        "correct": false,
+        "why": "Excess reagent readily installs a second acetyl group on the other ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "First acyl group deactivates its ring -> second acyl group attacks the other Cp ring -> 1,1'-diacetylferrocene.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-060",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "What is the net dipole moment of unsubstituted ferrocene?",
+    "options": [
+      {
+        "text": "Zero Debye (0 D), because of its centrosymmetric sandwich geometry",
+        "correct": true,
+        "why": "The two planar Cp rings lie parallel with the iron atom at the inversion center, causing all local bond dipoles to cancel."
+      },
+      {
+        "text": "3.5 D",
+        "correct": false,
+        "why": "Ferrocene has no permanent dipole moment."
+      },
+      {
+        "text": "1.8 D",
+        "correct": false,
+        "why": "This is typical of asymmetric polar molecules like pyrrole."
+      },
+      {
+        "text": "10.0 D",
+        "correct": false,
+        "why": "Ferrocene is non-polar."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene has zero permanent dipole moment due to its centrosymmetric sandwich structure.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-061",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "What is the product of the reversible one-electron electrochemical oxidation of ferrocene, FeCp2?",
+    "options": [
+      {
+        "text": "The blue ferricenium cation, [Fe(C5H5)2]+",
+        "correct": true,
+        "why": "One-electron removal oxidizes Fe(II) to Fe(III), forming the paramagnetic blue ferricenium radical cation [FeCp2]+, used as an IUPAC electrochemical reference couple."
+      },
+      {
+        "text": "Free iron metal and cyclopentadiene",
+        "correct": false,
+        "why": "Oxidation does not destroy the sandwich framework."
+      },
+      {
+        "text": "Iron(III) oxide and carbon monoxide",
+        "correct": false,
+        "why": "No oxygen or CO is produced during simple one-electron oxidation."
+      },
+      {
+        "text": "A dication [FeCp2]2+",
+        "correct": false,
+        "why": "Reversible single-electron oxidation gives the monocation [FeCp2]+."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocene oxidizes reversibly by 1 electron to the blue ferricenium cation [FeCp2]+.",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-062",
+    "topic": "ferrocene and metallocenes",
+    "type": "mcq",
+    "question": "Why is cobaltocene, Co(C5H5)2, a potent reducing agent compared to ferrocene?",
+    "options": [
+      {
+        "text": "It has 19 valence electrons, and readily loses its 19th electron (from an antibonding orbital) to form the exceptionally stable 18-electron cobaltocenium cation [CoCp2]+",
+        "correct": true,
+        "why": "With 19 valence electrons, cobaltocene has one electron in an e1g* antibonding orbital. Losing it creates the closed-shell 18e [CoCp2]+ cation (E° ~ -1.33 V vs Fc/Fc+)."
+      },
+      {
+        "text": "It has only 12 electrons and seeks 6 more",
+        "correct": false,
+        "why": "Cobaltocene has 19 valence electrons."
+      },
+      {
+        "text": "Cobalt is an alkali metal",
+        "correct": false,
+        "why": "Cobalt is a Group 9 transition metal."
+      },
+      {
+        "text": "Cobaltocene is non-aromatic",
+        "correct": false,
+        "why": "The cyclopentadienyl rings are aromatic."
+      }
+    ],
+    "accept": [],
+    "pattern": "Cobaltocene (19e) is a strong 1-electron reducing agent because oxidation gives stable [CoCp2]+ (18e).",
+    "source": "CHM423 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM423-063",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What decomposition pathway is the primary reason why many transition metal alkyl complexes (e.g. M-CH2CH3) are thermally unstable?",
+    "options": [
+      {
+        "text": "Beta-hydride elimination (transfer of a hydrogen from the beta-carbon to the metal)",
+        "correct": true,
+        "why": "Beta-hydride elimination transfers a beta-hydrogen to the metal, liberating an alkene and leaving a metal hydride: M-CH2-CH2-R -> M-H + CH2=CH-R."
+      },
+      {
+        "text": "Alpha-protonation by solvent",
+        "correct": false,
+        "why": "Beta-hydride elimination is an intramolecular unimolecular process requiring no solvent."
+      },
+      {
+        "text": "Oxidative cleavage of the metal nucleus",
+        "correct": false,
+        "why": "Chemical reactions do not cleave atomic nuclei."
+      },
+      {
+        "text": "Photochemical sublimation",
+        "correct": false,
+        "why": "The thermal instability is due to beta-hydride elimination."
+      }
+    ],
+    "accept": [],
+    "pattern": "Transition metal alkyl instability is caused by beta-hydride elimination.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-064",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "Which of the following ligands is resistant to beta-hydride elimination because it lacks beta-hydrogens?",
+    "options": [
+      {
+        "text": "Neopentyl (-CH2C(CH3)3) and benzyl (-CH2C6H5)",
+        "correct": true,
+        "why": "Neopentyl has a quaternary beta-carbon with no beta-hydrogens, and benzyl has no aliphatic beta-hydrogens, preventing beta-hydride elimination and making their complexes remarkably stable."
+      },
+      {
+        "text": "Ethyl (-CH2CH3)",
+        "correct": false,
+        "why": "Ethyl has three beta-hydrogens and readily undergoes beta-elimination."
+      },
+      {
+        "text": "n-Propyl (-CH2CH2CH3)",
+        "correct": false,
+        "why": "n-Propyl has two beta-hydrogens."
+      },
+      {
+        "text": "n-Butyl (-CH2CH2CH2CH3)",
+        "correct": false,
+        "why": "n-Butyl has two beta-hydrogens."
+      }
+    ],
+    "accept": [],
+    "pattern": "Alkyl ligands lacking beta-hydrogens (methyl, neopentyl, benzyl, trimethylsilylmethyl) resist beta-elimination.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-065",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What transition-metal-catalyzed industrial reaction converts ethylene and oxygen into acetaldehyde using a PdCl2/CuCl2 catalyst?",
+    "options": [
+      {
+        "text": "Wacker process",
+        "correct": true,
+        "why": "The Wacker oxidation converts ethylene to acetaldehyde: C2H4 + 1/2 O2 -> CH3CHO, using aqueous PdCl2/CuCl2."
+      },
+      {
+        "text": "Monsanto process",
+        "correct": false,
+        "why": "Monsanto carbonylation converts methanol to acetic acid."
+      },
+      {
+        "text": "Ziegler-Natta process",
+        "correct": false,
+        "why": "Ziegler-Natta polymerizes ethylene to polyethylene."
+      },
+      {
+        "text": "Fischer-Tropsch process",
+        "correct": false,
+        "why": "Fischer-Tropsch converts syngas to alkanes."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ethylene -> Acetaldehyde catalyzed by Pd(II)/Cu(II) is the Wacker process.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-066",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "What is the role of copper(II) chloride in the Wacker oxidation of ethylene to acetaldehyde?",
+    "options": [
+      {
+        "text": "It reoxidizes Pd(0) back to active Pd(II), and is itself reoxidized by molecular oxygen",
+        "correct": true,
+        "why": "During ethylene oxidation, Pd(II) is reduced to Pd(0). Cu(II) oxidizes Pd(0) to Pd(II), and the resulting Cu(I) is reoxidized by O2 to Cu(II), making the catalytic cycle continuous."
+      },
+      {
+        "text": "It acts as the solvent for ethylene",
+        "correct": false,
+        "why": "Water is the solvent."
+      },
+      {
+        "text": "It acts as a ligand poison to halt the reaction",
+        "correct": false,
+        "why": "CuCl2 is a vital co-catalyst."
+      },
+      {
+        "text": "It precipitates out acetaldehyde as an insoluble solid",
+        "correct": false,
+        "why": "Acetaldehyde is distilled off as a volatile liquid."
+      }
+    ],
+    "accept": [],
+    "pattern": "In the Wacker process, CuCl2 reoxidizes Pd(0) back to Pd(II); air/O2 reoxidizes Cu(I) to Cu(II).",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-067",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "In migratory insertion of carbon monoxide into a metal-alkyl bond (R-M-CO -> M-C(=O)R), what is the stereochemical mechanism?",
+    "options": [
+      {
+        "text": "The alkyl group (R) migrates cis to the coordinated CO ligand on the metal center",
+        "correct": true,
+        "why": "Isotopic labeling demonstrates that the alkyl group migrates to the carbon atom of a mutually cis-coordinated CO ligand."
+      },
+      {
+        "text": "The CO ligand leaves the coordination sphere and attacks the alkyl group from outside the solvent cage",
+        "correct": false,
+        "why": "Migratory insertion is strictly intramolecular."
+      },
+      {
+        "text": "The reaction occurs exclusively between trans ligands",
+        "correct": false,
+        "why": "The reacting alkyl and CO ligands must be cis to each other."
+      },
+      {
+        "text": "The alkyl group is completely oxidized to an alkene",
+        "correct": false,
+        "why": "An acyl group is formed, not an alkene."
+      }
+    ],
+    "accept": [],
+    "pattern": "CO migratory insertion is intramolecular and requires the migrating alkyl group and CO to be mutually cis.",
+    "source": "CHM423 Exam 2025/2026 Q2(c)",
+    "check": true
+  },
+  {
+    "id": "CHM423-068",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "Which palladium-catalyzed cross-coupling reaction couples an aryl or alkenyl halide with an organoboronic acid [R-B(OH)2] in the presence of base?",
+    "options": [
+      {
+        "text": "Suzuki-Miyaura coupling",
+        "correct": true,
+        "why": "The Suzuki reaction is defined by transmetalation of an organoboron reagent to an arylpalladium(II) halide."
+      },
+      {
+        "text": "Stille coupling",
+        "correct": false,
+        "why": "Stille coupling uses organotin reagents."
+      },
+      {
+        "text": "Negishi coupling",
+        "correct": false,
+        "why": "Negishi coupling uses organozinc reagents."
+      },
+      {
+        "text": "Kumada coupling",
+        "correct": false,
+        "why": "Kumada coupling uses Grignard reagents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Cross-coupling with organoboronic acids = Suzuki-Miyaura coupling.",
+    "source": "CHM423 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-069",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "In the catalytic cycle of transition-metal-catalyzed cross-coupling, what are the three principal elementary steps in sequential order?",
+    "options": [
+      {
+        "text": "Oxidative addition -> Transmetalation -> Reductive elimination",
+        "correct": true,
+        "why": "1. Oxidative addition of aryl halide to Pd(0) gives Ar-Pd(II)-X; 2. Transmetalation with R-M' gives Ar-Pd(II)-R; 3. Reductive elimination couples Ar-R and regenerates Pd(0)."
+      },
+      {
+        "text": "Reductive elimination -> Transmetalation -> Oxidative addition",
+        "correct": false,
+        "why": "The sequence begins with oxidative addition, not reductive elimination."
+      },
+      {
+        "text": "Migratory insertion -> Beta-elimination -> Transmetalation",
+        "correct": false,
+        "why": "These are steps in hydroformylation/olefin polymerization, not cross-coupling."
+      },
+      {
+        "text": "Ligand dissociation -> Coordination -> Sublimation",
+        "correct": false,
+        "why": "This does not form C-C bonds."
+      }
+    ],
+    "accept": [],
+    "pattern": "Cross-coupling sequence: Oxidative Addition -> Transmetalation -> Reductive Elimination.",
+    "source": "CHM423 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-070",
+    "topic": "catalysis and reactions",
+    "type": "mcq",
+    "question": "Ferrocene cannot undergo transmetalation because iron is a noble gas.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "Iron is a transition metal, not a noble gas; lithiated ferrocene (Fc-Li) readily undergoes transmetalation."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Lithiated ferrocenes readily undergo transmetalation with zinc, mercury, and tin halides."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ferrocenyl derivatives like ferrocenyllithium readily undergo transmetalation.",
+    "source": "CHM423 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-071",
+    "topic": "catalysis and reactions",
+    "type": "fill",
+    "question": "What is the name of the palladium-catalyzed cross-coupling reaction between an aryl halide and an organotin reagent (organostannane)?",
+    "options": [],
+    "accept": [
+      "Stille",
+      "Stille coupling",
+      "Stille reaction"
+    ],
+    "why": "The Stille reaction uses organotin reagents (R-SnBu3) for palladium-catalyzed cross-coupling.",
+    "pattern": "Cross-coupling with organostannanes (organotin) = Stille coupling.",
+    "source": "CHM423 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM423-072",
+    "topic": "catalysis and reactions",
+    "type": "fill",
+    "question": "What type of elementary step in organometallic catalysis increases both the formal oxidation state of the metal by 2 and its coordination number by 2?",
+    "options": [],
+    "accept": [
+      "oxidative addition"
+    ],
+    "why": "In oxidative addition, a bond X-Y adds to a metal center M^n, yielding M^(n+2)(X)(Y).",
+    "pattern": "Elementary step that adds two ligands and increases oxidation state by +2 = oxidative addition.",
+    "source": "CHM423 Exam 2025/2026 Q4(c)",
+    "check": true
+  }
+]
