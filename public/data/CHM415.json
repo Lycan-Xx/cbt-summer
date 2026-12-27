@@ -1,0 +1,136 @@
+[
+  {
+    "id": "CHM415-001",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "What is the common and stable oxidation state of Group-1 elements?",
+    "options": [
+      {
+        "text": "+1",
+        "correct": true,
+        "why": "Group-1 elements lose one electron to form M+ ions: their first ionization energy is low, while their second ionization energy is very high."
+      },
+      {
+        "text": "+2",
+        "correct": false,
+        "why": "Losing two electrons would require the very high second ionization energy, so +2 is not the stable state."
+      },
+      {
+        "text": "-1",
+        "correct": false,
+        "why": "Group-1 metals form M+ ions, not -1 anions."
+      },
+      {
+        "text": "0",
+        "correct": false,
+        "why": "The stable ionic state in their compounds is +1."
+      }
+    ],
+    "accept": [],
+    "pattern": "Identify the group, then recall its typical ion. Group-1 metals lose one valence electron to form +1 ions.",
+    "source": "CHM415 C.A. Test Q&A, Q2",
+    "check": false
+  },
+  {
+    "id": "CHM415-002",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "A diagonal relationship arises from similar atomic size, electronegativity and polarising power.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "The notes state that diagonal relationships are caused by similar atomic size, electronegativity and polarising power."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "The statement matches the cause given in the notes, so it is true."
+      }
+    ],
+    "accept": [],
+    "pattern": "For diagonal pairs, check the three causes listed in the notes: atomic size, electronegativity and polarising power.",
+    "source": "CHM415 C.A. Test Q&A, Q3",
+    "check": false
+  },
+  {
+    "id": "CHM415-003",
+    "topic": "carbon allotropes",
+    "type": "mcq",
+    "question": "Which allotrope of carbon conducts electricity?",
+    "options": [
+      {
+        "text": "Diamond",
+        "correct": false,
+        "why": "The notes list diamond as an insulator."
+      },
+      {
+        "text": "Graphite",
+        "correct": true,
+        "why": "The notes list graphite as the allotrope of carbon that conducts electricity."
+      },
+      {
+        "text": "Fullerene",
+        "correct": false,
+        "why": "Fullerene is listed as a carbon allotrope, but its conductivity is not stated in the notes."
+      },
+      {
+        "text": "None of these",
+        "correct": false,
+        "why": "Graphite conducts electricity, so this is incorrect."
+      }
+    ],
+    "accept": [],
+    "pattern": "Match each allotrope to the property stated in the notes; graphite is the conducting form.",
+    "source": "CHM415 C.A. Test Q&A, Q6",
+    "check": false
+  },
+  {
+    "id": "CHM415-004",
+    "topic": "p-block trends",
+    "type": "fill",
+    "question": "What is the common oxidation state of Group-13 elements?",
+    "options": [],
+    "accept": [
+      "+3",
+      "3",
+      "+ 3"
+    ],
+    "why": "Group-13 elements commonly show +3. Down the group, +3 stability decreases and +1 stability increases; thallium's stable +1 state is due to the inert pair effect.",
+    "pattern": "For Group-13, start with the common +3 state, then note the downward shift toward +1 caused by the inert pair effect.",
+    "source": "CHM415 C.A. Test Q&A, Q9",
+    "check": false
+  },
+  {
+    "id": "CHM415-005",
+    "topic": "Group-13 elements",
+    "type": "mcq",
+    "question": "Which Group-13 element is a liquid near room temperature?",
+    "options": [
+      {
+        "text": "Boron",
+        "correct": false,
+        "why": "Boron is a solid metalloid at room temperature."
+      },
+      {
+        "text": "Aluminium",
+        "correct": false,
+        "why": "Aluminium is a solid metal at room temperature."
+      },
+      {
+        "text": "Gallium",
+        "correct": true,
+        "why": "Gallium melts at about 30 °C, so it is commonly described as liquid near room temperature; this physical data point is not confirmed by the supplied CHM415 notes."
+      },
+      {
+        "text": "Indium",
+        "correct": false,
+        "why": "Indium is a solid at room temperature."
+      }
+    ],
+    "accept": [],
+    "pattern": "Use periodic-table physical data for melting points, and mark facts absent from the supplied notes as unverified.",
+    "source": "General periodic-table data, not covered by CHM415 C.A. Test Q&A",
+    "check": true
+  }
+]

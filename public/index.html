@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050505">
+  <title>CBT // Field Terminal</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="margin-rail margin-rail--left" aria-hidden="true"></div>
+  <div class="margin-rail margin-rail--right" aria-hidden="true"></div>
+
+  <div class="bezel">
+    <div class="bezel-inner">
+      <div class="hud-frame">
+        <span class="corner corner--tl" aria-hidden="true"></span>
+        <span class="corner corner--tr" aria-hidden="true"></span>
+        <span class="corner corner--bl" aria-hidden="true"></span>
+        <span class="corner corner--br" aria-hidden="true"></span>
+
+        <header class="topbar">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                <circle cx="12" cy="12" r="7"></circle>
+                <circle cx="12" cy="12" r="1.5"></circle>
+                <path d="M12 2v5M12 17v5M2 12h5M17 12h5"></path>
+              </svg>
+            </span>
+            <span class="brand-wordmark">CBT<span class="brand-slash">//</span>FIELD TERMINAL</span>
+          </div>
+          <div class="topbar-meta">
+            <span class="topbar-label" id="top-status">ONLINE</span>
+            <span class="pulse-dot" aria-hidden="true"></span>
+          </div>
+        </header>
+
+        <main id="screen" class="screen">
+          <section class="screen-panel">
+            <p class="index-heading">00_BOOT</p>
+            <h1 class="display-title" id="screen-title">INITIALIZING...</h1>
+            <div class="callout cut-xs">
+              <span class="callout-icon" aria-hidden="true">
+                <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" focusable="false">
+                  <path d="M4 8V4h4M16 4h4v4M20 16v4h-4M8 20H4v-4"></path>
+                  <path d="m9 15 .8-3.2L15.6 6l2.4 2.4-5.8 5.8L9 15Z"></path>
+                </svg>
+              </span>
+              <div>
+                <span class="callout-label">DATA LINK</span>
+                <span class="callout-text">LOADING COURSE INDEX...</span>
+              </div>
+            </div>
+          </section>
+        </main>
+
+        <footer class="hud-footer">
+          <span class="footer-affirmation" id="footer-affirmation">DISCIPLINE IS THE INTERFACE.</span>
+          <span class="footer-code" aria-hidden="true">UNIT_07 // REV.01</span>
+        </footer>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js" defer></script>
+</body>
+</html>

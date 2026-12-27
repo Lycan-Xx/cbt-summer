@@ -1,0 +1,1893 @@
+'use strict';
+
+const PRACTICE_COUNT = 20;
+const MOCK_QUESTION_COUNT = 40;
+const MOCK_TIMER_MINUTES = 30;
+const REQUEUE_GAP = 5;
+const MASTERED_BOX = 3;
+const BOX_INTERVALS_DAYS = [0, 1, 2, 4];
+const DAY_MS = 24 * 60 * 60 * 1000;
+const STORAGE_KEY = 'cbt.progress.v1';
+const URGENT_TIMER_SECONDS = 5 * 60;
+
+const ICON_PATHS = {
+  layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/>',
+  repeat: '<path d="m17 2 4 4-4 4"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/>',
+  flag: '<path d="M5 21V4"/><path d="M5 4h13l-2.5 4L18 12H5"/>',
+  clock: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2"/><path d="M9 2h6"/>',
+  arrowRight: '<path d="M4 12h15"/><path d="m13 6 6 6-6 6"/>',
+  arrowLeft: '<path d="M20 12H5"/><path d="m11 6-6 6 6 6"/>',
+  check: '<path d="m5 12 4 4L19 6"/>',
+  x: '<path d="m6 6 12 12M18 6 6 18"/>',
+  checkCircle: '<circle cx="12" cy="12" r="9"/><path d="m8 12 2.5 2.5L16 9"/>',
+  xCircle: '<circle cx="12" cy="12" r="9"/><path d="m9 9 6 6M15 9l-6 6"/>',
+  alert: '<path d="M12 3 2.5 20h19L12 3Z"/><path d="M12 9v5"/><path d="M12 17h.01"/>',
+  info: '<circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/>',
+  radio: '<circle cx="12" cy="12" r="6"/>',
+  radioOn: '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/>',
+  target: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/>',
+  tag: '<path d="M20 13 13 20a2 2 0 0 1-2.8 0L3 12.8V3h9.8L20 10.2a2 2 0 0 1 0 2.8Z"/><circle cx="8" cy="8" r="1"/>',
+  sliders: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'
+};
+
+const state = {
+  catalog: [],
+  catalogError: null,
+  currentCourseCode: null,
+  progress: Object.create(null),
+  storageError: false,
+  session: null,
+  lastSummary: null
+};
+
+let mockTimerId = null;
+
+function icon(name) {
+  const template = document.createElement('template');
+  template.innerHTML = `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICON_PATHS[name] || ''}</svg>`;
+  return template.content.firstElementChild;
+}
+
+function appendChildren(parent, children) {
+  for (const child of children.flat(Infinity)) {
+    if (child === null || child === undefined || child === false) continue;
+    parent.append(child instanceof Node ? child : document.createTextNode(String(child)));
+  }
+}
+
+function h(tag, attrs, ...children) {
+  const el = document.createElement(tag);
+  if (attrs) {
+    for (const [key, value] of Object.entries(attrs)) {
+      if (value === null || value === undefined || value === false) continue;
+      if (key === 'class') {
+        el.className = value;
+      } else if (key === 'text') {
+        el.textContent = value;
+      } else if (key === 'dataset') {
+        for (const [dataKey, dataValue] of Object.entries(value)) {
+          if (dataValue !== null && dataValue !== undefined) el.dataset[dataKey] = String(dataValue);
+        }
+      } else if (key.startsWith('on') && typeof value === 'function') {
+        el.addEventListener(key.slice(2).toLowerCase(), value);
+      } else if (key in el && !key.startsWith('aria') && !key.startsWith('data') && typeof el[key] !== 'function') {
+        el[key] = value;
+      } else {
+        el.setAttribute(key, value === true ? '' : String(value));
+      }
+    }
+  }
+  appendChildren(el, children);
+  return el;
+}
+
+function shuffle(items) {
+  const arr = items.slice();
+  for (let i = arr.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [arr[i], arr[j]] = [arr[j], arr[i]];
+  }
+  return arr;
+}
+
+function pad2(value) {
+  return String(value).padStart(2, '0');
+}
+
+function isPlainObject(value) {
+  return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
+}
+
+function readProgress() {
+  let rawText = null;
+  try {
+    rawText = window.localStorage.getItem(STORAGE_KEY);
+  } catch (err) {
+    console.warn('Could not access saved progress.', err);
+    state.storageError = true;
+    return Object.create(null);
+  }
+  if (!rawText) return Object.create(null);
+  let raw;
+  try {
+    raw = JSON.parse(rawText);
+  } catch (err) {
+    console.warn('Saved progress was corrupt and has been reset.', err);
+    return Object.create(null);
+  }
+  const clean = Object.create(null);
+  if (!isPlainObject(raw)) return clean;
+  for (const [id, record] of Object.entries(raw)) {
+    if (!isPlainObject(record)) continue;
+    const box = Number(record.box);
+    const due = Number(record.due);
+    if (!Number.isFinite(box) || !Number.isFinite(due)) continue;
+    const updatedAt = Number(record.updatedAt);
+    clean[id] = {
+      box: Math.min(MASTERED_BOX, Math.max(0, Math.trunc(box))),
+      due,
+      updatedAt: Number.isFinite(updatedAt) ? updatedAt : due
+    };
+  }
+  return clean;
+}
+
+function saveProgress() {
+  try {
+    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
+    state.storageError = false;
+    return true;
+  } catch (err) {
+    console.warn('Could not save progress.', err);
+    state.storageError = true;
+    return false;
+  }
+}
+
+function getRecord(questionId) {
+  const record = state.progress[questionId];
+  if (!isPlainObject(record) || !Number.isFinite(record.box) || !Number.isFinite(record.due)) {
+    return null;
+  }
+  return record;
+}
+
+function normalizeCatalogEntry(raw) {
+  if (!isPlainObject(raw)) return null;
+  const code = typeof raw.code === 'string' ? raw.code.trim() : '';
+  const title = typeof raw.title === 'string' ? raw.title.trim() : '';
+  const file = typeof raw.file === 'string' ? raw.file.trim() : '';
+  if (!code || !title || !file) return null;
+  return { code, title, file };
+}
+
+function normalizeQuestion(raw) {
+  if (!isPlainObject(raw)) return null;
+  const id = typeof raw.id === 'string' ? raw.id.trim() : '';
+  const question = typeof raw.question === 'string' ? raw.question.trim() : '';
+  const type = raw.type === 'mcq' || raw.type === 'fill' ? raw.type : null;
+  if (!id || !question || !type) return null;
+
+  const topic = typeof raw.topic === 'string' && raw.topic.trim() ? raw.topic.trim() : 'general';
+  const pattern = typeof raw.pattern === 'string' ? raw.pattern.trim() : '';
+  const source = typeof raw.source === 'string' ? raw.source.trim() : '';
+  const check = raw.check === true;
+  let options = [];
+  let accept = [];
+  const why = typeof raw.why === 'string' ? raw.why.trim() : '';
+
+  if (type === 'mcq') {
+    if (!Array.isArray(raw.options) || raw.options.length < 2 || raw.options.length > 4) return null;
+    const normalizedOptions = [];
+    for (const option of raw.options) {
+      if (!isPlainObject(option)) return null;
+      const text = typeof option.text === 'string' ? option.text.trim() : '';
+      if (!text) return null;
+      normalizedOptions.push({
+        text,
+        correct: option.correct === true,
+        why: typeof option.why === 'string' ? option.why.trim() : ''
+      });
+    }
+    if (normalizedOptions.filter((option) => option.correct).length !== 1) return null;
+    options = normalizedOptions;
+  } else {
+    if (!Array.isArray(raw.accept)) return null;
+    accept = raw.accept
+      .map((value) => (typeof value === 'string' ? value.trim() : String(value ?? '').trim()))
+      .filter(Boolean);
+    if (accept.length === 0 || !why) return null;
+  }
+
+  return { id, topic, type, question, options, accept, why, pattern, source, check };
+}
+
+async function loadCourseBank(entry) {
+  const res = await fetch(`data/${encodeURIComponent(entry.file)}`, { cache: 'no-store' });
+  if (!res.ok) throw new Error(`HTTP ${res.status} loading ${entry.file}`);
+  let raw;
+  try {
+    raw = await res.json();
+  } catch (err) {
+    throw new Error(`${entry.file} is not valid JSON`);
+  }
+  if (!Array.isArray(raw)) throw new Error(`${entry.file} must contain an array of questions`);
+  const questions = [];
+  let skipped = 0;
+  for (const item of raw) {
+    const normalized = normalizeQuestion(item);
+    if (normalized) questions.push(normalized);
+    else skipped += 1;
+  }
+  if (skipped > 0) console.warn(`Skipped ${skipped} invalid question(s) in ${entry.file}.`);
+  if (raw.length > 0 && questions.length === 0) throw new Error(`No valid questions found in ${entry.file}`);
+  return questions;
+}
+
+async function loadCatalog() {
+  const res = await fetch('data/index.json', { cache: 'no-store' });
+  if (!res.ok) throw new Error(`HTTP ${res.status} loading data/index.json`);
+  let raw;
+  try {
+    raw = await res.json();
+  } catch (err) {
+    throw new Error('data/index.json is not valid JSON');
+  }
+  if (!Array.isArray(raw)) throw new Error('data/index.json must contain an array of courses');
+
+  const entries = [];
+  for (const item of raw) {
+    const entry = normalizeCatalogEntry(item);
+    if (entry) entries.push(entry);
+    else console.warn('Skipped invalid course entry in data/index.json.', item);
+  }
+
+  const loaded = await Promise.all(entries.map(async (entry) => {
+    try {
+      const questions = await loadCourseBank(entry);
+      return { ...entry, questions, error: null };
+    } catch (err) {
+      console.warn(err);
+      return { ...entry, questions: [], error: err && err.message ? err.message : 'Unable to load question bank.' };
+    }
+  }));
+
+  state.catalog = loaded;
+}
+
+function getCurrentCourse() {
+  if (!state.currentCourseCode) return null;
+  return state.catalog.find((course) => course.code === state.currentCourseCode) || null;
+}
+
+function getCourseStats(course) {
+  const stats = { total: course.questions.length, mastered: 0, due: 0, missed: 0, fresh: 0 };
+  const now = Date.now();
+  for (const question of course.questions) {
+    const record = getRecord(question.id);
+    if (!record) {
+      stats.fresh += 1;
+      continue;
+    }
+    if (record.box >= MASTERED_BOX) stats.mastered += 1;
+    if (record.box === 0) stats.missed += 1;
+    if (record.due <= now) stats.due += 1;
+  }
+  return stats;
+}
+
+function recordAnswer(question, correct, persist) {
+  const now = Date.now();
+  const prev = getRecord(question.id);
+  const prevBox = prev ? prev.box : 0;
+  let box;
+  let due;
+  if (correct) {
+    box = Math.min(MASTERED_BOX, prevBox + 1);
+    due = now + (BOX_INTERVALS_DAYS[box] || 0) * DAY_MS;
+  } else {
+    box = 0;
+    due = now;
+  }
+  state.progress[question.id] = { box, due, updatedAt: now };
+  if (persist) saveProgress();
+  return state.progress[question.id];
+}
+
+function prepareAttempt(question) {
+  const options = question.type === 'mcq'
+    ? shuffle(question.options.map((option) => ({ text: option.text, correct: option.correct, why: option.why })))
+    : [];
+  return { q: question, options };
+}
+
+function normalizeFill(value) {
+  return String(value ?? '').trim().replace(/\s+/g, ' ').toLowerCase();
+}
+
+function checkFill(question, value) {
+  const typed = normalizeFill(value);
+  if (!typed) return false;
+  return question.accept.some((answer) => normalizeFill(answer) === typed);
+}
+
+function correctOption(question) {
+  return question.options.find((option) => option.correct) || question.options[0] || null;
+}
+
+function makeResult(attempt, answer) {
+  const question = attempt.q;
+  if (question.type === 'mcq') {
+    const selected = Number.isInteger(answer) && answer >= 0 && answer < attempt.options.length ? answer : null;
+    const chosen = selected === null ? null : attempt.options[selected];
+    const right = correctOption(question);
+    return {
+      q: question,
+      answered: chosen !== null,
+      correct: Boolean(chosen && chosen.correct),
+      selected,
+      selectedText: chosen ? chosen.text : '',
+      selectedWhy: chosen ? chosen.why : '',
+      correctText: right ? right.text : '',
+      correctWhy: right ? right.why : '',
+      explanation: right ? right.why : ''
+    };
+  }
+  const trimmed = typeof answer === 'string' ? answer.trim() : '';
+  const answered = trimmed.length > 0;
+  return {
+    q: question,
+    answered,
+    correct: answered && checkFill(question, trimmed),
+    selected: trimmed,
+    selectedText: trimmed,
+    selectedWhy: '',
+    correctText: question.accept[0] || '',
+    correctWhy: question.why || '',
+    explanation: question.why || ''
+  };
+}
+
+function hasMockAnswer(answer) {
+  if (Number.isInteger(answer)) return true;
+  return typeof answer === 'string' && answer.trim().length > 0;
+}
+
+function setChrome(meta) {
+  if (meta.title) document.title = `${meta.title} // CBT FIELD TERMINAL`;
+  const statusEl = document.getElementById('top-status');
+  if (statusEl && meta.status) statusEl.textContent = meta.status;
+  const footerEl = document.getElementById('footer-affirmation');
+  if (footerEl && meta.footer) footerEl.textContent = meta.footer;
+}
+
+function renderPanel(panel, meta, options = {}) {
+  const screen = document.getElementById('screen');
+  screen.replaceChildren(panel);
+  setChrome(meta);
+  if (options.scrollTop) window.scrollTo(0, 0);
+  if (options.revealSelector) {
+    const reveal = screen.querySelector(options.revealSelector);
+    if (reveal && typeof reveal.scrollIntoView === 'function') reveal.scrollIntoView({ block: 'nearest' });
+  }
+  if (options.focusSelector) {
+    const target = screen.querySelector(options.focusSelector);
+    if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
+  }
+}
+
+function buildSegmentedMeter(total, filled, label) {
+  const totalValue = Math.max(1, Math.trunc(total));
+  const filledValue = Math.max(0, Math.min(totalValue, Math.trunc(filled)));
+  const segments = Math.min(40, totalValue);
+  const lit = totalValue <= 40 ? filledValue : Math.round((filledValue / totalValue) * segments);
+  const meter = h('div', {
+    class: 'segmented-meter',
+    role: 'progressbar',
+    'aria-label': label,
+    'aria-valuemin': 0,
+    'aria-valuemax': totalValue,
+    'aria-valuenow': filledValue
+  });
+  for (let i = 0; i < segments; i += 1) {
+    meter.append(h('span', { class: `segment${i < lit ? ' is-filled' : ''}` }));
+  }
+  return meter;
+}
+
+function buildCourseMeter(lit, label) {
+  const meter = h('span', {
+    class: 'segmented-meter',
+    role: 'meter',
+    'aria-label': label,
+    'aria-valuemin': 0,
+    'aria-valuemax': 12,
+    'aria-valuenow': lit
+  });
+  for (let i = 0; i < 12; i += 1) {
+    meter.append(h('span', { class: `segment${i < lit ? ' is-filled' : ''}` }));
+  }
+  return meter;
+}
+
+function buildNotice(label, text, modifier) {
+  const kind = modifier || '';
+  const iconName = kind === 'callout--warning' ? 'alert' : kind === 'callout--success' ? 'checkCircle' : 'info';
+  return h('div', { class: `callout ${kind} cut-xs` },
+    h('span', { class: 'callout-icon', 'aria-hidden': 'true' }, icon(iconName)),
+    h('div', {},
+      h('span', { class: 'callout-label' }, label),
+      h('p', { class: 'callout-text' }, text)
+    )
+  );
+}
+
+function buildStorageWarning() {
+  if (!state.storageError) return null;
+  return buildNotice(
+    'LOCAL STORAGE',
+    'PROGRESS COULD NOT BE SAVED ON THIS DEVICE. CHECK BROWSER STORAGE SETTINGS, THEN RELOAD.',
+    'callout--warning'
+  );
+}
+
+function buildScreenHead({ index, title, subtitle, glyph, action }) {
+  const titleRow = h('div', { class: 'title-row' },
+    h('h1', { class: 'display-title' }, title),
+    glyph ? h('span', { class: 'head-glyph', 'aria-hidden': 'true' }, icon(glyph)) : null
+  );
+  return h('section', { class: 'section-head' },
+    h('div', { class: 'section-topline' },
+      h('p', { class: 'index-heading' }, index),
+      action || null
+    ),
+    titleRow,
+    subtitle ? h('p', { class: 'section-sub' }, subtitle) : null
+  );
+}
+
+function buildTelemetry(cells) {
+  return h('div', { class: 'telemetry-panel' },
+    cells.map((cell) => h('div', { class: 'telemetry-cell' },
+      h('span', { class: 'telemetry-label' }, cell.label),
+      h('span', { class: `telemetry-value${cell.accent ? ' is-accent' : ''}` }, cell.value)
+    ))
+  );
+}
+
+function buildStat(label, value, accent) {
+  return h('span', { class: 'stat' },
+    h('span', { class: 'stat-label' }, label),
+    h('span', { class: `stat-value${accent ? ' is-accent' : ''}` }, value)
+  );
+}
+
+function goToCourses() {
+  clearMockTimer();
+  state.session = null;
+  state.lastSummary = null;
+  state.currentCourseCode = null;
+  renderCoursesScreen();
+}
+
+function renderCoursesLoadingScreen() {
+  const panel = h('section', { class: 'screen-panel' },
+    buildScreenHead({ index: '01_COURSES', title: 'SELECT COURSE', glyph: 'layers' }),
+    h('div', { class: 'callout cut-xs' },
+      h('span', { class: 'callout-icon', 'aria-hidden': 'true' }, icon('layers')),
+      h('div', {},
+        h('span', { class: 'callout-label' }, 'DATA LINK'),
+        h('p', { class: 'callout-text' }, 'LOADING COURSE INDEX...')
+      )
+    )
+  );
+  renderPanel(panel, {
+    title: 'SELECT COURSE',
+    status: 'SYNCING',
+    footer: 'DISCIPLINE IS THE INTERFACE.'
+  }, { scrollTop: true });
+}
+
+async function runCatalogLoad() {
+  renderCoursesLoadingScreen();
+  try {
+    await loadCatalog();
+    state.catalogError = null;
+  } catch (err) {
+    console.warn(err);
+    state.catalogError = err && err.message ? err.message : 'Unable to load course index.';
+    state.catalog = [];
+  }
+  renderCoursesScreen();
+}
+
+function buildCourseCard(course, index) {
+  const stats = getCourseStats(course);
+  const hasError = Boolean(course.error);
+  const total = course.questions.length;
+  const ariaLabel = hasError
+    ? `${course.code} ${course.title}. Question bank error: ${course.error}`
+    : `${course.code} ${course.title}. ${total} questions, ${stats.mastered} mastered, ${stats.due} due now.`;
+
+  const bodyChildren = [];
+  if (hasError) {
+    bodyChildren.push(h('span', { class: 'card-error' }, `BANK ERROR // ${course.error}`));
+  } else {
+    bodyChildren.push(h('span', { class: 'card-stats' },
+      buildStat('QUESTIONS', String(total), false),
+      buildStat('MASTERED', String(stats.mastered), false),
+      buildStat('DUE', String(stats.due), stats.due > 0)
+    ));
+    const lit = total > 0 ? Math.round((stats.mastered / total) * 12) : 0;
+    bodyChildren.push(h('span', { class: 'meter-row' },
+      buildCourseMeter(lit, `${stats.mastered} of ${total} mastered`),
+      h('span', { class: 'meter-ratio' }, `${stats.mastered}/${total}`),
+      total > 0 && stats.mastered === total
+        ? h('span', { class: 'status-control is-complete', 'aria-hidden': 'true' }, icon('check'))
+        : null
+    ));
+  }
+
+  return h('li', { class: 'card-item' },
+    h('button', {
+      type: 'button',
+      class: 'course-card cut-sm',
+      dataset: { code: course.code },
+      disabled: hasError,
+      'aria-label': ariaLabel,
+      onclick: hasError ? null : () => {
+        state.currentCourseCode = course.code;
+        state.lastSummary = null;
+        renderModesScreen();
+      }
+    },
+      h('span', { class: 'card-index' }, pad2(index + 1)),
+      h('span', { class: 'card-body' },
+        h('span', { class: 'card-topline' },
+          h('span', { class: 'card-code' }, course.code),
+          h('span', { class: 'card-icon', 'aria-hidden': 'true' }, icon(hasError ? 'alert' : 'layers'))
+        ),
+        h('span', { class: 'card-title' }, course.title),
+        bodyChildren
+      ),
+      h('span', { class: 'card-arrow', 'aria-hidden': 'true' }, icon(hasError ? 'alert' : 'arrowRight'))
+    )
+  );
+}
+
+function renderCoursesScreen() {
+  if (state.catalogError) {
+    const panel = h('section', { class: 'screen-panel' },
+      buildScreenHead({ index: '01_COURSES', title: 'SELECT COURSE', glyph: 'layers' }),
+      buildNotice(
+        'INDEX ERROR',
+        `${state.catalogError} // CHECK public/data/index.json, THEN RETRY THE LINK.`,
+        'callout--warning'
+      ),
+      h('div', { class: 'result-actions' },
+        h('button', { type: 'button', class: 'btn cut-xs', onclick: () => { runCatalogLoad(); } },
+          icon('repeat'),
+          'RETRY LINK'
+        )
+      )
+    );
+    renderPanel(panel, {
+      title: 'SELECT COURSE',
+      status: 'INDEX ERROR',
+      footer: 'SIGNAL LOST. RE-ESTABLISH.'
+    }, { scrollTop: true });
+    return;
+  }
+
+  const totalQuestions = state.catalog.reduce((sum, course) => sum + course.questions.length, 0);
+  const totalDue = state.catalog.reduce((sum, course) => sum + getCourseStats(course).due, 0);
+  const courseList = state.catalog.length === 0
+    ? buildNotice(
+      'NO COURSES INDEXED',
+      'ADD A QUESTION BANK TO public/data/, ADD ITS ENTRY TO public/data/index.json, THEN RELOAD. NO CODE CHANGES REQUIRED.',
+      'callout--warning'
+    )
+    : h('ul', { class: 'card-list' }, state.catalog.map((course, index) => buildCourseCard(course, index)));
+
+  const panel = h('section', { class: 'screen-panel' },
+    buildScreenHead({
+      index: '01_COURSES',
+      title: 'SELECT COURSE',
+      subtitle: 'CHOOSE A COURSE TO OPEN ITS DRILL MODES // PROGRESS STAYS ON THIS DEVICE',
+      glyph: 'layers'
+    }),
+    buildStorageWarning(),
+    buildTelemetry([
+      { label: 'COURSES', value: String(state.catalog.length) },
+      { label: 'QUESTIONS', value: String(totalQuestions) },
+      { label: 'DUE NOW', value: String(totalDue), accent: totalDue > 0 }
+    ]),
+    courseList
+  );
+
+  renderPanel(panel, {
+    title: 'SELECT COURSE',
+    status: 'COURSES READY',
+    footer: 'DISCIPLINE IS THE INTERFACE.'
+  }, { scrollTop: true });
+}
+
+function renderModesScreen(notice) {
+  const course = getCurrentCourse();
+  if (!course) {
+    renderCoursesScreen();
+    return;
+  }
+
+  const stats = getCourseStats(course);
+  const total = course.questions.length;
+  const bankBroken = Boolean(course.error);
+  const bankEmpty = total === 0;
+  const locked = bankBroken || bankEmpty;
+  const practiceCount = Math.min(PRACTICE_COUNT, total);
+  const mockCount = Math.min(MOCK_QUESTION_COUNT, total);
+
+  const modeDefs = [
+    {
+      mode: 'practice',
+      no: '01',
+      icon: 'repeat',
+      title: 'PRACTICE',
+      desc: `UP TO ${practiceCount} QUESTION${practiceCount === 1 ? '' : 'S'} // DUE FIRST, THEN NEW`,
+      meta: `${stats.due} DUE NOW // ${stats.fresh} NEW // FALLBACK: NOT-YET-DUE // MISSED RETURNS IN ~${REQUEUE_GAP}`,
+      disabled: locked,
+      run: () => startPracticeSession('practice')
+    },
+    {
+      mode: 'missed',
+      no: '02',
+      icon: 'flag',
+      title: 'MISSED ONLY',
+      desc: `${stats.missed} QUESTION${stats.missed === 1 ? '' : 'S'} IN BOX 0 // RECLAIM THE MISSES`,
+      meta: stats.missed > 0
+        ? `RETRY ONLY SAVED BOX 0 ITEMS // MISSED RETURNS IN ~${REQUEUE_GAP}`
+        : 'NO MISSED QUESTIONS ON RECORD // CLEAR A ROUND FIRST',
+      disabled: locked || stats.missed === 0,
+      run: () => startPracticeSession('missed')
+    },
+    {
+      mode: 'mock',
+      no: '03',
+      icon: 'clock',
+      title: 'MOCK EXAM',
+      desc: `${mockCount} QUESTION${mockCount === 1 ? '' : 'S'} // ${MOCK_TIMER_MINUTES}-MINUTE TIMER // FEEDBACK AT DEBRIEF`,
+      meta: 'ONE PASS // NO FEEDBACK DURING THE RUN // UNANSWERED ITEMS COUNT AS MISSED',
+      disabled: locked,
+      run: startMockSession
+    }
+  ];
+
+  const modeCards = h('div', { class: 'card-list' },
+    modeDefs.map((def) => h('button', {
+      type: 'button',
+      class: 'mode-card cut-sm',
+      dataset: { mode: def.mode },
+      disabled: def.disabled,
+      'aria-label': `${def.title}. ${def.desc}. ${def.meta}`,
+      onclick: def.disabled ? null : def.run
+    },
+      h('span', { class: 'card-index' }, def.no),
+      h('span', { class: 'mode-icon', 'aria-hidden': 'true' }, icon(def.icon)),
+      h('span', { class: 'mode-body' },
+        h('span', { class: 'mode-title' }, def.title),
+        h('span', { class: 'mode-desc' }, def.desc),
+        h('span', { class: 'mode-meta' }, def.meta)
+      ),
+      h('span', { class: 'card-arrow', 'aria-hidden': 'true' }, icon('arrowRight'))
+    ))
+  );
+
+  const panel = h('section', { class: 'screen-panel' },
+    buildScreenHead({
+      index: '02_MODES',
+      title: 'SELECT MODE',
+      subtitle: `${course.code} // ${course.title}`,
+      glyph: 'sliders',
+      action: h('button', {
+        type: 'button',
+        class: 'micro-button',
+        'aria-label': 'Back to courses',
+        onclick: goToCourses
+      }, icon('arrowLeft'), 'COURSES')
+    }),
+    buildStorageWarning(),
+    notice ? buildNotice('SESSION NOTE', notice) : null,
+    bankBroken ? buildNotice('BANK ERROR', course.error, 'callout--warning') : null,
+    bankEmpty && !bankBroken
+      ? buildNotice('EMPTY BANK', `NO QUESTIONS FOUND IN ${course.file}. MODES ARE LOCKED.`, 'callout--warning')
+      : null,
+    buildTelemetry([
+      { label: 'BANK', value: String(total) },
+      { label: 'DUE NOW', value: String(stats.due), accent: stats.due > 0 },
+      { label: 'MASTERED', value: `${stats.mastered}/${total}` }
+    ]),
+    modeCards
+  );
+
+  renderPanel(panel, {
+    title: 'SELECT MODE',
+    status: bankBroken ? 'BANK ERROR' : 'MODES READY',
+    footer: 'CHOOSE THE MODE. COMMIT TO THE REP.'
+  }, { scrollTop: true });
+}
+
+const PRACTICE_MODE_META = {
+  practice: {
+    label: 'PRACTICE',
+    index: '03_PRACTICE',
+    title: 'PRACTICE',
+    glyph: 'repeat',
+    status: 'PRACTICE // ACTIVE',
+    footer: 'READ. DECIDE. LEARN.'
+  },
+  missed: {
+    label: 'MISSED ONLY',
+    index: '03_MISSED',
+    title: 'MISSED ONLY',
+    glyph: 'flag',
+    status: 'MISSED // ACTIVE',
+    footer: 'RECLAIM THE MISS. LOCK IT IN.'
+  }
+};
+
+function buildPracticeQueue(questions) {
+  const now = Date.now();
+  const due = [];
+  const fresh = [];
+  const upcoming = [];
+  for (const question of questions) {
+    const record = getRecord(question.id);
+    if (!record) fresh.push(question);
+    else if (record.due <= now) due.push(question);
+    else upcoming.push(question);
+  }
+  const ordered = [...shuffle(due), ...shuffle(fresh)];
+  if (ordered.length < PRACTICE_COUNT) {
+    ordered.push(...shuffle(upcoming));
+  }
+  return ordered.slice(0, PRACTICE_COUNT);
+}
+
+function startPracticeSession(mode) {
+  clearMockTimer();
+  const course = getCurrentCourse();
+  if (!course || course.questions.length === 0) {
+    renderModesScreen('NO QUESTIONS AVAILABLE // ADD A BANK FIRST.');
+    return;
+  }
+  let source;
+  if (mode === 'practice') {
+    source = buildPracticeQueue(course.questions);
+  } else if (mode === 'missed') {
+    source = shuffle(course.questions.filter((question) => {
+      const record = getRecord(question.id);
+      return Boolean(record && record.box === 0);
+    }));
+  } else {
+    return;
+  }
+  if (source.length === 0) {
+    renderModesScreen(mode === 'missed'
+      ? 'NO MISSED QUESTIONS LEFT // SIGNAL CLEAR.'
+      : 'NO QUESTIONS AVAILABLE.');
+    return;
+  }
+  state.lastSummary = null;
+  state.session = {
+    mode,
+    courseCode: course.code,
+    queue: source.map(prepareAttempt),
+    current: null,
+    feedback: null,
+    results: []
+  };
+  state.session.current = state.session.queue.shift();
+  renderPracticeQuestion({ scrollTop: true });
+}
+
+function practiceProgress() {
+  const session = state.session;
+  const total = session.results.length + session.queue.length + (session.feedback ? 0 : 1);
+  const number = session.feedback ? Math.max(1, session.results.length) : session.results.length + 1;
+  return { number, total };
+}
+
+function finishPracticeSession(early) {
+  const session = state.session;
+  if (!session || session.mode === 'mock') return;
+  const results = session.results.slice();
+  if (results.length === 0) {
+    state.session = null;
+    renderModesScreen('SESSION ENDED // NO ANSWERS RECORDED.');
+    return;
+  }
+  state.session = null;
+  state.lastSummary = {
+    courseCode: session.courseCode,
+    mode: session.mode,
+    results,
+    early: Boolean(early),
+    timedOut: false
+  };
+  renderResultScreen();
+}
+
+function buildSourceLine(source) {
+  return h('p', { class: 'source-line' },
+    h('span', {}, 'SOURCE'),
+    source
+  );
+}
+
+function buildPracticeOption(option, index, feedback) {
+  const selected = Boolean(feedback && feedback.selected === index);
+  const classes = ['option'];
+  let indicatorName = 'radio';
+
+  if (selected) classes.push('is-selected');
+  if (feedback) {
+    if (option.correct) {
+      classes.push('is-correct');
+      indicatorName = 'check';
+    } else if (selected) {
+      classes.push('is-wrong');
+      indicatorName = 'x';
+    } else {
+      classes.push('is-dimmed');
+    }
+  }
+
+  let ariaLabel = `Option ${index + 1}: ${option.text}`;
+  if (feedback) {
+    if (option.correct) ariaLabel += '. Correct answer';
+    else if (selected) ariaLabel += '. Your answer, incorrect';
+    else ariaLabel += '. Incorrect';
+  }
+
+  return h('button', {
+    type: 'button',
+    class: classes.join(' '),
+    disabled: Boolean(feedback),
+    'aria-label': ariaLabel,
+    onclick: feedback ? null : () => answerPractice(index)
+  },
+    h('span', { class: 'option-key' }, String(index + 1)),
+    h('span', { class: 'option-text' }, option.text),
+    h('span', { class: 'option-indicator', 'aria-hidden': 'true' }, icon(indicatorName))
+  );
+}
+
+function buildPracticeFill(question, feedback) {
+  const value = feedback ? (feedback.answered ? feedback.selectedText : '') : '';
+  const input = h('input', {
+    id: 'fill-answer',
+    class: 'text-input',
+    type: 'text',
+    inputmode: 'text',
+    placeholder: 'ENTER ANSWER',
+    autocomplete: 'off',
+    autocapitalize: 'off',
+    value,
+    disabled: Boolean(feedback),
+    'aria-describedby': 'fill-hint'
+  });
+  const checkButton = h('button', {
+    type: 'submit',
+    class: 'btn btn--check cut-xs',
+    disabled: Boolean(feedback) || value.trim() === ''
+  }, feedback ? 'CHECKED' : 'CHECK');
+
+  input.addEventListener('input', () => {
+    checkButton.disabled = Boolean(feedback) || input.value.trim() === '';
+  });
+
+  const form = h('form', {
+    class: 'fill-form',
+    noValidate: true,
+    onsubmit: (event) => {
+      event.preventDefault();
+      if (feedback) return;
+      if (input.value.trim() === '') {
+        input.focus();
+        return;
+      }
+      answerPractice(input.value);
+    }
+  },
+    h('label', { class: 'field-label', for: 'fill-answer' }, 'TYPE YOUR ANSWER'),
+    h('div', { class: 'fill-row' }, input, checkButton),
+    h('p', { class: 'field-hint', id: 'fill-hint' },
+      feedback
+        ? (feedback.correct
+          ? 'ACCEPTED // CASE AND EXTRA SPACES IGNORED'
+          : 'NOT ACCEPTED // COMPARE WITH THE CORRECT ANSWER BELOW')
+        : 'CASE AND EXTRA SPACES ARE IGNORED'
+    )
+  );
+
+  return form;
+}
+
+function buildFeedback(question, result, options = {}) {
+  let statusText;
+  if (result.correct) {
+    const record = getRecord(question.id);
+    if (record && record.box >= MASTERED_BOX) {
+      statusText = `SIGNAL CONFIRMED // BOX ${record.box} // MASTERED`;
+    } else if (record) {
+      const days = BOX_INTERVALS_DAYS[record.box] || 0;
+      statusText = `SIGNAL CONFIRMED // BOX ${record.box} // DUE IN ${days} DAY${days === 1 ? '' : 'S'}`;
+    } else {
+      statusText = 'SIGNAL CONFIRMED';
+    }
+  } else {
+    statusText = 'SIGNAL MISSED // RESET TO BOX 0 // DUE NOW';
+  }
+
+  const children = [
+    h('div', { class: 'feedback-head' },
+      h('span', { class: 'feedback-icon', 'aria-hidden': 'true' }, icon(result.correct ? 'checkCircle' : 'xCircle')),
+      h('div', { class: 'feedback-heading' },
+        h('h2', { class: 'feedback-title' }, result.correct ? 'CORRECT' : 'INCORRECT'),
+        h('span', { class: 'feedback-status' }, statusText)
+      )
+    )
+  ];
+
+  if (!result.correct && result.answered && question.type === 'fill') {
+    children.push(h('div', { class: 'feedback-response' },
+      h('span', { class: 'callout-label' }, 'YOUR ANSWER'),
+      h('p', {}, result.selectedText || 'NO ANSWER')
+    ));
+  }
+
+  children.push(h('div', { class: 'feedback-response' },
+    h('span', { class: 'callout-label' }, 'CORRECT ANSWER'),
+    h('p', {}, result.correctText || '—')
+  ));
+
+  children.push(h('div', { class: 'why-block' },
+    h('span', { class: 'callout-label' }, 'WHY'),
+    h('p', {}, result.explanation || 'No explanation supplied.')
+  ));
+
+  if (!result.correct && question.type === 'mcq' && result.selectedWhy && result.selectedWhy !== result.explanation) {
+    children.push(h('div', { class: 'why-block' },
+      h('span', { class: 'why-secondary-label' }, 'YOUR PICK // WHY IT FAILED'),
+      h('p', { class: 'why-secondary' }, result.selectedWhy)
+    ));
+  }
+
+  if (question.pattern) {
+    children.push(h('div', { class: 'pattern-block' },
+      h('span', { class: 'callout-label' }, 'PATTERN'),
+      h('p', {}, question.pattern)
+    ));
+  }
+
+  if (!result.correct && options.requeue !== false) {
+    children.push(h('div', { class: 'feedback-requeue' },
+      `REQUEUED // RETURNS IN ABOUT ${REQUEUE_GAP} QUESTIONS`
+    ));
+  }
+
+  return h('div', { class: 'feedback-zone', role: 'status', 'aria-live': 'polite' },
+    h('div', { class: `feedback-panel ${result.correct ? 'is-correct' : 'is-wrong'}` }, children)
+  );
+}
+
+function renderPracticeQuestion(options = {}) {
+  const session = state.session;
+  if (!session || session.mode === 'mock' || !session.current) return;
+  const meta = PRACTICE_MODE_META[session.mode];
+  if (!meta) return;
+
+  const course = getCurrentCourse();
+  const courseCode = session.courseCode || (course ? course.code : 'COURSE');
+  const attempt = session.current;
+  const question = attempt.q;
+  const feedback = session.feedback;
+  const progress = practiceProgress();
+
+  const endButton = h('button', {
+    type: 'button',
+    class: 'micro-button',
+    'aria-label': 'End session and view results',
+    onclick: endPracticeSession
+  }, icon('x'), 'END SESSION');
+
+  const head = buildScreenHead({
+    index: meta.index,
+    title: meta.title,
+    subtitle: `${courseCode} // ${course ? course.title : 'COURSE BANK'}`,
+    glyph: meta.glyph,
+    action: endButton
+  });
+
+  const questionHeader = h('div', { class: 'question-header' },
+    h('div', { class: 'progress-meta' },
+      h('span', { class: 'progress-label' }, `QUESTION ${pad2(progress.number)} / ${pad2(progress.total)}`),
+      h('span', { class: 'progress-mode' }, `${meta.label} // ${courseCode}`)
+    ),
+    buildSegmentedMeter(progress.total, progress.number, `Question ${progress.number} of ${progress.total}`)
+  );
+
+  const tags = h('div', { class: 'question-tags' },
+    h('span', { class: 'tag' }, icon('tag'), question.topic),
+    question.check
+      ? h('span', {
+        class: 'tag verify-tag',
+        title: 'Not confirmed by the supplied materials'
+      }, icon('alert'), 'VERIFY THIS')
+      : null
+  );
+
+  const answerArea = question.type === 'mcq'
+    ? h('div', { class: 'options' },
+      attempt.options.map((option, index) => buildPracticeOption(option, index, feedback))
+    )
+    : buildPracticeFill(question, feedback);
+
+  const questionPanel = h('div', { class: 'question-panel' },
+    tags,
+    h('h2', { class: 'question-title' }, question.question),
+    answerArea,
+    question.source ? buildSourceLine(question.source) : null
+  );
+
+  const panelChildren = [
+    head,
+    buildStorageWarning(),
+    questionHeader,
+    questionPanel
+  ];
+
+  if (feedback) {
+    panelChildren.push(buildFeedback(question, feedback, { requeue: true }));
+    const willFinish = feedback.correct && session.queue.length === 0;
+    panelChildren.push(h('div', { class: 'question-actions' },
+      h('button', {
+        type: 'button',
+        class: 'btn cut-xs',
+        dataset: { action: 'next' },
+        onclick: nextPractice
+      },
+        willFinish ? 'VIEW RESULT' : 'NEXT QUESTION',
+        icon(willFinish ? 'check' : 'arrowRight')
+      )
+    ));
+  }
+
+  const panel = h('section', { class: 'screen-panel' }, panelChildren);
+
+  renderPanel(panel, {
+    title: meta.title,
+    status: meta.status,
+    footer: meta.footer
+  }, {
+    scrollTop: Boolean(options.scrollTop),
+    revealSelector: feedback ? '.feedback-panel' : null,
+    focusSelector: feedback ? '[data-action="next"]' : null
+  });
+}
+
+function answerPractice(value) {
+  const session = state.session;
+  if (!session || session.mode === 'mock' || !session.current || session.feedback) return;
+  const result = makeResult(session.current, value);
+  if (!result.answered) return;
+  session.results.push(result);
+  recordAnswer(result.q, result.correct, true);
+  session.feedback = result;
+  renderPracticeQuestion();
+}
+
+function nextPractice() {
+  const session = state.session;
+  if (!session || session.mode === 'mock' || !session.feedback) return;
+
+  if (!session.feedback.correct) {
+    const requeueAt = Math.min(REQUEUE_GAP, session.queue.length);
+    session.queue.splice(requeueAt, 0, prepareAttempt(session.feedback.q));
+  }
+
+  session.feedback = null;
+  session.current = null;
+  if (session.queue.length === 0) {
+    finishPracticeSession(false);
+    return;
+  }
+  session.current = session.queue.shift();
+  renderPracticeQuestion({ scrollTop: true });
+}
+
+function endPracticeSession() {
+  const session = state.session;
+  if (!session || session.mode === 'mock') return;
+  if (session.results.length === 0) {
+    state.session = null;
+    renderModesScreen('SESSION ENDED // NO ANSWERS RECORDED.');
+    return;
+  }
+  finishPracticeSession(true);
+}
+
+function buildMissedCard(entry, index) {
+  const { q, miss, recovered } = entry;
+  const tags = [];
+  if (recovered) {
+    tags.push(h('span', { class: 'tag tag--recovered' }, icon('check'), 'RECOVERED LATER'));
+  }
+  if (q.check) {
+    tags.push(h('span', {
+      class: 'tag verify-tag',
+      title: 'Not confirmed by the supplied materials'
+    }, icon('alert'), 'VERIFY THIS'));
+  }
+
+  const children = [
+    h('div', { class: 'missed-head' },
+      h('span', { class: 'card-index' }, `MISSED ${pad2(index + 1)}`),
+      h('span', { class: 'status-control', 'aria-hidden': 'true' }, icon('x')),
+      tags.length > 0 ? h('span', { class: 'missed-tags' }, tags) : null
+    ),
+    h('h3', { class: 'missed-question' }, q.question),
+    h('dl', { class: 'answer-review' },
+      h('div', { class: 'answer-row answer-row--miss' },
+        h('dt', {}, miss.answered ? 'YOUR ANSWER' : 'YOUR ANSWER // UNANSWERED'),
+        h('dd', {},
+          h('span', { class: 'answer-mark answer-mark--miss', 'aria-hidden': 'true' }, icon('x')),
+          miss.answered ? (miss.selectedText || 'NO ANSWER') : 'NO ANSWER'
+        )
+      ),
+      h('div', { class: 'answer-row answer-row--ok' },
+        h('dt', {}, 'CORRECT ANSWER'),
+        h('dd', {},
+          h('span', { class: 'answer-mark answer-mark--ok', 'aria-hidden': 'true' }, icon('check')),
+          miss.correctText || '—'
+        )
+      )
+    ),
+    h('div', { class: 'why-block' },
+      h('span', { class: 'callout-label' }, 'WHY'),
+      h('p', {}, miss.explanation || 'No explanation supplied.')
+    )
+  ];
+
+  if (miss.answered && q.type === 'mcq' && miss.selectedWhy && miss.selectedWhy !== miss.explanation) {
+    children.push(h('div', { class: 'why-block' },
+      h('span', { class: 'why-secondary-label' }, 'YOUR PICK // WHY IT FAILED'),
+      h('p', { class: 'why-secondary' }, miss.selectedWhy)
+    ));
+  }
+
+  if (q.pattern) {
+    children.push(h('div', { class: 'pattern-block' },
+      h('span', { class: 'callout-label' }, 'PATTERN'),
+      h('p', {}, q.pattern)
+    ));
+  }
+
+  if (q.source) {
+    children.push(buildSourceLine(q.source));
+  }
+
+  return h('article', { class: 'missed-card cut-sm' }, children);
+}
+
+function renderResultScreen() {
+  const summary = state.lastSummary;
+  if (!summary) {
+    renderCoursesScreen();
+    return;
+  }
+
+  const course = state.catalog.find((item) => item.code === summary.courseCode) || null;
+  const courseTitle = course ? course.title : summary.courseCode;
+  const results = summary.results;
+  const total = results.length;
+  const correct = results.filter((result) => result.correct).length;
+  const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const unansweredCount = summary.unansweredCount || 0;
+  const modeLabels = { practice: 'PRACTICE', missed: 'MISSED ONLY', mock: 'MOCK EXAM' };
+  const modeLabel = modeLabels[summary.mode] || 'DRILL';
+
+  const missedByQuestion = new Map();
+  for (const result of results) {
+    if (!result.correct && !missedByQuestion.has(result.q.id)) {
+      missedByQuestion.set(result.q.id, { q: result.q, miss: result, recovered: false });
+    }
+  }
+  for (const result of results) {
+    if (result.correct && missedByQuestion.has(result.q.id)) {
+      missedByQuestion.get(result.q.id).recovered = true;
+    }
+  }
+  const missed = Array.from(missedByQuestion.values());
+
+  const topicMap = new Map();
+  for (const result of results) {
+    const key = result.q.topic;
+    let topic = topicMap.get(key);
+    if (!topic) {
+      topic = { topic: key, attempts: 0, correct: 0, errors: 0 };
+      topicMap.set(key, topic);
+    }
+    topic.attempts += 1;
+    if (result.correct) topic.correct += 1;
+    else topic.errors += 1;
+  }
+  const topics = Array.from(topicMap.values()).sort((a, b) =>
+    (a.correct / a.attempts) - (b.correct / b.attempts)
+    || b.errors - a.errors
+    || b.attempts - a.attempts
+    || a.topic.localeCompare(b.topic)
+  );
+  const shownTopics = topics.slice(0, 5);
+
+  const head = buildScreenHead({
+    index: '04_DEBRIEF',
+    title: 'DEBRIEF',
+    subtitle: `${summary.courseCode} // ${modeLabel} // ${courseTitle}`,
+    glyph: percent === 100 && total > 0 ? 'checkCircle' : 'target'
+  });
+
+  let summaryText;
+  if (summary.mode === 'mock') {
+    const answeredCount = total - unansweredCount;
+    if (summary.timedOut) {
+      summaryText = `TIME EXPIRED // ${answeredCount} ANSWERED // ${unansweredCount} UNANSWERED COUNTED AS MISSED`;
+    } else {
+      summaryText = `SUBMITTED // ${answeredCount} ANSWERED // ${unansweredCount} UNANSWERED${unansweredCount > 0 ? ' COUNTED AS MISSED' : ''}`;
+    }
+  } else {
+    summaryText = `${correct} OF ${total} CORRECT // ${topics.length} TOPIC${topics.length === 1 ? '' : 'S'} DRILLED // ${missed.length} MISSED${summary.early ? ' // ENDED EARLY' : ''}`;
+  }
+
+  const perfect = percent === 100 && total > 0;
+  const resultHero = h('div', { class: 'result-hero cut-sm' },
+    h('div', { class: 'result-hero-head' },
+      h('p', { class: 'score-ratio', 'aria-label': `${correct} correct out of ${total}` },
+        h('span', { class: 'score-current' }, String(correct)),
+        h('span', { class: 'score-divider' }, '/'),
+        h('span', { class: 'score-total' }, String(total))
+      ),
+      h('div', { class: 'score-side' },
+        h('span', {
+          class: `status-control${perfect ? ' is-complete' : ''}`,
+          'aria-hidden': 'true'
+        }, icon(perfect ? 'checkCircle' : 'target')),
+        h('span', { class: 'score-percent' }, `${percent}%`)
+      )
+    ),
+    buildSegmentedMeter(Math.max(1, total), correct, `Score ${correct} of ${total}`),
+    h('p', { class: 'result-summary' }, summaryText)
+  );
+
+  const topicRows = shownTopics.map((topic) => {
+    const topicPerfect = topic.correct === topic.attempts;
+    return h('li', { class: 'topic-row' },
+      h('span', {
+        class: `status-control${topicPerfect ? ' is-complete' : ''}`,
+        'aria-hidden': 'true'
+      }, icon(topicPerfect ? 'check' : 'target')),
+      h('span', { class: 'topic-name' }, topic.topic),
+      buildSegmentedMeter(topic.attempts, topic.correct, `${topic.topic}: ${topic.correct} of ${topic.attempts} correct`),
+      h('span', { class: 'topic-ratio' }, `${topic.correct}/${topic.attempts}`)
+    );
+  });
+
+  const topicSection = h('div', { class: 'result-section' },
+    h('div', { class: 'result-section-head' },
+      h('h2', { class: 'index-heading' }, 'WEAKEST TOPICS'),
+      h('span', { class: 'section-note' },
+        topics.length > shownTopics.length
+          ? `TOP ${shownTopics.length} OF ${topics.length}`
+          : `${topics.length} TRACKED`
+      )
+    ),
+    shownTopics.length > 0
+      ? h('ul', { class: 'topic-list' }, topicRows)
+      : buildNotice('NO TOPICS', 'NO ANSWERED TOPICS TO SUMMARIZE.')
+  );
+
+  const missedSection = h('div', { class: 'result-section' },
+    h('div', { class: 'result-section-head' },
+      h('h2', { class: 'index-heading' }, 'MISSED QUESTIONS'),
+      h('span', { class: 'section-note' }, missed.length > 0 ? `${missed.length} TO REVIEW` : 'NONE')
+    ),
+    missed.length > 0
+      ? h('div', { class: 'missed-list' }, missed.map((entry, index) => buildMissedCard(entry, index)))
+      : h('div', { class: 'callout callout--success cut-xs' },
+        h('span', { class: 'callout-icon', 'aria-hidden': 'true' }, icon('checkCircle')),
+        h('div', {},
+          h('span', { class: 'callout-label' }, 'CLEAN RUN'),
+          h('p', { class: 'callout-text' }, 'NO MISSED QUESTIONS IN THIS SET.')
+        )
+      )
+  );
+
+  const liveCourse = getCurrentCourse();
+  const liveStats = liveCourse ? getCourseStats(liveCourse) : null;
+  const canRepeat = Boolean(liveCourse && liveCourse.questions.length > 0) && (
+    summary.mode !== 'missed' || Boolean(liveStats && liveStats.missed > 0)
+  );
+  const repeatLabel = summary.mode === 'mock'
+    ? 'ANOTHER MOCK'
+    : summary.mode === 'missed'
+      ? 'RETRY MISSED'
+      : 'PRACTICE AGAIN';
+
+  const repeatButton = h('button', {
+    type: 'button',
+    class: 'btn cut-xs',
+    dataset: { action: 'result-repeat' },
+    disabled: !canRepeat,
+    onclick: canRepeat
+      ? () => {
+        if (summary.mode === 'mock') startMockSession();
+        else startPracticeSession(summary.mode);
+      }
+      : null
+  }, icon(summary.mode === 'mock' ? 'clock' : 'repeat'), repeatLabel);
+
+  const actions = h('div', { class: 'result-actions' },
+    repeatButton,
+    h('button', {
+      type: 'button',
+      class: 'btn btn--secondary cut-xs',
+      onclick: () => {
+        state.lastSummary = null;
+        renderModesScreen();
+      }
+    }, icon('sliders'), 'MODES'),
+    h('button', {
+      type: 'button',
+      class: 'btn btn--ghost cut-xs',
+      onclick: goToCourses
+    }, icon('layers'), 'COURSES')
+  );
+
+  let footer = 'REVIEW THE MISS. CLOSE THE GAP.';
+  if (summary.timedOut) footer = 'TIME CALLED. REVIEW THE GAPS.';
+  else if (perfect) footer = 'SIGNAL LOCKED. HOLD THE STANDARD.';
+  else if (summary.early) footer = 'SESSION LOGGED. RETURN WHEN READY.';
+
+  const timedOutNotice = summary.timedOut
+    ? buildNotice(
+      'TIME EXPIRED',
+      'THE MOCK AUTO-SUBMITTED AT 00:00 // UNANSWERED ITEMS COUNTED AS MISSED.',
+      'callout--warning'
+    )
+    : null;
+
+  const panel = h('section', { class: 'screen-panel' },
+    head,
+    buildStorageWarning(),
+    timedOutNotice,
+    resultHero,
+    topicSection,
+    missedSection,
+    actions
+  );
+
+  renderPanel(panel, {
+    title: 'DEBRIEF',
+    status: summary.timedOut ? 'TIME EXPIRED' : 'DEBRIEF READY',
+    footer
+  }, { scrollTop: true });
+}
+
+function clearMockTimer() {
+  if (mockTimerId !== null) {
+    window.clearInterval(mockTimerId);
+    mockTimerId = null;
+  }
+}
+
+function formatClock(totalSeconds) {
+  const seconds = Math.max(0, Math.ceil(totalSeconds));
+  return `${pad2(Math.floor(seconds / 60))}:${pad2(seconds % 60)}`;
+}
+
+function mockSecondsLeft(deadline) {
+  return Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+}
+
+function buildMockTimerChip(deadline) {
+  const seconds = mockSecondsLeft(deadline);
+  return h('span', {
+    class: `timer-chip${seconds <= URGENT_TIMER_SECONDS ? ' is-urgent' : ''}`,
+    id: 'mock-timer',
+    role: 'timer',
+    'aria-label': `Time remaining ${Math.floor(seconds / 60)} minutes ${seconds % 60} seconds`
+  },
+    icon('clock'),
+    h('span', { id: 'mock-timer-text' }, formatClock(seconds))
+  );
+}
+
+function updateMockTimerUI(remainingMs) {
+  const seconds = Math.max(0, Math.ceil(remainingMs / 1000));
+  const text = formatClock(seconds);
+  const timer = document.getElementById('mock-timer');
+  const timerText = document.getElementById('mock-timer-text');
+  if (timerText) timerText.textContent = text;
+  if (timer) {
+    timer.classList.toggle('is-urgent', seconds <= URGENT_TIMER_SECONDS);
+    timer.setAttribute('aria-label', `Time remaining ${Math.floor(seconds / 60)} minutes ${seconds % 60} seconds`);
+  }
+  const statusEl = document.getElementById('top-status');
+  if (statusEl) statusEl.textContent = `MOCK // ${text}`;
+}
+
+function tickMock() {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock || session.mock.finished) return;
+  const remainingMs = session.mock.deadline - Date.now();
+  if (remainingMs <= 0) {
+    finishMock({ timedOut: true });
+    return;
+  }
+  updateMockTimerUI(remainingMs);
+}
+
+function startMockSession() {
+  const course = getCurrentCourse();
+  if (!course || course.questions.length === 0) {
+    renderModesScreen('NO QUESTIONS AVAILABLE // ADD A BANK FIRST.');
+    return;
+  }
+  clearMockTimer();
+  const count = Math.min(MOCK_QUESTION_COUNT, course.questions.length);
+  const attempts = shuffle(course.questions).slice(0, count).map(prepareAttempt);
+  state.lastSummary = null;
+  state.session = {
+    mode: 'mock',
+    courseCode: course.code,
+    queue: [],
+    current: null,
+    feedback: null,
+    results: [],
+    mock: {
+      attempts,
+      answers: new Array(attempts.length).fill(null),
+      index: 0,
+      deadline: Date.now() + MOCK_TIMER_MINUTES * 60 * 1000,
+      finished: false,
+      confirmSubmit: false
+    }
+  };
+  mockTimerId = window.setInterval(tickMock, 250);
+  renderMockQuestion({ scrollTop: true, centerCurrentChip: true });
+}
+
+function buildMockFill(index, selected, disabled) {
+  const input = h('input', {
+    id: 'fill-answer',
+    class: 'text-input',
+    type: 'text',
+    inputmode: 'text',
+    placeholder: 'ENTER ANSWER',
+    autocomplete: 'off',
+    autocapitalize: 'off',
+    value: typeof selected === 'string' ? selected : '',
+    disabled: Boolean(disabled),
+    'aria-describedby': 'mock-fill-hint'
+  });
+
+  input.addEventListener('input', () => {
+    const session = state.session;
+    if (!session || session.mode !== 'mock' || !session.mock || session.mock.confirmSubmit) return;
+    const value = input.value;
+    session.mock.answers[index] = value.trim() === '' ? null : value;
+    refreshMockStatusUI();
+  });
+
+  input.addEventListener('keydown', (event) => {
+    if (event.key !== 'Enter' || event.isComposing) return;
+    event.preventDefault();
+    const session = state.session;
+    if (!session || session.mode !== 'mock' || !session.mock || session.mock.confirmSubmit) return;
+    if (session.mock.index < session.mock.attempts.length - 1) navigateMock(1);
+    else requestMockSubmit();
+  });
+
+  return h('div', { class: 'fill-form' },
+    h('label', { class: 'field-label', for: 'fill-answer' }, 'TYPE YOUR ANSWER'),
+    h('div', { class: 'fill-row' }, input),
+    h('p', { class: 'field-hint', id: 'mock-fill-hint' },
+      'CASE AND EXTRA SPACES IGNORED // GRADED AT DEBRIEF'
+    )
+  );
+}
+
+function renderMockQuestion(options = {}) {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock) return;
+  const mock = session.mock;
+  const attempt = mock.attempts[mock.index];
+  if (!attempt) return;
+  const course = getCurrentCourse();
+  const courseCode = session.courseCode || (course ? course.code : 'COURSE');
+  const question = attempt.q;
+  const total = mock.attempts.length;
+  const index = mock.index;
+  const selected = mock.answers[index];
+  const answeredCount = mock.answers.filter(hasMockAnswer).length;
+  const confirmOpen = mock.confirmSubmit;
+  const seconds = mockSecondsLeft(mock.deadline);
+
+  const head = buildScreenHead({
+    index: '03_MOCK',
+    title: 'MOCK EXAM',
+    subtitle: `${courseCode} // ${course ? course.title : 'COURSE BANK'} // NO FEEDBACK UNTIL DEBRIEF`,
+    glyph: 'clock',
+    action: h('button', {
+      type: 'button',
+      class: 'micro-button',
+      'aria-label': 'Abandon mock and discard answers',
+      onclick: abandonMock
+    }, icon('x'), 'ABANDON')
+  });
+
+  const questionHeader = h('div', { class: 'question-header' },
+    h('div', { class: 'progress-meta' },
+      h('span', { class: 'progress-label' }, `QUESTION ${pad2(index + 1)} / ${pad2(total)}`),
+      h('span', { class: 'progress-mode', id: 'mock-answered-label' },
+        `ANSWERED ${pad2(answeredCount)} / ${pad2(total)}`
+      ),
+      buildMockTimerChip(mock.deadline)
+    ),
+    buildSegmentedMeter(total, index + 1, `Question ${index + 1} of ${total}`)
+  );
+
+  const palette = h('div', { class: 'mock-palette-wrap' },
+    h('span', { class: 'field-label', id: 'mock-palette-label' }, 'JUMP TO QUESTION'),
+    h('div', {
+      class: 'mock-palette',
+      role: 'group',
+      'aria-labelledby': 'mock-palette-label'
+    }, mock.attempts.map((item, i) => {
+      const isAnswered = hasMockAnswer(mock.answers[i]);
+      const isCurrent = i === index;
+      const classes = ['mock-chip'];
+      if (isAnswered) classes.push('is-answered');
+      if (isCurrent) classes.push('is-current');
+      return h('button', {
+        type: 'button',
+        class: classes.join(' '),
+        dataset: { index: i },
+        'aria-label': `Question ${i + 1}, ${isAnswered ? 'answered' : 'unanswered'}`,
+        'aria-current': isCurrent ? 'step' : null,
+        onclick: () => jumpMock(i)
+      }, pad2(i + 1));
+    }))
+  );
+
+  const tags = h('div', { class: 'question-tags' },
+    h('span', { class: 'tag' }, icon('tag'), question.topic),
+    question.check
+      ? h('span', {
+        class: 'tag verify-tag',
+        title: 'Not confirmed by the supplied materials'
+      }, icon('alert'), 'VERIFY THIS')
+      : null
+  );
+
+  let answerArea;
+  if (question.type === 'mcq') {
+    answerArea = h('div', { class: 'options' },
+      attempt.options.map((option, i) => {
+        const isSelected = selected === i;
+        return h('button', {
+          type: 'button',
+          class: `option${isSelected ? ' is-selected' : ''}`,
+          disabled: confirmOpen,
+          'aria-pressed': isSelected ? 'true' : 'false',
+          dataset: { optionIndex: i },
+          'aria-label': `Option ${i + 1}: ${option.text}`,
+          onclick: confirmOpen ? null : () => selectMockOption(i)
+        },
+          h('span', { class: 'option-key' }, String(i + 1)),
+          h('span', { class: 'option-text' }, option.text),
+          h('span', { class: 'option-indicator', 'aria-hidden': 'true' }, icon(isSelected ? 'radioOn' : 'radio'))
+        );
+      })
+    );
+  } else {
+    answerArea = buildMockFill(index, selected, confirmOpen);
+  }
+
+  const questionPanel = h('div', { class: 'question-panel' },
+    tags,
+    h('h2', { class: 'question-title' }, question.question),
+    answerArea
+  );
+
+  const children = [
+    head,
+    buildStorageWarning(),
+    questionHeader,
+    palette,
+    questionPanel
+  ];
+
+  if (confirmOpen) {
+    const unanswered = total - answeredCount;
+    children.push(h('div', { class: 'callout callout--warning cut-xs' },
+      h('span', { class: 'callout-icon', 'aria-hidden': 'true' }, icon('alert')),
+      h('div', {},
+        h('span', { class: 'callout-label' }, 'SUBMIT MOCK NOW?'),
+        h('p', { class: 'callout-text' },
+          unanswered > 0
+            ? `${unanswered} UNANSWERED QUESTION${unanswered === 1 ? '' : 'S'} WILL COUNT AS MISSED // YOU CAN STILL REVIEW.`
+            : 'ALL QUESTIONS ANSWERED // SUBMISSION LOCKS YOUR ANSWERS AND SHOWS THE DEBRIEF.'
+        )
+      )
+    ));
+    children.push(h('div', { class: 'mock-actions' },
+      h('button', {
+        type: 'button',
+        class: 'btn btn--secondary cut-xs',
+        dataset: { action: 'mock-cancel' },
+        onclick: cancelMockSubmit
+      }, icon('arrowLeft'), 'KEEP REVIEWING'),
+      h('button', {
+        type: 'button',
+        class: 'btn cut-xs',
+        dataset: { action: 'mock-submit' },
+        onclick: () => finishMock({ timedOut: false })
+      }, icon('check'), 'SUBMIT MOCK')
+    ));
+  } else {
+    const isLast = index === total - 1;
+    children.push(h('div', { class: 'mock-actions' },
+      h('button', {
+        type: 'button',
+        class: 'btn btn--ghost cut-xs',
+        disabled: index === 0,
+        onclick: () => navigateMock(-1)
+      }, icon('arrowLeft'), 'PREVIOUS'),
+      h('button', {
+        type: 'button',
+        class: 'btn cut-xs',
+        dataset: { action: 'mock-next' },
+        onclick: () => {
+          if (isLast) requestMockSubmit();
+          else navigateMock(1);
+        }
+      }, isLast ? 'FINISH MOCK' : 'NEXT', icon(isLast ? 'check' : 'arrowRight'))
+    ));
+  }
+
+  const panel = h('section', { class: 'screen-panel' }, children);
+  renderPanel(panel, {
+    title: 'MOCK EXAM',
+    status: `MOCK // ${formatClock(seconds)}`,
+    footer: 'CLOCK RUNNING. STAY SHARP.'
+  }, {
+    scrollTop: Boolean(options.scrollTop),
+    revealSelector: confirmOpen ? '.mock-actions' : null,
+    focusSelector: confirmOpen ? '[data-action="mock-cancel"]' : null
+  });
+
+  if (options.centerCurrentChip && !confirmOpen) {
+    const chip = document.querySelector('.mock-chip.is-current');
+    if (chip && typeof chip.scrollIntoView === 'function') {
+      chip.scrollIntoView({ block: 'nearest', inline: 'center' });
+    }
+  }
+}
+
+function refreshMockStatusUI() {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock) return;
+  const mock = session.mock;
+  const chips = document.querySelectorAll('.mock-chip');
+  for (const chip of chips) {
+    const i = Number(chip.dataset.index);
+    const answered = hasMockAnswer(mock.answers[i]);
+    const current = i === mock.index;
+    chip.classList.toggle('is-answered', answered);
+    chip.classList.toggle('is-current', current);
+    if (current) chip.setAttribute('aria-current', 'step');
+    else chip.removeAttribute('aria-current');
+    chip.setAttribute('aria-label', `Question ${i + 1}, ${answered ? 'answered' : 'unanswered'}`);
+  }
+  const label = document.getElementById('mock-answered-label');
+  if (label) {
+    const answeredCount = mock.answers.filter(hasMockAnswer).length;
+    label.textContent = `ANSWERED ${pad2(answeredCount)} / ${pad2(mock.attempts.length)}`;
+  }
+}
+
+function selectMockOption(optionIndex) {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock || session.mock.confirmSubmit) return;
+  const mock = session.mock;
+  const attempt = mock.attempts[mock.index];
+  if (!attempt || attempt.q.type !== 'mcq') return;
+  if (optionIndex < 0 || optionIndex >= attempt.options.length) return;
+  mock.answers[mock.index] = optionIndex;
+
+  const screen = document.getElementById('screen');
+  if (!screen) return;
+  screen.querySelectorAll('.options .option').forEach((button, i) => {
+    const selected = i === optionIndex;
+    button.classList.toggle('is-selected', selected);
+    button.setAttribute('aria-pressed', selected ? 'true' : 'false');
+    const indicator = button.querySelector('.option-indicator');
+    if (indicator) indicator.replaceChildren(icon(selected ? 'radioOn' : 'radio'));
+  });
+  refreshMockStatusUI();
+  const nextButton = screen.querySelector('[data-action="mock-next"]');
+  if (nextButton && typeof nextButton.focus === 'function') nextButton.focus({ preventScroll: true });
+}
+
+function navigateMock(delta) {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock || session.mock.confirmSubmit) return;
+  const next = session.mock.index + delta;
+  if (next < 0 || next >= session.mock.attempts.length) return;
+  session.mock.index = next;
+  renderMockQuestion({ scrollTop: true, centerCurrentChip: true });
+}
+
+function jumpMock(index) {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock) return;
+  if (index < 0 || index >= session.mock.attempts.length) return;
+  session.mock.confirmSubmit = false;
+  session.mock.index = index;
+  renderMockQuestion({ scrollTop: true, centerCurrentChip: true });
+}
+
+function requestMockSubmit() {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock || session.mock.finished) return;
+  session.mock.confirmSubmit = true;
+  renderMockQuestion({ scrollTop: false });
+}
+
+function cancelMockSubmit() {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock || !session.mock.confirmSubmit) return;
+  session.mock.confirmSubmit = false;
+  renderMockQuestion({ scrollTop: false });
+  const nextButton = document.querySelector('[data-action="mock-next"]');
+  if (nextButton && typeof nextButton.focus === 'function') nextButton.focus({ preventScroll: true });
+}
+
+function finishMock(options = {}) {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock || session.mock.finished) return;
+  const mock = session.mock;
+  mock.finished = true;
+  clearMockTimer();
+
+  const results = mock.attempts.map((attempt, index) => makeResult(attempt, mock.answers[index]));
+  for (const result of results) {
+    if (result.answered) recordAnswer(result.q, result.correct, false);
+  }
+  saveProgress();
+
+  const unansweredCount = results.filter((result) => !result.answered).length;
+  state.session = null;
+  state.lastSummary = {
+    courseCode: session.courseCode,
+    mode: 'mock',
+    results,
+    early: false,
+    timedOut: Boolean(options.timedOut),
+    unansweredCount
+  };
+  renderResultScreen();
+}
+
+function abandonMock() {
+  const session = state.session;
+  if (!session || session.mode !== 'mock' || !session.mock) return;
+  if (!window.confirm('Abandon this mock? Your answers will not be saved.')) return;
+  session.mock.finished = true;
+  clearMockTimer();
+  state.session = null;
+  renderModesScreen('MOCK ABANDONED // NO ANSWERS OR PROGRESS SAVED.');
+}
+
+function isTypingTarget(target) {
+  if (!target || !target.tagName) return false;
+  const tag = target.tagName;
+  return tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT' || target.isContentEditable === true;
+}
+
+function isButtonLike(target) {
+  return Boolean(target && typeof target.closest === 'function' && target.closest('button, a, [role="button"]'));
+}
+
+function handleKeydown(event) {
+  if (event.defaultPrevented || event.ctrlKey || event.metaKey || event.altKey) return;
+  const session = state.session;
+  if (!session) return;
+
+  const target = event.target;
+  const typing = isTypingTarget(target);
+  const buttonLike = isButtonLike(target);
+
+  if (session.mode === 'mock') {
+    const mock = session.mock;
+    if (!mock) return;
+
+    if (event.key === 'Escape' && mock.confirmSubmit && !typing) {
+      event.preventDefault();
+      cancelMockSubmit();
+      return;
+    }
+    if (mock.confirmSubmit || typing) return;
+
+    if (/^[1-4]$/.test(event.key)) {
+      const attempt = mock.attempts[mock.index];
+      if (attempt && attempt.q.type === 'mcq' && Number(event.key) <= attempt.options.length) {
+        event.preventDefault();
+        selectMockOption(Number(event.key) - 1);
+      }
+      return;
+    }
+
+    if (event.key === 'Enter') {
+      if (buttonLike) return;
+      event.preventDefault();
+      if (mock.index < mock.attempts.length - 1) navigateMock(1);
+      else requestMockSubmit();
+    }
+    return;
+  }
+
+  if (session.mode !== 'practice' && session.mode !== 'missed') return;
+  if (typing) return;
+
+  if (session.feedback) {
+    if (event.key === 'Enter') {
+      if (buttonLike) return;
+      event.preventDefault();
+      nextPractice();
+    }
+    return;
+  }
+
+  if (session.current && session.current.q.type === 'mcq' && /^[1-4]$/.test(event.key)) {
+    const index = Number(event.key) - 1;
+    if (index < session.current.options.length) {
+      event.preventDefault();
+      answerPractice(index);
+    }
+    return;
+  }
+
+  if (event.key === 'Enter') {
+    if (buttonLike) return;
+    if (session.current && session.current.q.type === 'fill') {
+      const input = document.getElementById('fill-answer');
+      if (input && !input.disabled) {
+        event.preventDefault();
+        input.focus();
+      }
+    }
+  }
+}
+
+function init() {
+  state.progress = readProgress();
+  document.addEventListener('keydown', handleKeydown);
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) tickMock();
+  });
+  runCatalogLoad();
+}
+
+init();
