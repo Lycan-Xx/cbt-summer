@@ -1,0 +1,1435 @@
+[
+  {
+    "id": "CHM513-001",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "What is the primary conceptual definition of retrosynthetic analysis (retrosynthesis) developed by E. J. Corey?",
+    "options": [
+      {
+        "text": "A problem-solving technique for planning organic syntheses by logically breaking down a target molecule into simpler precursor structures (synthons) via hypothetical bond disconnections",
+        "correct": true,
+        "why": "Retrosynthesis works backward from the target molecule (TM) to readily available starting materials using transform disconnections (represented by the double-lined open arrow =>)."
+      },
+      {
+        "text": "An analytical method for measuring the boiling point of pure liquids",
+        "correct": false,
+        "why": "Boiling point measurement is physical characterization."
+      },
+      {
+        "text": "A spectroscopic technique for determining molecular weight by mass spectrometry",
+        "correct": false,
+        "why": "This is mass spectrometry."
+      },
+      {
+        "text": "The immediate mixing of random chemicals to see if a precipitate forms",
+        "correct": false,
+        "why": "Retrosynthesis is a systematic, logical planning strategy."
+      }
+    ],
+    "accept": [],
+    "pattern": "Retrosynthesis = reverse logical deconstruction of target molecule into simpler precursors using disconnections.",
+    "source": "CHM 513 Exam 2025/2026 Q2",
+    "check": true
+  },
+  {
+    "id": "CHM513-002",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "What is the difference between a 'synthon' and a 'synthetic equivalent' in retrosynthetic analysis?",
+    "options": [
+      {
+        "text": "A synthon is an idealized, often charged fragment resulting from a bond disconnection; a synthetic equivalent is the real, neutral chemical reagent that provides that synthon in the laboratory",
+        "correct": true,
+        "why": "For example, the carbanion synthon R- is an idealized conceptual fragment, whereas its real synthetic equivalent is an organolithium (R-Li) or Grignard reagent (R-MgX)."
+      },
+      {
+        "text": "A synthon is a real commercially available bottle of reagent, while a synthetic equivalent is imaginary",
+        "correct": false,
+        "why": "The terms are reversed: synthons are idealized models, synthetic equivalents are real reagents."
+      },
+      {
+        "text": "Synthons exist only in gas phase mass spectrometers",
+        "correct": false,
+        "why": "Synthons are paper retrosynthetic planning concepts."
+      },
+      {
+        "text": "Synthetic equivalents are always solid transition metals",
+        "correct": false,
+        "why": "Synthetic equivalents can be any organic or organometallic reagent."
+      }
+    ],
+    "accept": [],
+    "pattern": "Synthon = idealized charged fragment (concept). Synthetic equivalent = real chemical reagent.",
+    "source": "CHM 513 Exam 2025/2026 Q2",
+    "check": true
+  },
+  {
+    "id": "CHM513-003",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "What are the logical precursor starting materials obtained by the 1,3-difunctional retrosynthetic disconnection of 4-hydroxy-4-phenylbutan-2-one [CH3-CO-CH2-CH(OH)-Ph]?",
+    "options": [
+      {
+        "text": "Acetone (CH3COCH3) and benzaldehyde (PhCHO) via an Aldol disconnection",
+        "correct": true,
+        "why": "A beta-hydroxy ketone is the classic signature of an aldol reaction; cleaving the C3-C4 bond gives the enolate synthon of acetone and the carbonyl electrophile benzaldehyde."
+      },
+      {
+        "text": "Methanol and toluene",
+        "correct": false,
+        "why": "These cannot form the 4-carbon chain."
+      },
+      {
+        "text": "Benzoic acid and ethyl chloride",
+        "correct": false,
+        "why": "This forms esters, not beta-hydroxy ketones."
+      },
+      {
+        "text": "Phenol and acetic anhydride",
+        "correct": false,
+        "why": "This forms phenyl acetate."
+      }
+    ],
+    "accept": [],
+    "pattern": "Beta-hydroxy ketone = Aldol product -> disconnect between alpha and beta carbons to give ketone + aldehyde.",
+    "source": "CHM 513 Exam 2025/2026 Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-004",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "In the retrosynthetic analysis of 1-(aminomethyl)cyclohexan-1-ol, which key intermediate and starting material provide the required 1,2-amino alcohol framework?",
+    "options": [
+      {
+        "text": "Reduction of a cyanohydrin intermediate derived from cyclohexanone and hydrogen cyanide (HCN)",
+        "correct": true,
+        "why": "Addition of HCN to cyclohexanone gives 1-hydroxycyclohexanecarbonitrile (a cyanohydrin); reducing the -C≡N group with LiAlH4 yields the target primary amine 1-(aminomethyl)cyclohexanol."
+      },
+      {
+        "text": "Direct SN2 substitution of chlorocyclohexane with ammonia",
+        "correct": false,
+        "why": "This yields cyclohexylamine without the hydroxy or extra carbon."
+      },
+      {
+        "text": "Friedel-Crafts alkylation of benzene",
+        "correct": false,
+        "why": "This does not form substituted cyclohexanols."
+      },
+      {
+        "text": "Oxidation of cyclohexane with potassium permanganate",
+        "correct": false,
+        "why": "This yields adipic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Beta-amino alcohol = cyanohydrin reduction (ketone + HCN -> cyanohydrin --[LiAlH4]--> 1,2-amino alcohol).",
+    "source": "CHM 513 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM513-005",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "What synthetic equivalent corresponds to the d1 synthon (an acyl anion, RC(=O)-) with inverted normal polarity ('umpolung')?",
+    "options": [
+      {
+        "text": "A 1,3-dithiane anion (Corey-Seebach reagent)",
+        "correct": true,
+        "why": "Deprotonating 2-alkyl-1,3-dithiane with n-BuLi creates an umpolung carbanion at the carbonyl carbon; after alkylation, HgCl2/H2O unmasks the ketone."
+      },
+      {
+        "text": "An acyl chloride (RCOCl)",
+        "correct": false,
+        "why": "Acyl chloride is a normal d1 electrophilic synthon (RC(=O)+), not an umpolung nucleophile."
+      },
+      {
+        "text": "An alkyl halide (R-Br)",
+        "correct": false,
+        "why": "Alkyl halide is an a1 electrophile."
+      },
+      {
+        "text": "A carboxylic acid (RCOOH)",
+        "correct": false,
+        "why": "Carboxylic acids act as electrophiles or Bronsted acids."
+      }
+    ],
+    "accept": [],
+    "pattern": "Acyl anion equivalent (umpolung) = 1,3-dithiane anion (Corey-Seebach).",
+    "source": "CHM 513 Exam 2025/2026 Q2",
+    "check": true
+  },
+  {
+    "id": "CHM513-006",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Why is lithium aluminium hydride (LiAlH4) a far more powerful nucleophilic reducing agent than sodium borohydride (NaBH4)?",
+    "options": [
+      {
+        "text": "Aluminium is less electronegative than boron, making the Al-H bond significantly more polarized (more hydridic), and Li+ is a harder Lewis acid that coordinates strongly to carbonyl oxygen",
+        "correct": true,
+        "why": "Al (chi = 1.61) donates electron density to hydrogen more than B (chi = 2.04), giving Al-H much greater hydridic character; Li+ also coordinates more strongly to carbonyl oxygens than Na+."
+      },
+      {
+        "text": "Lithium is a heavier element than sodium",
+        "correct": false,
+        "why": "Lithium (atomic number 3) is much lighter than sodium (atomic number 11)."
+      },
+      {
+        "text": "NaBH4 contains five hydrogen atoms per molecule",
+        "correct": false,
+        "why": "Both NaBH4 and LiAlH4 contain exactly four hydrides."
+      },
+      {
+        "text": "LiAlH4 is completely non-flammable in water",
+        "correct": false,
+        "why": "LiAlH4 reacts explosively with water, releasing hydrogen gas."
+      }
+    ],
+    "accept": [],
+    "pattern": "LiAlH4 > NaBH4 because Al is less electronegative than B (Al-H is more polar/hydridic) and Li+ is a stronger Lewis acid activator.",
+    "source": "CHM 513 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM513-007",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Which of the following functional groups is cleanly reduced by LiAlH4 but completely inert to NaBH4 under standard neutral alcoholic conditions?",
+    "options": [
+      {
+        "text": "Carboxylic esters (R-COOR')",
+        "correct": true,
+        "why": "NaBH4 reduces aldehydes and ketones rapidly, but esters, amides, and carboxylic acids are normally unreactive; LiAlH4 cleanly reduces esters to primary alcohols."
+      },
+      {
+        "text": "Aldehydes (R-CHO)",
+        "correct": false,
+        "why": "Aldehydes are rapidly reduced by both NaBH4 and LiAlH4."
+      },
+      {
+        "text": "Ketones (R-CO-R')",
+        "correct": false,
+        "why": "Ketones are reduced by both NaBH4 and LiAlH4."
+      },
+      {
+        "text": "Acid chlorides (R-COCl)",
+        "correct": false,
+        "why": "Acid chlorides are very reactive and reduced by both reagents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Esters are reduced by LiAlH4 (to 1° alcohols) but survive NaBH4 reduction.",
+    "source": "CHM 513 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM513-008",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "What is the function of the Luche reduction reagent system (NaBH4 + CeCl3·7H2O in methanol)?",
+    "options": [
+      {
+        "text": "To achieve chemoselective 1,2-reduction of alpha,beta-unsaturated ketones to allylic alcohols without reducing the carbon-carbon double bond or undergoing conjugate 1,4-reduction",
+        "correct": true,
+        "why": "Ce(III) coordinates to carbonyl oxygen, activating it toward hard 1,2-hydride attack and suppressing unwanted 1,4-reduction."
+      },
+      {
+        "text": "To oxidize primary alcohols to carboxylic acids",
+        "correct": false,
+        "why": "Luche is a reducing system, not an oxidizing agent."
+      },
+      {
+        "text": "To convert alkenes into epoxides",
+        "correct": false,
+        "why": "Epoxidation uses peracids (mCPBA), not borohydride."
+      },
+      {
+        "text": "To cleave diols into aldehydes",
+        "correct": false,
+        "why": "Diol cleavage uses periodate or lead tetraacetate."
+      }
+    ],
+    "accept": [],
+    "pattern": "Luche reduction (NaBH4 + CeCl3): selective 1,2-reduction of enones to allylic alcohols.",
+    "source": "CHM 513 Exam 2025/2026 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM513-009",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Why can beta-aryl-alpha,beta-unsaturated carbonyl compounds (like cinnamaldehyde or chalcone) undergo reduction of their carbon-carbon double bond by LiAlH4, unlike isolated alkenes?",
+    "options": [
+      {
+        "text": "The beta-carbon is conjugated with both the carbonyl and the aryl ring, making it a sufficiently soft electrophilic site for conjugate 1,4-hydride addition",
+        "correct": true,
+        "why": "The extended conjugation stabilizes the resulting enolate intermediate, allowing initial 1,4-hydride delivery to reduce the double bond."
+      },
+      {
+        "text": "The aryl ring physically detaches from the molecule",
+        "correct": false,
+        "why": "The aryl ring remains intact."
+      },
+      {
+        "text": "The carbon-carbon double bond becomes ionic in water",
+        "correct": false,
+        "why": "LiAlH4 is used in anhydrous ethereal solvents."
+      },
+      {
+        "text": "Lithium metal dissolves in the solvent to form ammonia",
+        "correct": false,
+        "why": "No ammonia is present."
+      }
+    ],
+    "accept": [],
+    "pattern": "Beta-aryl enones allow 1,4-hydride addition because the beta-position is strongly activated by conjugation.",
+    "source": "CHM 513 Test Q3(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-010",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What is the primary synthetic utility of diazomethane (CH2N2)?",
+    "options": [
+      {
+        "text": "Converting carboxylic acids into methyl esters cleanly and quantitatively under mild neutral conditions with liberation of N2 gas",
+        "correct": true,
+        "why": "Carboxylic acids protonate diazomethane to methyldiazonium (+N2-CH3), which is rapidly attacked by carboxylate to yield methyl esters with N2 as the sole byproduct."
+      },
+      {
+        "text": "Reducing ketones to secondary alcohols",
+        "correct": false,
+        "why": "Hydrides are used for ketone reduction."
+      },
+      {
+        "text": "Oxidizing alkenes to 1,2-diols",
+        "correct": false,
+        "why": "OsO4 or cold alkaline KMnO4 performs dihydroxylation."
+      },
+      {
+        "text": "Cleaving peptide bonds",
+        "correct": false,
+        "why": "Diazomethane does not cleave peptides."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diazomethane (CH2N2) + Carboxylic acid -> Methyl ester + N2 gas.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM513-011",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What is the primary role of N-Bromosuccinimide (NBS) in organic synthesis (Wohl-Ziegler reaction)?",
+    "options": [
+      {
+        "text": "Selective free-radical bromination at the allylic or benzylic position without electrophilic addition of bromine across the double bond",
+        "correct": true,
+        "why": "NBS maintains a very low steady-state concentration of Br2 in nonpolar solvents (CCl4), favoring radical allylic/benzylic substitution over electrophilic addition."
+      },
+      {
+        "text": "Oxidation of primary alcohols to esters",
+        "correct": false,
+        "why": "NBS is primarily a halogenating reagent."
+      },
+      {
+        "text": "Reduction of alkynes to cis-alkenes",
+        "correct": false,
+        "why": "Lindlar hydrogenation reduces alkynes to cis-alkenes."
+      },
+      {
+        "text": "Deprotonation of terminal alkynes",
+        "correct": false,
+        "why": "Strong bases like NaNH2 deprotonate alkynes."
+      }
+    ],
+    "accept": [],
+    "pattern": "NBS = selective allylic and benzylic radical bromination (Wohl-Ziegler reaction).",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM513-012",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "Why is lithium diisopropylamide (LDA) used to generate kinetic enolates rather than thermodynamic enolates?",
+    "options": [
+      {
+        "text": "It is an extremely strong (pKa ~ 36), sterically bulky, non-nucleophilic base that deprotonates exclusively at the least hindered alpha-carbon at low temperature (-78 °C)",
+        "correct": true,
+        "why": "The two bulky isopropyl groups prevent LDA from acting as a nucleophile or attacking crowded sites, removing the most accessible proton with high kinetic regioselectivity."
+      },
+      {
+        "text": "It is a weak acid that protonates carbonyl oxygen",
+        "correct": false,
+        "why": "LDA is a powerful base, not an acid."
+      },
+      {
+        "text": "It oxidizes enolates into alpha-diketones",
+        "correct": false,
+        "why": "LDA generates enolates without oxidation."
+      },
+      {
+        "text": "It acts as a reducing agent like LiAlH4",
+        "correct": false,
+        "why": "LDA has no reducing hydride."
+      }
+    ],
+    "accept": [],
+    "pattern": "LDA: bulky, non-nucleophilic strong base -> deprotonates least hindered alpha-carbon -> kinetic enolate.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM513-013",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What transformation is effected by manganese dioxide (MnO2) in acetone at room temperature?",
+    "options": [
+      {
+        "text": "Selective oxidation of allylic and benzylic alcohols to their corresponding alpha,beta-unsaturated or aromatic aldehydes/ketones, leaving saturated aliphatic alcohols unreacted",
+        "correct": true,
+        "why": "Activated MnO2 is a mild, chemoselective oxidant specific for allylic, benzylic, and propargylic alcohols."
+      },
+      {
+        "text": "Complete combustion of all hydrocarbons to CO2 and H2O",
+        "correct": false,
+        "why": "MnO2 does not burn organic substrates."
+      },
+      {
+        "text": "Reduction of carboxylic acids to aldehydes",
+        "correct": false,
+        "why": "MnO2 is an oxidizing agent, not a reducing agent."
+      },
+      {
+        "text": "Epoxidation of isolated double bonds",
+        "correct": false,
+        "why": "MnO2 oxidizes allylic/benzylic C-OH bonds without epoxidizing alkenes."
+      }
+    ],
+    "accept": [],
+    "pattern": "MnO2 oxidizes allylic/benzylic alcohols selectively while leaving saturated aliphatic alcohols untouched.",
+    "source": "CHM 513 Exam 2025/2026 Q5(e)",
+    "check": true
+  },
+  {
+    "id": "CHM513-014",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What transformation is achieved by selenium dioxide (SeO2) in the presence of tert-butyl hydroperoxide (t-BuOOH)?",
+    "options": [
+      {
+        "text": "Allylic hydroxylation (oxidation of an allylic C-H bond to an allylic alcohol)",
+        "correct": true,
+        "why": "SeO2 oxidizes allylic methyl or methylene groups to allylic alcohols via an ene reaction followed by a [2,3]-sigmatropic rearrangement."
+      },
+      {
+        "text": "Hydrogenation of an alkyne to an alkane",
+        "correct": false,
+        "why": "SeO2 is an oxidizing agent."
+      },
+      {
+        "text": "Cleavage of esters into carboxylates",
+        "correct": false,
+        "why": "This is saponification."
+      },
+      {
+        "text": "Ozonolysis of internal alkenes",
+        "correct": false,
+        "why": "Ozonolysis uses ozone (O3)."
+      }
+    ],
+    "accept": [],
+    "pattern": "SeO2 = allylic oxidation / hydroxylation of alkenes.",
+    "source": "CHM 513 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-015",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What is the Meerwein-Ponndorf-Verley (MPV) reduction?",
+    "options": [
+      {
+        "text": "The selective reduction of aldehydes or ketones to alcohols using aluminium isopropoxide, [Al(O-iPr)3], in isopropanol via a cyclic 6-membered transition state",
+        "correct": true,
+        "why": "Hydride is transferred reversibly from isopropoxide to the carbonyl carbon; acetone is distilled off to drive the equilibrium to completion."
+      },
+      {
+        "text": "Reduction of nitro compounds using iron filings in HCl",
+        "correct": false,
+        "why": "This is Béchamp reduction."
+      },
+      {
+        "text": "Reduction of esters to aldehydes using DIBAL-H at -78 °C",
+        "correct": false,
+        "why": "This is DIBAL-H reduction."
+      },
+      {
+        "text": "Catalytic hydrogenation using Lindlar catalyst",
+        "correct": false,
+        "why": "Lindlar catalyst reduces alkynes to cis-alkenes."
+      }
+    ],
+    "accept": [],
+    "pattern": "MPV reduction = aluminium isopropoxide + isopropanol reduces ketones/aldehydes to alcohols.",
+    "source": "CHM 513 Summary p.5",
+    "check": false
+  },
+  {
+    "id": "CHM513-016",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What is the Oppenauer oxidation, the microscopic reverse of the Meerwein-Ponndorf-Verley reduction?",
+    "options": [
+      {
+        "text": "Oxidation of secondary alcohols to ketones using aluminium tert-butoxide, [Al(O-tBu)3], in the presence of excess acetone as hydride acceptor",
+        "correct": true,
+        "why": "Aluminium alkoxide coordinates the alcohol and acetone; hydride transfers from the alcohol to acetone (which becomes isopropanol), oxidizing the alcohol to a ketone."
+      },
+      {
+        "text": "Oxidation of alkenes with potassium permanganate",
+        "correct": false,
+        "why": "Oppenauer uses aluminium alkoxides and ketones, not permanganate."
+      },
+      {
+        "text": "Oxidation of sulfides to sulfones with mCPBA",
+        "correct": false,
+        "why": "This is peracid sulfur oxidation."
+      },
+      {
+        "text": "Dehydrogenation of alkanes with platinum at 500 °C",
+        "correct": false,
+        "why": "This is industrial reforming."
+      }
+    ],
+    "accept": [],
+    "pattern": "Oppenauer oxidation = aluminium tert-butoxide + acetone oxidizes secondary alcohols to ketones.",
+    "source": "CHM 513 Summary p.5",
+    "check": false
+  },
+  {
+    "id": "CHM513-017",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "According to the Hard and Soft Acids and Bases (HSAB) principle, what are the two electrophilic sites in an alpha,beta-unsaturated carbonyl compound (e.g. R-CH=CH-C(=O)R')?",
+    "options": [
+      {
+        "text": "The carbonyl carbon (C=O) is a HARD electrophilic center; the beta-carbon (C=C) is a SOFT electrophilic center",
+        "correct": true,
+        "why": "The carbonyl carbon carries a high localized positive partial charge and high electrostatic potential (hard); the beta-carbon has lower charge density but a lower LUMO orbital energy (soft)."
+      },
+      {
+        "text": "The carbonyl carbon is soft; the beta-carbon is hard",
+        "correct": false,
+        "why": "The carbonyl carbon is hard due to high positive charge."
+      },
+      {
+        "text": "Both carbons are equally hard",
+        "correct": false,
+        "why": "They have completely different electronic and frontier orbital characteristics."
+      },
+      {
+        "text": "The alpha-carbon is the only electrophilic site",
+        "correct": false,
+        "why": "The alpha-carbon bears partial negative character in enone resonance."
+      }
+    ],
+    "accept": [],
+    "pattern": "In enones: Carbonyl carbon = HARD electrophilic site; Beta-carbon = SOFT electrophilic site.",
+    "source": "CHM 513 Exam 2025/2026 Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-018",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "What type of addition occurs when a HARD nucleophile (such as an organolithium R-Li or Grignard reagent R-MgX) reacts with an alpha,beta-unsaturated enone?",
+    "options": [
+      {
+        "text": "Direct 1,2-addition at the hard carbonyl carbon, yielding an allylic alcohol after workup",
+        "correct": true,
+        "why": "Hard nucleophiles have localized negative charge and react under electrostatic charge control at the hard carbonyl carbon (1,2-addition)."
+      },
+      {
+        "text": "Conjugate 1,4-addition at the soft beta-carbon",
+        "correct": false,
+        "why": "1,4-addition is favored by soft nucleophiles like cuprates."
+      },
+      {
+        "text": "Addition across the alpha-carbon only",
+        "correct": false,
+        "why": "Nucleophiles attack electrophilic sites (carbonyl or beta)."
+      },
+      {
+        "text": "Cleavage into two carboxylic acids",
+        "correct": false,
+        "why": "Organometallics add to carbonyls rather than cleaving them."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hard nucleophiles (RLi, RMgX) undergo 1,2-addition at the hard carbonyl carbon.",
+    "source": "CHM 513 Exam 2025/2026 Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-019",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "What type of addition occurs when a SOFT nucleophile (such as a Gilman lithium diorganocuprate, R2CuLi) reacts with an alpha,beta-unsaturated enone?",
+    "options": [
+      {
+        "text": "Conjugate 1,4-addition (Michael-type addition) at the soft beta-carbon, yielding a beta-alkylated saturated ketone after workup",
+        "correct": true,
+        "why": "Soft nucleophiles have diffuse frontier orbitals and react under orbital (LUMO) control at the soft beta-carbon."
+      },
+      {
+        "text": "Direct 1,2-addition at the carbonyl carbon",
+        "correct": false,
+        "why": "Gilman cuprates do not add 1,2 to standard enones."
+      },
+      {
+        "text": "Alpha-deprotonation yielding an enolate with no addition",
+        "correct": false,
+        "why": "Cuprates transfer an alkyl group to the beta-position."
+      },
+      {
+        "text": "Reduction to an alkane",
+        "correct": false,
+        "why": "Cuprates form C-C bonds, not simple hydrides."
+      }
+    ],
+    "accept": [],
+    "pattern": "Soft nucleophiles (R2CuLi, malonates) undergo conjugate 1,4-addition at the beta-carbon.",
+    "source": "CHM 513 Test Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM513-020",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "What product is formed when 4-phenylbut-3-en-2-one (C6H5-CH=CH-CO-CH3) is treated with ethylmagnesium bromide (CH3CH2MgBr) in ether followed by aqueous acid workup?",
+    "options": [
+      {
+        "text": "3-Methyl-1-phenylpent-1-en-3-ol (1,2-addition product)",
+        "correct": true,
+        "why": "Grignard reagents are hard nucleophiles that attack the hard carbonyl carbon via 1,2-addition, converting the ketone to a tertiary allylic alcohol."
+      },
+      {
+        "text": "4-Phenylhexan-2-one (1,4-addition product)",
+        "correct": false,
+        "why": "1,4-addition requires a soft nucleophile like lithium diethylcuprate (Et2CuLi)."
+      },
+      {
+        "text": "Benzoic acid",
+        "correct": false,
+        "why": "No oxidative cleavage occurs."
+      },
+      {
+        "text": "Pentan-2-one",
+        "correct": false,
+        "why": "The phenyl group remains intact."
+      }
+    ],
+    "accept": [],
+    "pattern": "Enone + Grignard (hard nucleophile) -> 1,2-addition to give tertiary allylic alcohol.",
+    "source": "CHM 513 Test Q4(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-021",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "In synthetic planning, what is the fundamental distinction between a 'linear synthesis' and a 'convergent synthesis'?",
+    "options": [
+      {
+        "text": "In a linear synthesis, the target molecule is built step by step sequentially on a single growing chain; in a convergent synthesis, separate fragments are synthesized in parallel and coupled together near the end",
+        "correct": true,
+        "why": "Convergent synthesis minimizes the length of the longest linear sequence, dramatically increasing overall chemical yield."
+      },
+      {
+        "text": "Linear synthesis uses only gases, while convergent synthesis uses only solids",
+        "correct": false,
+        "why": "Both strategies utilize conventional organic reagents and phases."
+      },
+      {
+        "text": "Convergent synthesis uses no catalysts",
+        "correct": false,
+        "why": "Catalysts are widely used in both strategies."
+      },
+      {
+        "text": "Linear synthesis is always 100% yield",
+        "correct": false,
+        "why": "Linear synthesis suffers from exponentially diminishing yields in long sequences."
+      }
+    ],
+    "accept": [],
+    "pattern": "Linear = sequential 1-chain synthesis; Convergent = parallel fragment synthesis coupled at the end.",
+    "source": "CHM 513 Summary p.1",
+    "check": false
+  },
+  {
+    "id": "CHM513-022",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "If each individual step in a synthesis has an isolated yield of 90%, what is the overall yield for a 10-step LINEAR synthesis compared to a CONVERGENT synthesis whose longest linear branch is only 5 steps?",
+    "options": [
+      {
+        "text": "Linear overall yield is ~34.9% (0.90^10); Convergent overall yield is ~59.0% (0.90^5)",
+        "correct": true,
+        "why": "0.90^10 = 0.3487 (34.87%); 0.90^5 = 0.5905 (59.05%). The convergent route nearly doubles the overall yield of the target molecule."
+      },
+      {
+        "text": "Linear yield is 90%; Convergent yield is 45%",
+        "correct": false,
+        "why": "Yields multiply exponentially over sequential steps."
+      },
+      {
+        "text": "Both routes have identical yields of 50%",
+        "correct": false,
+        "why": "Fewer sequential steps along the longest branch always produce higher yield."
+      },
+      {
+        "text": "Linear yield is 10%; Convergent yield is 90%",
+        "correct": false,
+        "why": "Mathematical error."
+      }
+    ],
+    "accept": [],
+    "pattern": "Overall yield = (step yield)^n. For 90%: 10 linear steps = 34.9%; 5 convergent steps = 59.0%.",
+    "source": "CHM 513 Summary p.1",
+    "check": false
+  },
+  {
+    "id": "CHM513-023",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "What is 'partial synthesis' (semi-synthesis)?",
+    "options": [
+      {
+        "text": "A synthesis that begins with a complex, structurally related natural precursor rather than simple commercial raw materials (e.g. synthesis of progesterone from diosgenin)",
+        "correct": true,
+        "why": "Semi-synthesis utilizes nature's existing chiral framework, converting it in a few steps into the target drug."
+      },
+      {
+        "text": "A synthesis that was stopped halfway and never completed",
+        "correct": false,
+        "why": "Semi-synthesis produces the complete, final target molecule."
+      },
+      {
+        "text": "A synthesis that produces only 50% yield",
+        "correct": false,
+        "why": "Partial refers to starting material origin, not yield."
+      },
+      {
+        "text": "A reaction conducted in half a test tube",
+        "correct": false,
+        "why": "This is not what the chemical term denotes."
+      }
+    ],
+    "accept": [],
+    "pattern": "Partial synthesis (semi-synthesis) starts from a complex natural product precursor (e.g. progesterone from diosgenin).",
+    "source": "CHM 513 Summary p.1",
+    "check": false
+  },
+  {
+    "id": "CHM513-024",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "What are the three major selectivity challenges that must be controlled when planning an organic synthesis?",
+    "options": [
+      {
+        "text": "Chemoselectivity (differentiating functional groups), Regioselectivity (controlling position/orientational attack), and Stereoselectivity (controlling diastereomeric/enantiomeric 3D outcome)",
+        "correct": true,
+        "why": "Controlling these three selectivities ensures that the desired functional group reacts at the correct site with the proper three-dimensional stereochemistry."
+      },
+      {
+        "text": "Density, viscosity, and refractive index",
+        "correct": false,
+        "why": "These are bulk physical properties."
+      },
+      {
+        "text": "Cost, color, and odor",
+        "correct": false,
+        "why": "These are economic or sensory attributes."
+      },
+      {
+        "text": "Melting point, sublimation point, and boiling point",
+        "correct": false,
+        "why": "These are phase transition temperatures."
+      }
+    ],
+    "accept": [],
+    "pattern": "3 major selectivity challenges: Chemoselectivity, Regioselectivity, Stereoselectivity.",
+    "source": "CHM 513 Exam 2025/2026 Q6(c)",
+    "check": false
+  },
+  {
+    "id": "CHM513-025",
+    "topic": "synthesis strategy and classification",
+    "type": "fill",
+    "question": "What is the term for a neutral, divalent carbon intermediate with two non-bonded electrons, which can exist in either a singlet or triplet spin state?",
+    "options": [],
+    "accept": [
+      "carbene",
+      "carbenes"
+    ],
+    "why": "Carbenes (:CR2) have a divalent neutral carbon atom with 6 valence electrons.",
+    "pattern": "Neutral divalent carbon intermediate with two unshared electrons is a carbene.",
+    "source": "CHM 513 Summary p.2",
+    "check": false
+  },
+  {
+    "id": "CHM513-026",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "Starting from methane (CH4) as the sole organic precursor, what sequence of reactions synthesizes propanoic acid (CH3CH2COOH)?",
+    "options": [
+      {
+        "text": "Chlorinate CH4 to CH3Cl -> Wurtz coupling or Cu coupling to CH3CH3 -> Brominate to CH3CH2Br -> Form Grignard reagent CH3CH2MgBr -> React with CO2 followed by aqueous acid workup",
+        "correct": true,
+        "why": "Methane is homologated to ethyl bromide, which undergoes Grignard carboxylation with carbon dioxide to give propanoic acid."
+      },
+      {
+        "text": "Burn CH4 directly in CO2",
+        "correct": false,
+        "why": "Combustion yields CO2 and water, not propanoic acid."
+      },
+      {
+        "text": "Polymerize CH4 into polystyrene",
+        "correct": false,
+        "why": "Methane does not polymerize directly into aromatic polymers."
+      },
+      {
+        "text": "Dissolve CH4 in concentrated sulfuric acid at room temperature",
+        "correct": false,
+        "why": "Methane is chemically inert to aqueous acids at room temperature."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH4 -> CH3Cl -> C2H6 -> C2H5Br -> C2H5MgBr + CO2 -> CH3CH2COOH.",
+    "source": "CHM 513 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-027",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What is the product when propanal (CH3CH2CHO) is heated with hydrazine and potassium hydroxide in high-boiling diethylene glycol (Wolff-Kishner reduction)?",
+    "options": [
+      {
+        "text": "Propane (CH3CH2CH3)",
+        "correct": true,
+        "why": "The Wolff-Kishner reaction reduces the aldehyde carbonyl group (-CHO) completely to a methylene/methyl group (-CH3), producing propane."
+      },
+      {
+        "text": "Propan-1-ol",
+        "correct": false,
+        "why": "Hydride reducing agents (NaBH4) reduce aldehydes to alcohols; Wolff-Kishner reduces completely to alkane."
+      },
+      {
+        "text": "Propanoic acid",
+        "correct": false,
+        "why": "Wolff-Kishner is a deoxygenative reduction, not an oxidation."
+      },
+      {
+        "text": "Propionitrile",
+        "correct": false,
+        "why": "Hydrazine does not introduce a nitrile group."
+      }
+    ],
+    "accept": [],
+    "pattern": "Wolff-Kishner reduction: Aldehyde/Ketone + H2NNH2/KOH/heat -> Alkane.",
+    "source": "CHM 513 Test Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM513-028",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "How does the Clemmensen reduction achieve the same overall transformation as the Wolff-Kishner reduction (C=O -> CH2)?",
+    "options": [
+      {
+        "text": "It uses zinc amalgam in concentrated hydrochloric acid [Zn(Hg) / conc. HCl] under acidic conditions, making it suitable for base-sensitive substrates",
+        "correct": true,
+        "why": "Clemmensen reduction is the acidic complement to the strongly basic Wolff-Kishner reduction."
+      },
+      {
+        "text": "It uses pure sodium metal in liquid ammonia",
+        "correct": false,
+        "why": "This is Birch reduction."
+      },
+      {
+        "text": "It uses lithium aluminium hydride in ether",
+        "correct": false,
+        "why": "LiAlH4 reduces ketones to alcohols, not alkanes."
+      },
+      {
+        "text": "It uses ozone followed by dimethyl sulfide",
+        "correct": false,
+        "why": "This is reductive ozonolysis."
+      }
+    ],
+    "accept": [],
+    "pattern": "Clemmensen reduction: C=O -> CH2 using Zn(Hg) / conc. HCl (acidic conditions).",
+    "source": "CHM 513 Test Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM513-029",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What product is formed when 1-methylcyclohexene is subjected to ozonolysis (O3) followed by oxidative workup with hydrogen peroxide (H2O2)?",
+    "options": [
+      {
+        "text": "6-Oxoheptanoic acid [CH3-CO-(CH2)4-COOH]",
+        "correct": true,
+        "why": "Ozonolysis cleaves the endocyclic double bond; the substituted =C(CH3)- end becomes a methyl ketone (-COCH3), and the =CH- end is oxidized to a carboxylic acid (-COOH), giving 6-oxoheptanoic acid."
+      },
+      {
+        "text": "Adipic acid",
+        "correct": false,
+        "why": "Adipic acid is formed from unsubstituted cyclohexene."
+      },
+      {
+        "text": "Cyclohexanol",
+        "correct": false,
+        "why": "Ozonolysis cleaves C=C bonds."
+      },
+      {
+        "text": "Toluene",
+        "correct": false,
+        "why": "Ozonolysis is an oxidative cleavage, not an aromatization."
+      }
+    ],
+    "accept": [],
+    "pattern": "1-methylcyclohexene + O3/H2O2 -> 6-oxoheptanoic acid.",
+    "source": "CHM 513 Test Q5(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM513-030",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What transformation occurs when pentan-3-ol is heated with concentrated sulfuric acid (H2SO4)?",
+    "options": [
+      {
+        "text": "Acid-catalyzed dehydration to yield pent-2-ene as the major product",
+        "correct": true,
+        "why": "Protonation of the OH group followed by loss of water generates a secondary carbocation; loss of a proton yields the more substituted and stable internal alkene, pent-2-ene (Saytzeff's rule)."
+      },
+      {
+        "text": "Oxidation to pentanoic acid",
+        "correct": false,
+        "why": "Pentan-3-ol is a secondary alcohol and cannot yield a pentanoic acid without C-C cleavage."
+      },
+      {
+        "text": "Reduction to n-pentane",
+        "correct": false,
+        "why": "H2SO4 is a dehydrating/oxidizing acid, not a reducing agent."
+      },
+      {
+        "text": "Substitution to form 1-chloropentane",
+        "correct": false,
+        "why": "No chlorine source is present."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pentan-3-ol + H2SO4/heat -> pent-2-ene (dehydration).",
+    "source": "CHM 513 Test Q5(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM513-031",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "Which organometallic reaction trimers three molecules of acetylene into a benzene ring in the presence of an organonickel or transition-metal catalyst?",
+    "options": [
+      {
+        "text": "Reppe cyclotrimerization",
+        "correct": true,
+        "why": "Walter Reppe discovered that acetylene cyclotrimerizes smoothly over nickel catalysts to form benzene (3 C2H2 -> C6H6)."
+      },
+      {
+        "text": "Wurtz reaction",
+        "correct": false,
+        "why": "Wurtz coupling couples alkyl halides with sodium."
+      },
+      {
+        "text": "Cannizzaro reaction",
+        "correct": false,
+        "why": "Cannizzaro is the disproportionation of non-enolizable aldehydes."
+      },
+      {
+        "text": "Curtius rearrangement",
+        "correct": false,
+        "why": "Curtius converts acyl azides into isocyanates."
+      }
+    ],
+    "accept": [],
+    "pattern": "3 HC≡CH --[Ni catalyst]--> Benzene is the Reppe cyclotrimerization.",
+    "source": "CHM 513 Practice Sheet Q2(b)",
+    "check": true
+  },
+  {
+    "id": "CHM513-032",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "What is a 'nitrene' intermediate in organic chemistry?",
+    "options": [
+      {
+        "text": "A neutral, univalent nitrogen species (R-N:) containing six valence electrons (one single bond and two non-bonding electron pairs)",
+        "correct": true,
+        "why": "Nitrenes are the nitrogen analogs of carbenes, possessing a neutral univalent nitrogen atom with a sextet of valence electrons."
+      },
+      {
+        "text": "A stable salt containing a nitrate anion",
+        "correct": false,
+        "why": "This is an inorganic nitrate salt."
+      },
+      {
+        "text": "A five-membered aromatic ring containing two nitrogen atoms",
+        "correct": false,
+        "why": "This is imidazole or pyrazole."
+      },
+      {
+        "text": "A trivalent nitrogen with an octet of electrons",
+        "correct": false,
+        "why": "Trivalent octet nitrogen describes ordinary amines."
+      }
+    ],
+    "accept": [],
+    "pattern": "Nitrene = neutral univalent nitrogen intermediate with 6 valence electrons (R-N:).",
+    "source": "CHM 513 Summary p.3",
+    "check": false
+  },
+  {
+    "id": "CHM513-033",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "How do singlet carbenes differ from triplet carbenes in electron spin configuration?",
+    "options": [
+      {
+        "text": "Singlet carbenes have an sp2-hybridized carbon with paired electrons in one orbital (spin = 0, diamagnetic); triplet carbenes have two unpaired electrons with parallel spins in separate p/sp2 orbitals (spin = 1, paramagnetic)",
+        "correct": true,
+        "why": "Singlet carbenes add to alkenes stereospecifically in a concerted fashion; triplet carbenes add stepwise via diradicals."
+      },
+      {
+        "text": "Singlet carbenes have 8 electrons, while triplet carbenes have 6",
+        "correct": false,
+        "why": "Both carbenes have 6 valence electrons."
+      },
+      {
+        "text": "Triplet carbenes are always positively charged",
+        "correct": false,
+        "why": "Both are neutral divalent species."
+      },
+      {
+        "text": "Singlet carbenes are non-polar solids",
+        "correct": false,
+        "why": "Carbenes are transient reactive intermediates."
+      }
+    ],
+    "accept": [],
+    "pattern": "Singlet carbene: paired electrons, sp2, diamagnetic; Triplet carbene: unpaired parallel electrons, paramagnetic.",
+    "source": "CHM 513 Summary p.2",
+    "check": false
+  },
+  {
+    "id": "CHM513-034",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Sodium borohydride (NaBH4) rapidly reduces esters to primary alcohols in ethanol at room temperature.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "NaBH4 is unreactive toward esters under standard conditions; LiAlH4 is required to reduce esters."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Esters are resistant to reduction by NaBH4 at room temperature."
+      }
+    ],
+    "accept": [],
+    "pattern": "NaBH4 does NOT reduce esters at room temperature.",
+    "source": "CHM 513 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM513-035",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "Lithium diisopropylamide (LDA) is a bulky, non-nucleophilic base used to form kinetic enolates selectively.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "LDA's steric bulk prevents it from acting as a nucleophile, directing deprotonation to the least hindered alpha-position."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "This is the classic defining use of LDA in organic synthesis."
+      }
+    ],
+    "accept": [],
+    "pattern": "LDA is a bulky, non-nucleophilic base for kinetic enolate generation.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM513-036",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Convergent synthesis typically yields a higher overall percentage yield of the final target molecule than a linear synthesis of the same total number of steps.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "In convergent synthesis, parallel branches minimize the number of sequential steps on any single chain, dramatically reducing cumulative yield loss."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "Convergent routes consistently give higher overall yields than linear sequences."
+      }
+    ],
+    "accept": [],
+    "pattern": "Convergent synthesis produces higher overall yield than linear synthesis.",
+    "source": "CHM 513 Summary p.1",
+    "check": false
+  },
+  {
+    "id": "CHM513-037",
+    "topic": "synthetic reagents and oxidations",
+    "type": "fill",
+    "question": "What reagent is commonly abbreviated as NBS and used for selective allylic bromination?",
+    "options": [],
+    "accept": [
+      "N-bromosuccinimide",
+      "N-Bromosuccinimide",
+      "N bromosuccinimide"
+    ],
+    "why": "NBS stands for N-bromosuccinimide.",
+    "pattern": "NBS = N-bromosuccinimide.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(ii)",
+    "check": true
+  },
+  {
+    "id": "CHM513-038",
+    "topic": "synthetic reagents and oxidations",
+    "type": "fill",
+    "question": "What explosive gas with formula CH2N2 is used to convert carboxylic acids into methyl esters?",
+    "options": [],
+    "accept": [
+      "diazomethane"
+    ],
+    "why": "Diazomethane (CH2N2) converts carboxylic acids smoothly into methyl esters with N2 as byproduct.",
+    "pattern": "CH2N2 is diazomethane.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM513-039",
+    "topic": "synthetic reagents and oxidations",
+    "type": "fill",
+    "question": "What reducing reagent system consisting of sodium borohydride and cerium(III) chloride selectively reduces enones to allylic alcohols?",
+    "options": [],
+    "accept": [
+      "Luche reduction",
+      "Luche",
+      "Luche reagent"
+    ],
+    "why": "The Luche reduction uses NaBH4 + CeCl3 to effect selective 1,2-reduction of alpha,beta-unsaturated ketones.",
+    "pattern": "NaBH4 + CeCl3 is the Luche reduction.",
+    "source": "CHM 513 Exam 2025/2026 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM513-040",
+    "topic": "synthesis strategy and classification",
+    "type": "fill",
+    "question": "What type of synthesis starts with a complex natural precursor closely related to the target molecule (such as synthesizing progesterone from diosgenin)?",
+    "options": [],
+    "accept": [
+      "partial synthesis",
+      "semi-synthesis",
+      "semisynthesis"
+    ],
+    "why": "Partial synthesis (semi-synthesis) begins with an advanced natural product precursor.",
+    "pattern": "Synthesis starting from a complex natural precursor is partial synthesis (semi-synthesis).",
+    "source": "CHM 513 Summary p.1",
+    "check": false
+  },
+  {
+    "id": "CHM513-041",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What reagents are standardly used to protect a ketone or aldehyde as a stable cyclic acetal (or ketal), and what conditions are used for its deprotection?",
+    "options": [
+      {
+        "text": "Protection: Ethylene glycol [HO-CH2CH2-OH] with catalytic acid (p-TsOH); Deprotection: Aqueous acid (H3O+)",
+        "correct": true,
+        "why": "Cyclic 1,3-dioxolanes resist bases, nucleophiles, organometallics, and hydrides, but hydrolyze cleanly back to the carbonyl in dilute aqueous acid."
+      },
+      {
+        "text": "Protection: Sodium hydroxide; Deprotection: Liquid ammonia",
+        "correct": false,
+        "why": "Acetals are formed under acid catalysis, not strong base."
+      },
+      {
+        "text": "Protection: Thionyl chloride; Deprotection: Hydrogen gas",
+        "correct": false,
+        "why": "SOCl2 converts alcohols to chlorides."
+      },
+      {
+        "text": "Protection: Potassium permanganate; Deprotection: Ozone",
+        "correct": false,
+        "why": "KMnO4 and ozone are strong oxidants."
+      }
+    ],
+    "accept": [],
+    "pattern": "Carbonyl protection: Ethylene glycol + acid -> 1,3-dioxolane; Deprotection: H3O+.",
+    "source": "CHM 513 Summary p.1",
+    "check": true
+  },
+  {
+    "id": "CHM513-042",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "Which reagent is used to cleave tert-butyldimethylsilyl (TBDMS) ether protecting groups from alcohols with high selectivity under mild conditions?",
+    "options": [
+      {
+        "text": "Tetrabutylammonium fluoride (TBAF)",
+        "correct": true,
+        "why": "Fluoride has an exceptionally strong thermodynamic affinity for silicon (Si-F bond energy ~576 kJ/mol), cleanly cleaving silyl ethers to regenerate alcohols."
+      },
+      {
+        "text": "Sodium metal in liquid ammonia",
+        "correct": false,
+        "why": "Birch reduction conditions do not selectively cleave silyl ethers."
+      },
+      {
+        "text": "Lithium aluminium hydride",
+        "correct": false,
+        "why": "Silyl ethers are completely resistant to LiAlH4."
+      },
+      {
+        "text": "Chlorine gas in carbon tetrachloride",
+        "correct": false,
+        "why": "Halogens halogenate double bonds rather than cleaving silyl ethers."
+      }
+    ],
+    "accept": [],
+    "pattern": "TBDMS silyl ether deprotection uses fluoride ion (TBAF) due to high Si-F bond strength.",
+    "source": "CHM 513 Summary p.1",
+    "check": true
+  },
+  {
+    "id": "CHM513-043",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "Under what conditions is the THERMODYNAMIC enolate of an unsymmetrical ketone (such as 2-methylcyclohexanone) selectively formed?",
+    "options": [
+      {
+        "text": "Using a smaller base (e.g. NaOEt or KOtBu) at higher temperature (e.g. 25 °C) under reversible, equilibrating conditions to yield the more substituted enolate",
+        "correct": true,
+        "why": "Thermodynamic enolates feature the more substituted, more stable carbon-carbon double bond, formed when proton transfer is reversible."
+      },
+      {
+        "text": "Using LDA at -78 °C in THF",
+        "correct": false,
+        "why": "LDA at -78 °C yields the less substituted kinetic enolate."
+      },
+      {
+        "text": "Using concentrated sulfuric acid at 100 °C",
+        "correct": false,
+        "why": "Strong acid causes condensation and dehydration."
+      },
+      {
+        "text": "Using methylmagnesium bromide",
+        "correct": false,
+        "why": "Grignard reagents add to carbonyls rather than generating enolates cleanly."
+      }
+    ],
+    "accept": [],
+    "pattern": "Thermodynamic enolate: smaller base, higher temperature, equilibrating conditions -> more substituted enolate.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM513-044",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "In the Stork enamine synthesis, why are enamines (formed from ketones and secondary amines like pyrrolidine) used for alpha-alkylation instead of direct ketone enolate alkylation?",
+    "options": [
+      {
+        "text": "Enamines act as neutral, nucleophilic enolate equivalents that undergo clean mono-alkylation with primary halides, avoiding the common pitfalls of polyalkylation and self-condensation",
+        "correct": true,
+        "why": "Enamines are moderately nucleophilic at the beta-carbon; after alkylation, aqueous acid hydrolysis unmasks the mono-alkylated ketone in high yield."
+      },
+      {
+        "text": "Enamines are completely unreactive to alkyl halides",
+        "correct": false,
+        "why": "Enamines readily react with reactive alkyl halides."
+      },
+      {
+        "text": "Enamines permanently eliminate the carbonyl oxygen",
+        "correct": false,
+        "why": "Aqueous acid cleanly restores the carbonyl group."
+      },
+      {
+        "text": "Enamines are only stable at 500 °C",
+        "correct": false,
+        "why": "Enamines are prepared and reacted at ambient or reflux temperatures."
+      }
+    ],
+    "accept": [],
+    "pattern": "Stork enamine synthesis: ketone + secondary amine -> enamine -> monoalkylation -> hydrolysis.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM513-045",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "What classic ring-forming sequence constitutes the Robinson annulation?",
+    "options": [
+      {
+        "text": "A Michael conjugate addition of an enolate to an alpha,beta-unsaturated ketone (like methyl vinyl ketone, MVK) followed by an intramolecular aldol condensation to form a cyclohexenone ring",
+        "correct": true,
+        "why": "Sir Robert Robinson developed this tandem Michael addition / intramolecular aldol sequence to construct fused six-membered cyclohexenone rings in steroid synthesis."
+      },
+      {
+        "text": "A Diels-Alder cycloaddition followed by epoxidation",
+        "correct": false,
+        "why": "Robinson annulation is an enolate conjugate addition and aldol condensation."
+      },
+      {
+        "text": "Friedel-Crafts acylation of benzene with an acid chloride",
+        "correct": false,
+        "why": "Friedel-Crafts is an electrophilic aromatic substitution."
+      },
+      {
+        "text": "Photolysis of diazomethane in liquid nitrogen",
+        "correct": false,
+        "why": "This generates carbene, not a cyclohexenone ring."
+      }
+    ],
+    "accept": [],
+    "pattern": "Robinson annulation = Michael conjugate addition + Intramolecular aldol condensation -> Cyclohexenone.",
+    "source": "CHM 513 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM513-046",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "In the Baeyer-Villiger oxidation of unsymmetrical ketones using a peroxyacid (R-CO-R' + mCPBA -> ester), what is the correct order of migratory aptitude of organic groups?",
+    "options": [
+      {
+        "text": "Tertiary alkyl > Secondary alkyl ≈ Cyclohexyl > Phenyl (Aryl) > Primary alkyl > Methyl",
+        "correct": true,
+        "why": "Groups that can better stabilize a partial positive charge in the bridgehead transition state migrate preferentially: tertiary alkyl migrates fastest, methyl migrates slowest."
+      },
+      {
+        "text": "Methyl > Primary alkyl > Secondary alkyl > Tertiary alkyl",
+        "correct": false,
+        "why": "Methyl has the lowest migratory aptitude in Baeyer-Villiger oxidation."
+      },
+      {
+        "text": "Primary alkyl > Aryl > Tertiary alkyl",
+        "correct": false,
+        "why": "Tertiary and secondary alkyl groups migrate far faster than primary."
+      },
+      {
+        "text": "All organic groups migrate at strictly identical rates",
+        "correct": false,
+        "why": "Migratory aptitude is highly regioselective."
+      }
+    ],
+    "accept": [],
+    "pattern": "Baeyer-Villiger migratory aptitude: 3° alkyl > 2° alkyl ≈ Phenyl > 1° alkyl > Methyl.",
+    "source": "CHM 513 Summary p.2",
+    "check": true
+  },
+  {
+    "id": "CHM513-047",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Organolithium reagents (RLi) add to alpha,beta-unsaturated ketones almost exclusively via conjugate 1,4-addition.",
+    "options": [
+      {
+        "text": "True",
+        "correct": false,
+        "why": "Organolithiums are very hard nucleophiles and undergo direct 1,2-addition at the carbonyl carbon."
+      },
+      {
+        "text": "False",
+        "correct": true,
+        "why": "Organolithiums are hard nucleophiles and undergo 1,2-addition; soft organocuprates (R2CuLi) undergo 1,4-addition."
+      }
+    ],
+    "accept": [],
+    "pattern": "Organolithiums are HARD nucleophiles -> 1,2-addition, not 1,4.",
+    "source": "CHM 513 Exam 2025/2026 Q4(b)",
+    "check": false
+  },
+  {
+    "id": "CHM513-048",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "N-Bromosuccinimide (NBS) brominates allylic C-H bonds via a free-radical chain mechanism.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "NBS provides a low steady-state concentration of molecular bromine that sustains a free-radical chain reaction at the allylic position."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "NBS allylic bromination is indeed a classic free-radical chain reaction."
+      }
+    ],
+    "accept": [],
+    "pattern": "NBS allylic bromination proceeds via a free-radical chain mechanism.",
+    "source": "CHM 513 Exam 2025/2026 Q3(b)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM513-049",
+    "topic": "retrosynthetic analysis",
+    "type": "fill",
+    "question": "What is the standard name of the double-lined open arrow (=>) used in retrosynthetic analysis to symbolize a transform disconnection?",
+    "options": [],
+    "accept": [
+      "retrosynthetic arrow",
+      "retrosynthesis arrow",
+      "transform arrow"
+    ],
+    "why": "The double-lined open arrow (=>) represents a retrosynthetic transform, moving backward from target to precursors.",
+    "pattern": "The => symbol is the retrosynthetic arrow.",
+    "source": "CHM 513 Exam 2025/2026 Q2",
+    "check": true
+  },
+  {
+    "id": "CHM513-050",
+    "topic": "synthesis strategy and classification",
+    "type": "fill",
+    "question": "What type of synthesis constructs the entire target molecule exclusively from simple, commercially available chemicals that bear no prior structural relation to the target?",
+    "options": [],
+    "accept": [
+      "total synthesis"
+    ],
+    "why": "A total synthesis builds complex target molecules from basic, non-natural building blocks.",
+    "pattern": "Synthesis from simple commercial starting materials is total synthesis.",
+    "source": "CHM 513 Summary p.1",
+    "check": false
+  }
+]
