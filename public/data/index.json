@@ -18,5 +18,10 @@
     "code": "PHY202",
     "title": "Electric Circuit and Electronics — Test Drill",
     "file": "PHY202.json"
+  },
+  {
+    "code": "CHM422",
+    "title": "Physical Organic Chemistry — Test Drill",
+    "file": "CHM422.json"
   }
 ]
