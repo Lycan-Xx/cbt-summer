@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#050505">
+  <title>Offline - CBT // Field Terminal</title>
+  <style>
+    :root {
+      --bg: #050505;
+      --surface: #0B0A08;
+      --amber: #F5A623;
+      --text: #EDE8DC;
+      --text-dim: #ADA698;
+    }
+    
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    
+    html {
+      background: var(--bg);
+      color-scheme: dark;
+    }
+    
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: system-ui, -apple-system, "Segoe UI", "Roboto", sans-serif;
+      line-height: 1.5;
+    }
+    
+    .offline-container {
+      max-width: 500px;
+      text-align: center;
+      padding: 40px 24px;
+      border: 1px solid rgba(245, 166, 35, 0.22);
+      background: linear-gradient(180deg, rgba(245, 166, 35, 0.025), transparent 180px), var(--surface);
+    }
+    
+    .offline-icon {
+      font-size: 48px;
+      margin-bottom: 16px;
+      opacity: 0.7;
+    }
+    
+    h1 {
+      font-size: 1.75rem;
+      margin-bottom: 12px;
+      color: var(--amber);
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    
+    p {
+      color: var(--text-dim);
+      margin-bottom: 24px;
+      font-size: 0.95rem;
+    }
+    
+    .status {
+      display: inline-block;
+      padding: 10px 16px;
+      border: 1px solid rgba(245, 166, 35, 0.44);
+      background: rgba(245, 166, 35, 0.08);
+      color: var(--amber);
+      font-family: "Courier New", monospace;
+      font-size: 0.85rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 2px;
+    }
+  </style>
+</head>
+<body>
+  <div class="offline-container">
+    <div class="offline-icon">📡</div>
+    <h1>No Connection</h1>
+    <p>You are currently offline. Some features may be unavailable.</p>
+    <div class="status">OFFLINE MODE</div>
+    <p style="margin-top: 24px; font-size: 0.85rem;">Check your internet connection and try again.</p>
+  </div>
+</body>
+</html>

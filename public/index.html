@@ -6,6 +6,11 @@
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#050505">
   <title>CBT // Field Terminal</title>
+  <link rel="manifest" href="manifest.json">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="CBT // Field Terminal">
+  <link rel="apple-touch-icon" href="apple-icon-180.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -65,5 +70,20 @@
   </div>
 
   <script src="app.js" defer></script>
+  
+  <script>
+    // Service Worker Registration
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => {
+        navigator.serviceWorker.register('service-worker.js')
+          .then((registration) => {
+            console.log('Service Worker registered successfully:', registration);
+          })
+          .catch((error) => {
+            console.warn('Service Worker registration failed:', error);
+          });
+      });
+    }
+  </script>
 </body>
 </html>
