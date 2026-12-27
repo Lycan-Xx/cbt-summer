@@ -1844,6 +1844,28 @@ button {
   .question-actions .btn {
     max-width: none;
   }
+  
+  .mock-actions {
+    gap: 6px;
+    justify-content: center;
+    margin-top: 2px;
+  }
+  
+  .mock-actions .btn {
+    min-height: 40px;
+    padding: 8px 10px;
+    font-size: 0.6rem;
+    max-width: 240px;
+  }
+  
+  .question-panel {
+    gap: clamp(10px, 1.8vw, 14px);
+    padding: clamp(10px, 2.5vw, 16px);
+  }
+  
+  .text-input {
+    height: 44px;
+  }
 }
 
 @media (max-width: 360px) {
@@ -1876,17 +1898,30 @@ button {
     font-size: 0.5rem;
     padding: 0;
   }
-
   .mock-actions {
-    flex-direction: column;
+    flex-direction: row;
     gap: 6px;
+    justify-content: center;
+    margin-top: 2px;
   }
 
   .mock-actions .btn {
-    width: 100%;
+    width: auto;
     font-size: 0.6rem;
-    min-height: 44px;
-    padding: 10px 12px;
+    min-height: 36px;
+    padding: 8px 10px;
+    max-width: 180px;
+
+
+
+
+
+
+
+
+
+
+
   }
 
   .question-panel {
