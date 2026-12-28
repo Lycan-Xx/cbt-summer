@@ -4,8 +4,8 @@
 A tiny personal quiz web app for phone and PC.
 
 ## Stack
-- Plain HTML, CSS and JavaScript. No framework, build step, backend, login or AI calls.
-- Hosted on Cloudflare Pages from GitHub.
+- Plain HTML, CSS and JavaScript. No framework, build step, login or AI calls.
+- Hosted on Cloudflare Pages from GitHub, with Pages Functions + D1 (`schema.sql`, `functions/api/`) for student progress sync and analysis.
 
 ## Layout
 ```
@@ -62,7 +62,9 @@ To add a course: put its JSON in `data/`, add a line to `index.json`, commit and
 - **Mock:** 40 random questions, 30-minute timer (both editable constants), feedback only at the end.
 - Show a "verify this" tag when `check` is true.
 - `fill` answers ignore case and extra spaces.
-- Save progress in `localStorage`, keyed by question id. Phone and PC keep separate progress.
+- On first launch ask for the student's name; bind it to a generated device id in `localStorage` (`cbt.identity.v1`).
+- Save progress in `localStorage` keyed by question id, queue each answer in an outbox, and sync to D1 (`/api/register`, `/api/sync`, `/api/state`) when online. Same name on phone and PC merges progress; the server keeps an append-only `answers` log for later analysis.
+- "SWITCH" on the courses screen clears local state (after flushing the outbox) so another student can use the same device.
 
 ## UI
 Mobile first, large tap targets, dark mode from system setting. Keys 1 to 4 and Enter work on PC.

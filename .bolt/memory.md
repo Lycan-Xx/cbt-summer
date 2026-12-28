@@ -29,6 +29,13 @@
 - Implementation detail: each answered question result stores its own option order (not a single shared shuffle order) so resume restores identical answer layouts; restore logic was updated to match after a broken edit was repaired.
 - Session-saving auth/secrets, if any, belong in secure storage — never in code or memory.
 
+## Progress sync & analysis
+
+- Identity: name entered once on first launch, bound to a generated `deviceId` in `localStorage` (`cbt.identity.v1`). Same name on another device attaches to the same student; "SWITCH" on the courses screen flushes the outbox, clears local state, and re-prompts.
+- Storage: Cloudflare D1 `cbt-progress` (binding `DB`), tables `students`, `devices`, `answers` (append-only event log with `event_id` UNIQUE for idempotency), `progress` (per student+question box/due, last-write-wins by `updated_at`).
+- API: `functions/api/register.js`, `sync.js`, `state.js`. Frontend keeps `localStorage` + a localStorage outbox (`cbt.outbox.v1`) and flushes batches on debounce, `online`, `visibilitychange`, and `pagehide` (keepalive). Service worker skips `/api/*`.
+- Schema lives in `schema.sql`; D1 binding also declared in `wrangler.toml` and set on the Pages project (production + preview). `schema.sql` is the source of truth for DB structure changes.
+
 ## Open questions & assumptions
 
 - Resume-on-refresh behavior was verified syntactically but not clicked through live; assumes a mid-session refresh on a phone works as designed — user should confirm.
