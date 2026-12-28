@@ -242,7 +242,7 @@
     "id": "CHM422-009",
     "topic": "nucleophilicity and solvent effects",
     "type": "mcq",
-    "question": "Which of the following correctly arranges the species in order of INCREASING nucleophilicity in protic solution as given on the departmental examination key?",
+    "question": "Which option orders the species from least to most nucleophilic in a protic solvent, as in the departmental exam key?",
     "options": [
       {
         "text": "H2O < ROH < RCOO- < OH- < RNH2 < NH2- < R3C-",
@@ -562,7 +562,7 @@
     "id": "CHM422-019",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
-    "question": "What is the nucleophilic substitution internal (SNi) mechanism, and what unique stereochemical result does it produce in the reaction of chiral alcohols with thionyl chloride (SOCl2) in non-polar ether solvents?",
+    "question": "When a chiral alcohol reacts with SOCl2 in a non-polar ether solvent, what SNi mechanism occurs and what stereochemical result does it produce?",
     "options": [
       {
         "text": "It proceeds via an internal chlorosulfite ester intermediate with concerted frontside delivery, giving clean RETENTION of stereochemical configuration",
@@ -594,10 +594,10 @@
     "id": "CHM422-020",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
-    "question": "Why do vinyl halides (CH2=CH-X) and aryl halides (Ar-X) exhibit exceptionally low reactivity toward both SN1 and SN2 substitution reactions?",
+    "question": "Why are vinyl halides (CH2=CH-X) and aryl halides (Ar-X) very unreactive in both SN1 and SN2 reactions?",
     "options": [
       {
-        "text": "The C-X bond involves an sp2 carbon with partial double-bond character (stronger bond), backside attack is sterically and geometrically blocked for SN2, and vinyl/aryl carbocations are too high in energy to form for SN1",
+        "text": "Their C-X bonds are stronger because they have partial double-bond character. Backside attack is blocked in SN2, and the carbocations needed for SN1 are very unstable.",
         "correct": true,
         "why": "The sp2 C-X bond is shorter and stronger due to resonance donation; backside approach requires penetrating the pi electron cloud or benzene ring; and sp-hybridized vinyl/phenyl cations are extremely unstable."
       },
@@ -804,7 +804,7 @@
     "question": "Why did Hammett select benzoic acid as the universal reference compound for defining substituent constants?",
     "options": [
       {
-        "text": "The rigid benzene ring prevents conformational flexing, and substituents at meta and para positions are held far enough from the carboxyl group to eliminate direct steric interactions",
+        "text": "The benzene ring is rigid, and meta or para substituents are far from the carboxyl group, limiting direct steric interactions.",
         "correct": true,
         "why": "Meta and para substituents exert purely electronic (inductive and resonance) effects on the -COOH group without steric hindrance, providing reproducible and systematic electronic parameters."
       },
@@ -865,7 +865,7 @@
     "id": "CHM422-029",
     "topic": "hammett equation and lfer",
     "type": "mcq",
-    "question": "For a reaction with reaction constant rho = +2.5, how will a para-nitro substituent (sigma_p = +0.78) affect the reaction rate compared to hydrogen (sigma = 0)?",
+    "question": "For rho = +2.5, how does para-nitro (sigma_p = +0.78) affect the rate compared with hydrogen (sigma = 0)?",
     "options": [
       {
         "text": "It increases the rate by a factor of nearly 100 (log(k_X/k_H) = 1.95 => rate increases ~89 times)",
@@ -979,7 +979,7 @@
     "id": "CHM422-033",
     "topic": "pericyclic and radical reactions",
     "type": "mcq",
-    "question": "In the ground state of 1,3,5-hexatriene (a 6 pi-electron conjugated system with molecular orbitals psi1 through psi6), which orbital is the Highest Occupied Molecular Orbital (HOMO)?",
+    "question": "In ground-state 1,3,5-hexatriene (6 pi electrons; orbitals psi1 to psi6), which orbital is the HOMO?",
     "options": [
       {
         "text": "psi3",
@@ -1011,7 +1011,7 @@
     "id": "CHM422-034",
     "topic": "pericyclic and radical reactions",
     "type": "mcq",
-    "question": "According to the Woodward-Hoffmann rules, what rotational mode governs the thermal versus photochemical electrocyclic ring closure of a 6 pi-electron system?",
+    "question": "For a 6-pi-electron system, which rotation occurs during electrocyclic ring closure with heat, and which with light?",
     "options": [
       {
         "text": "Thermal is DISROTATORY; Photochemical is CONROTATORY",
@@ -1046,7 +1046,7 @@
     "question": "What is the fundamental distinction between homolytic and heterolytic bond fission?",
     "options": [
       {
-        "text": "In homolytic fission, each departing atom retains one electron (forming neutral free radicals); in heterolytic fission, one atom takes both electrons (forming a cation and an anion)",
+        "text": "Homolytic fission splits the bond electrons evenly, forming two radicals. Heterolytic fission gives both electrons to one atom, forming a cation and an anion.",
         "correct": true,
         "why": "Homolysis: A-B -> A· + B· (radicals, symmetrical cleavage). Heterolysis: A-B -> A+ + :B- (ions, unsymmetrical cleavage)."
       },
@@ -1203,7 +1203,7 @@
     "id": "CHM422-041",
     "topic": "hammett equation and lfer",
     "type": "mcq",
-    "question": "Given that the ionization constant of unsubstituted benzoic acid in water is K0 = 0.010, the Hammett reaction constant is rho = +1.00, and the substituent constant for para-nitro is sigma_p = +0.78, what is the ionization constant (K_X) of para-nitrobenzoic acid?",
+    "question": "Calculate Kx for para-nitrobenzoic acid using K0 = 0.010, rho = +1.00, and sigma_p = +0.78.",
     "options": [
       {
         "text": "0.0603",
@@ -1235,7 +1235,7 @@
     "id": "CHM422-042",
     "topic": "hammett equation and lfer",
     "type": "mcq",
-    "question": "For a substituent with a negative substituent constant such as para-methoxy (sigma_p = -0.27), and K0 = 0.010 for benzoic acid with rho = +1.00, what is the ionization constant K_X of para-methoxybenzoic acid?",
+    "question": "Calculate Kx for para-methoxybenzoic acid using K0 = 0.010, rho = +1.00, and sigma_p = -0.27.",
     "options": [
       {
         "text": "0.00537",
@@ -1334,7 +1334,7 @@
     "question": "Why do carbocation rearrangements (such as 1,2-hydride and 1,2-alkyl shifts) readily take place during SN1 reactions, but NOT during SN2 reactions?",
     "options": [
       {
-        "text": "SN1 generates a discrete, planar carbocation intermediate that has sufficient lifetime to rearrange to a more stable carbocation before nucleophilic attack, whereas SN2 is concerted with no intermediate",
+        "text": "SN1 forms a carbocation that can rearrange before the nucleophile attacks. SN2 happens in one step and has no carbocation intermediate.",
         "correct": true,
         "why": "In SN2, nucleophile addition and leaving group departure occur simultaneously, leaving no free carbocation intermediate that could undergo rearrangement."
       },
@@ -1395,7 +1395,7 @@
     "id": "CHM422-047",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
-    "question": "In the Friedel-Crafts alkylation of benzene (Assignment Q2): Step I: R-Cl + AlCl3 -> AlCl4- + R+ (fast); Step II: R+ + C6H6 -> C6H5(R)H+ (slow); Step III: C6H5(R)H+ + AlCl4- -> C6H5R + HCl + AlCl3 (fast). What is the rate law for this reaction?",
+    "question": "In Friedel-Crafts alkylation, R+ forms quickly from R-Cl and AlCl3, then reacts slowly with benzene. If the first step is a fast pre-equilibrium, what rate law follows?",
     "options": [
       {
         "text": "Rate = k * [R+] * [C6H6] = k' * [R-Cl] * [AlCl3] * [C6H6]",
@@ -1459,7 +1459,7 @@
     "id": "CHM422-049",
     "topic": "pericyclic and radical reactions",
     "type": "mcq",
-    "question": "According to the Woodward-Hoffmann rules, the thermal electrocyclic ring opening of cis-3,4-dimethylcyclobutene (a 4 pi-electron system) proceeds via which stereospecific rotational mode?",
+    "question": "When cis-3,4-dimethylcyclobutene (a 4-pi-electron system) opens with heat, which stereospecific rotation occurs?",
     "options": [
       {
         "text": "CONROTATORY (both methyl groups rotate in the same direction)",
@@ -1491,10 +1491,10 @@
     "id": "CHM422-050",
     "topic": "pericyclic and radical reactions",
     "type": "mcq",
-    "question": "According to Hammond's Postulate, why is free-radical bromination of alkanes much more regioselective for tertiary C-H bonds than free-radical chlorination?",
+    "question": "Why is radical bromination more selective for tertiary C-H bonds than radical chlorination, according to Hammond's postulate?",
     "options": [
       {
-        "text": "Hydrogen abstraction by bromine radical is endothermic, leading to a 'late' transition state that closely resembles the stable tertiary radical, whereas chlorine abstraction is exothermic with an 'early' reactant-like transition state",
+        "text": "Bromine abstracts H endothermically, so its late transition state resembles the radical product and favors stable tertiary radicals. Chlorine abstracts H exothermically, giving an early, reactant-like transition state and less selectivity.",
         "correct": true,
         "why": "Hammond's Postulate states that in endothermic steps (bromination), the transition state resembles the radical products, maximizing radical stability differences (3° >> 2° >> 1°)."
       },
@@ -1722,7 +1722,7 @@
     "id": "CHM422-060",
     "topic": "reaction profiles and kinetics",
     "type": "fill",
-    "question": "What famous kinetic equation relates the rate constant of a reaction to its Gibbs free energy of activation, Boltzmann's constant, and Planck's constant?",
+    "question": "Which equation relates a reaction's rate constant to its Gibbs free energy of activation, Boltzmann's constant, and Planck's constant?",
     "options": [],
     "accept": [
       "Eyring equation",

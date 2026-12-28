@@ -195,7 +195,7 @@
     "id": "CHM423-007",
     "topic": "classification and bonding",
     "type": "mcq",
-    "question": "How does pi-backbonding from a transition metal into the pi-antibonding (pi*) orbital of carbon monoxide affect the C-O bond strength and stretching frequency?",
+    "question": "How does metal-to-CO pi-backbonding affect the C-O bond strength and stretching frequency?",
     "options": [
       {
         "text": "It weakens the C-O bond, lengthening it and lowering its infrared stretching frequency (nu_CO)",
@@ -313,7 +313,7 @@
     "id": "CHM423-011",
     "topic": "classification and bonding",
     "type": "fill",
-    "question": "What term describes the bonding model consisting of ligand-to-metal sigma-donation and metal-to-ligand pi-backdonation in transition metal alkene complexes?",
+    "question": "What is the name of the bonding model in alkene complexes that combines ligand-to-metal sigma-donation with metal-to-ligand pi-backdonation?",
     "options": [],
     "accept": [
       "Dewar-Chatt-Duncanson",
@@ -553,7 +553,7 @@
     "id": "CHM423-019",
     "topic": "18-electron rule and counting",
     "type": "mcq",
-    "question": "Square-planar complexes of d8 transition metals (such as Rh(I), Ir(I), Pd(II), and Pt(II)) typically deviate from the 18-electron rule and are stable with how many valence electrons?",
+    "question": "How many valence electrons are typical for square-planar d8 complexes of Rh(I), Ir(I), Pd(II), or Pt(II), which do not follow the 18-electron rule?",
     "options": [
       {
         "text": "16 electrons",
@@ -1446,7 +1446,7 @@
     "id": "CHM423-048",
     "topic": "catalysis and reactions",
     "type": "fill",
-    "question": "What industrial process uses a heterogeneous or homogeneous titanium-aluminium catalyst system (e.g. TiCl4 and Al(C2H5)3) to polymerize ethylene and propylene?",
+    "question": "Which industrial process uses Ti/Al catalysts, such as TiCl4 and Al(C2H5)3, to polymerize ethylene and propylene?",
     "options": [],
     "accept": [
       "Ziegler-Natta",
@@ -1591,7 +1591,7 @@
     "id": "CHM423-053",
     "topic": "18-electron rule and counting",
     "type": "mcq",
-    "question": "In the neutral electron counting method, how many electrons are contributed by a linear nitrosyl (M-N≡O) ligand versus a bent nitrosyl (M-N=O) ligand?",
+    "question": "In neutral electron counting, how many electrons does a linear nitrosyl (M-N≡O) contribute, compared with a bent nitrosyl (M-N=O)?",
     "options": [
       {
         "text": "Linear NO donates 3 electrons; bent NO donates 1 electron",

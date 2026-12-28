@@ -6,7 +6,7 @@
     "question": "What is the primary conceptual definition of retrosynthetic analysis (retrosynthesis) developed by E. J. Corey?",
     "options": [
       {
-        "text": "A problem-solving technique for planning organic syntheses by logically breaking down a target molecule into simpler precursor structures (synthons) via hypothetical bond disconnections",
+        "text": "A way to plan a synthesis by working backward: disconnect bonds in the target molecule to identify simpler precursor synthons.",
         "correct": true,
         "why": "Retrosynthesis works backward from the target molecule (TM) to readily available starting materials using transform disconnections (represented by the double-lined open arrow =>)."
       },
@@ -38,7 +38,7 @@
     "question": "What is the difference between a 'synthon' and a 'synthetic equivalent' in retrosynthetic analysis?",
     "options": [
       {
-        "text": "A synthon is an idealized, often charged fragment resulting from a bond disconnection; a synthetic equivalent is the real, neutral chemical reagent that provides that synthon in the laboratory",
+        "text": "A synthon is an idealized fragment, often charged, from a bond disconnection. A synthetic equivalent is a real reagent used in the lab to provide that fragment.",
         "correct": true,
         "why": "For example, the carbanion synthon R- is an idealized conceptual fragment, whereas its real synthetic equivalent is an organolithium (R-Li) or Grignard reagent (R-MgX)."
       },
@@ -67,7 +67,7 @@
     "id": "CHM513-003",
     "topic": "retrosynthetic analysis",
     "type": "mcq",
-    "question": "What are the logical precursor starting materials obtained by the 1,3-difunctional retrosynthetic disconnection of 4-hydroxy-4-phenylbutan-2-one [CH3-CO-CH2-CH(OH)-Ph]?",
+    "question": "For the 1,3-difunctional retrosynthetic disconnection of 4-hydroxy-4-phenylbutan-2-one (CH3-CO-CH2-CH(OH)-Ph), which starting materials are suggested?",
     "options": [
       {
         "text": "Acetone (CH3COCH3) and benzaldehyde (PhCHO) via an Aldol disconnection",
@@ -99,7 +99,7 @@
     "id": "CHM513-004",
     "topic": "retrosynthetic analysis",
     "type": "mcq",
-    "question": "In the retrosynthetic analysis of 1-(aminomethyl)cyclohexan-1-ol, which key intermediate and starting material provide the required 1,2-amino alcohol framework?",
+    "question": "For 1-(aminomethyl)cyclohexan-1-ol, which key intermediate and starting material can provide the 1,2-amino alcohol framework?",
     "options": [
       {
         "text": "Reduction of a cyanohydrin intermediate derived from cyclohexanone and hydrogen cyanide (HCN)",
@@ -166,7 +166,7 @@
     "question": "Why is lithium aluminium hydride (LiAlH4) a far more powerful nucleophilic reducing agent than sodium borohydride (NaBH4)?",
     "options": [
       {
-        "text": "Aluminium is less electronegative than boron, making the Al-H bond significantly more polarized (more hydridic), and Li+ is a harder Lewis acid that coordinates strongly to carbonyl oxygen",
+        "text": "Aluminium is less electronegative than boron, so Al-H bonds make hydride more available. Li+ can also coordinate strongly to the carbonyl oxygen.",
         "correct": true,
         "why": "Al (chi = 1.61) donates electron density to hydrogen more than B (chi = 2.04), giving Al-H much greater hydridic character; Li+ also coordinates more strongly to carbonyl oxygens than Na+."
       },
@@ -259,7 +259,7 @@
     "id": "CHM513-009",
     "topic": "hydride reductions and chemoselectivity",
     "type": "mcq",
-    "question": "Why can beta-aryl-alpha,beta-unsaturated carbonyl compounds (like cinnamaldehyde or chalcone) undergo reduction of their carbon-carbon double bond by LiAlH4, unlike isolated alkenes?",
+    "question": "Why can LiAlH4 reduce the C=C bond in beta-aryl alpha,beta-unsaturated carbonyl compounds, such as cinnamaldehyde or chalcone, but not in isolated alkenes?",
     "options": [
       {
         "text": "The beta-carbon is conjugated with both the carbonyl and the aryl ring, making it a sufficiently soft electrophilic site for conjugate 1,4-hydride addition",
@@ -515,7 +515,7 @@
     "id": "CHM513-017",
     "topic": "hsab and conjugate addition",
     "type": "mcq",
-    "question": "According to the Hard and Soft Acids and Bases (HSAB) principle, what are the two electrophilic sites in an alpha,beta-unsaturated carbonyl compound (e.g. R-CH=CH-C(=O)R')?",
+    "question": "Under the HSAB principle, what are the two electrophilic sites in an alpha,beta-unsaturated carbonyl compound (R-CH=CH-C(=O)R')?",
     "options": [
       {
         "text": "The carbonyl carbon (C=O) is a HARD electrophilic center; the beta-carbon (C=C) is a SOFT electrophilic center",
@@ -547,7 +547,7 @@
     "id": "CHM513-018",
     "topic": "hsab and conjugate addition",
     "type": "mcq",
-    "question": "What type of addition occurs when a HARD nucleophile (such as an organolithium R-Li or Grignard reagent R-MgX) reacts with an alpha,beta-unsaturated enone?",
+    "question": "Does a hard nucleophile (R-Li or R-MgX) add 1,2 or 1,4 to an alpha,beta-unsaturated enone?",
     "options": [
       {
         "text": "Direct 1,2-addition at the hard carbonyl carbon, yielding an allylic alcohol after workup",
@@ -611,7 +611,7 @@
     "id": "CHM513-020",
     "topic": "hsab and conjugate addition",
     "type": "mcq",
-    "question": "What product is formed when 4-phenylbut-3-en-2-one (C6H5-CH=CH-CO-CH3) is treated with ethylmagnesium bromide (CH3CH2MgBr) in ether followed by aqueous acid workup?",
+    "question": "What product forms when 4-phenylbut-3-en-2-one (C6H5-CH=CH-CO-CH3) reacts with ethylmagnesium bromide (CH3CH2MgBr) in ether, followed by aqueous acid workup?",
     "options": [
       {
         "text": "3-Methyl-1-phenylpent-1-en-3-ol (1,2-addition product)",
@@ -646,7 +646,7 @@
     "question": "In synthetic planning, what is the fundamental distinction between a 'linear synthesis' and a 'convergent synthesis'?",
     "options": [
       {
-        "text": "In a linear synthesis, the target molecule is built step by step sequentially on a single growing chain; in a convergent synthesis, separate fragments are synthesized in parallel and coupled together near the end",
+        "text": "A linear synthesis builds the target in one sequence of steps. A convergent synthesis makes separate fragments, then joins them near the end.",
         "correct": true,
         "why": "Convergent synthesis minimizes the length of the longest linear sequence, dramatically increasing overall chemical yield."
       },
@@ -675,7 +675,7 @@
     "id": "CHM513-022",
     "topic": "synthesis strategy and classification",
     "type": "mcq",
-    "question": "If each individual step in a synthesis has an isolated yield of 90%, what is the overall yield for a 10-step LINEAR synthesis compared to a CONVERGENT synthesis whose longest linear branch is only 5 steps?",
+    "question": "Each step has a 90% yield. Compare the overall yield of a 10-step linear synthesis with a convergent synthesis whose longest branch has 5 steps.",
     "options": [
       {
         "text": "Linear overall yield is ~34.9% (0.90^10); Convergent overall yield is ~59.0% (0.90^5)",
@@ -742,7 +742,7 @@
     "question": "What are the three major selectivity challenges that must be controlled when planning an organic synthesis?",
     "options": [
       {
-        "text": "Chemoselectivity (differentiating functional groups), Regioselectivity (controlling position/orientational attack), and Stereoselectivity (controlling diastereomeric/enantiomeric 3D outcome)",
+        "text": "Chemoselectivity: choose which functional group reacts. Regioselectivity: control where the reaction occurs. Stereoselectivity: control the 3D arrangement of the products.",
         "correct": true,
         "why": "Controlling these three selectivities ensures that the desired functional group reacts at the correct site with the proper three-dimensional stereochemistry."
       },
@@ -818,7 +818,7 @@
     "id": "CHM513-027",
     "topic": "synthetic reagents and oxidations",
     "type": "mcq",
-    "question": "What is the product when propanal (CH3CH2CHO) is heated with hydrazine and potassium hydroxide in high-boiling diethylene glycol (Wolff-Kishner reduction)?",
+    "question": "What product forms when propanal (CH3CH2CHO) is heated with hydrazine and KOH in high-boiling diethylene glycol (Wolff-Kishner reduction)?",
     "options": [
       {
         "text": "Propane (CH3CH2CH3)",
@@ -946,7 +946,7 @@
     "id": "CHM513-031",
     "topic": "synthetic reagents and oxidations",
     "type": "mcq",
-    "question": "Which organometallic reaction trimers three molecules of acetylene into a benzene ring in the presence of an organonickel or transition-metal catalyst?",
+    "question": "Which reaction joins three acetylene molecules to form a benzene ring using a nickel or other transition-metal catalyst?",
     "options": [
       {
         "text": "Reppe cyclotrimerization",
@@ -1013,7 +1013,7 @@
     "question": "How do singlet carbenes differ from triplet carbenes in electron spin configuration?",
     "options": [
       {
-        "text": "Singlet carbenes have an sp2-hybridized carbon with paired electrons in one orbital (spin = 0, diamagnetic); triplet carbenes have two unpaired electrons with parallel spins in separate p/sp2 orbitals (spin = 1, paramagnetic)",
+        "text": "A singlet carbene has two paired electrons in one orbital (spin 0, diamagnetic). A triplet carbene has two unpaired, parallel-spin electrons in separate orbitals (spin 1, paramagnetic).",
         "correct": true,
         "why": "Singlet carbenes add to alkenes stereospecifically in a concerted fashion; triplet carbenes add stepwise via diradicals."
       },
@@ -1086,7 +1086,7 @@
     "id": "CHM513-036",
     "topic": "synthesis strategy and classification",
     "type": "mcq",
-    "question": "Convergent synthesis typically yields a higher overall percentage yield of the final target molecule than a linear synthesis of the same total number of steps.",
+    "question": "A convergent synthesis usually gives a higher overall yield than a linear synthesis with the same total number of steps.",
     "options": [
       {
         "text": "True",
@@ -1154,7 +1154,7 @@
     "id": "CHM513-040",
     "topic": "synthesis strategy and classification",
     "type": "fill",
-    "question": "What type of synthesis starts with a complex natural precursor closely related to the target molecule (such as synthesizing progesterone from diosgenin)?",
+    "question": "What type of synthesis starts with a complex natural compound closely related to the target, such as making progesterone from diosgenin?",
     "options": [],
     "accept": [
       "partial synthesis",
@@ -1170,7 +1170,7 @@
     "id": "CHM513-041",
     "topic": "synthetic reagents and oxidations",
     "type": "mcq",
-    "question": "What reagents are standardly used to protect a ketone or aldehyde as a stable cyclic acetal (or ketal), and what conditions are used for its deprotection?",
+    "question": "How do you protect a ketone or aldehyde as a cyclic acetal (or ketal), and what conditions remove this protecting group?",
     "options": [
       {
         "text": "Protection: Ethylene glycol [HO-CH2CH2-OH] with catalytic acid (p-TsOH); Deprotection: Aqueous acid (H3O+)",
@@ -1266,10 +1266,10 @@
     "id": "CHM513-044",
     "topic": "synthetic reagents and oxidations",
     "type": "mcq",
-    "question": "In the Stork enamine synthesis, why are enamines (formed from ketones and secondary amines like pyrrolidine) used for alpha-alkylation instead of direct ketone enolate alkylation?",
+    "question": "Why does the Stork enamine synthesis use enamines for alpha-alkylation instead of directly alkylating ketone enolates?",
     "options": [
       {
-        "text": "Enamines act as neutral, nucleophilic enolate equivalents that undergo clean mono-alkylation with primary halides, avoiding the common pitfalls of polyalkylation and self-condensation",
+        "text": "Enamines are neutral, nucleophilic enolate equivalents. They can give clean mono-alkylation with primary halides, reducing polyalkylation and self-condensation.",
         "correct": true,
         "why": "Enamines are moderately nucleophilic at the beta-carbon; after alkylation, aqueous acid hydrolysis unmasks the mono-alkylated ketone in high yield."
       },
@@ -1301,7 +1301,7 @@
     "question": "What classic ring-forming sequence constitutes the Robinson annulation?",
     "options": [
       {
-        "text": "A Michael conjugate addition of an enolate to an alpha,beta-unsaturated ketone (like methyl vinyl ketone, MVK) followed by an intramolecular aldol condensation to form a cyclohexenone ring",
+        "text": "An enolate first adds to an alpha,beta-unsaturated ketone (Michael addition). Then an intramolecular aldol condensation forms a cyclohexenone ring.",
         "correct": true,
         "why": "Sir Robert Robinson developed this tandem Michael addition / intramolecular aldol sequence to construct fused six-membered cyclohexenone rings in steroid synthesis."
       },
@@ -1330,7 +1330,7 @@
     "id": "CHM513-046",
     "topic": "synthetic reagents and oxidations",
     "type": "mcq",
-    "question": "In the Baeyer-Villiger oxidation of unsymmetrical ketones using a peroxyacid (R-CO-R' + mCPBA -> ester), what is the correct order of migratory aptitude of organic groups?",
+    "question": "In Baeyer-Villiger oxidation of an unsymmetrical ketone with a peroxyacid, which group migrates most readily?",
     "options": [
       {
         "text": "Tertiary alkyl > Secondary alkyl ≈ Cyclohexyl > Phenyl (Aryl) > Primary alkyl > Methyl",
@@ -1422,7 +1422,7 @@
     "id": "CHM513-050",
     "topic": "synthesis strategy and classification",
     "type": "fill",
-    "question": "What type of synthesis constructs the entire target molecule exclusively from simple, commercially available chemicals that bear no prior structural relation to the target?",
+    "question": "What type of synthesis builds the target entirely from simple, commercially available chemicals unrelated in structure to the target?",
     "options": [],
     "accept": [
       "total synthesis"

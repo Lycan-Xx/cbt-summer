@@ -67,12 +67,12 @@
     "id": "CHM214-003",
     "topic": "molecular geometry and bonding",
     "type": "mcq",
-    "question": "Why is the bond angle in formaldehyde (CH2=O) approximately 120°, whereas in tin(II) chloride (SnCl2) it is approximately 95°?",
+    "question": "Why is the H-C-H angle in formaldehyde (CH2=O) about 120°, but the Cl-Sn-Cl angle in tin(II) chloride (SnCl2) about 95°?",
     "options": [
       {
-        "text": "Carbon in CH2=O is sp2-hybridized with three electron domains (trigonal planar ~120°), whereas tin in SnCl2 is a heavy Period 5 element with a sterically repulsive lone pair with high s-character utilizing largely unhybridized p-orbitals (~90-95°)",
+        "text": "Formaldehyde has three electron regions around carbon, giving a trigonal-planar angle near 120°. In SnCl2, tin's bonds use mostly p orbitals, giving an angle near 95°.",
         "correct": true,
-        "why": "SnCl2 has a lone pair and two bonding pairs; the large valence s-orbital is unhybridized (inert pair effect) and bonds are formed primarily by p-orbitals near 90°, modified by Cl-Cl repulsion to 95°."
+        "why": "Carbon in formaldehyde has three electron regions, so the molecule is trigonal planar. In SnCl2, the lone pair stays mainly in tin's s orbital while the Sn-Cl bonds use mostly p orbitals, giving an angle close to 90° (about 95°)."
       },
       {
         "text": "Formaldehyde is an ionic lattice, while SnCl2 is a gas",
@@ -91,7 +91,7 @@
       }
     ],
     "accept": [],
-    "pattern": "CH2=O is sp2 trigonal planar (~120°); SnCl2 is bent with heavy atom unhybridized p-bonds (~95°).",
+    "pattern": "Formaldehyde: trigonal planar, about 120°. SnCl2: mostly p-orbital bonding gives an angle near 95°.",
     "source": "CHM 214 Exam Q1(b)",
     "check": false
   },
@@ -163,7 +163,7 @@
     "id": "CHM214-006",
     "topic": "molecular geometry and bonding",
     "type": "mcq",
-    "question": "In the Lewis structure of dichlorodifluoromethane (Freon-12, CCl2F2), how many total valence electrons and how many non-bonding lone pairs are present?",
+    "question": "In the Lewis structure of dichlorodifluoromethane (CCl2F2), how many valence electrons and lone pairs are there in total?",
     "options": [
       {
         "text": "32 valence electrons and 12 non-bonding lone pairs (3 on each halogen)",
@@ -259,7 +259,7 @@
     "id": "CHM214-009",
     "topic": "lattice energy and born-haber cycle",
     "type": "mcq",
-    "question": "In the Born-Haber cycle for the formation of one mole of aluminium oxide (Al2O3(s)) from its elements (2 Al(s) + 3/2 O2(g) -> Al2O3(s)), what is the total energy required to vaporize and ionize 2 moles of aluminium into 2 Al^3+(g) ions? (Given: heat of atomization = +324.3 kJ/mol; IE1 = +578, IE2 = +1817, IE3 = +2745 kJ/mol)",
+    "question": "In the Born-Haber cycle for Al2O3, what energy is needed to atomize and ionize 2 mol Al into 2 mol Al^3+(g)? Use: atomization = +324.3 kJ/mol; IE1 = +578, IE2 = +1817, and IE3 = +2745 kJ/mol.",
     "options": [
       {
         "text": "+10,928.6 kJ",
@@ -291,7 +291,7 @@
     "id": "CHM214-010",
     "topic": "lattice energy and born-haber cycle",
     "type": "mcq",
-    "question": "In the Born-Haber cycle for Al2O3(s), what is the total enthalpy change to convert 3/2 moles of O2(g) into 3 moles of gaseous oxide ions, 3 O^2-(g)? (Given: heat of dissociation of O2 = +249.2 kJ per mole of O atoms; EA1 = -141.4 kJ/mol; EA2 = +790.8 kJ/mol)",
+    "question": "In the Born-Haber cycle for Al2O3, what is the enthalpy change for converting 1.5 mol O2(g) into 3 mol O^2-(g)? Use: O2 dissociation = +249.2 kJ per mol of O atoms; EA1 = -141.4 and EA2 = +790.8 kJ/mol.",
     "options": [
       {
         "text": "+2,695.8 kJ",
@@ -323,7 +323,7 @@
     "id": "CHM214-011",
     "topic": "lattice energy and born-haber cycle",
     "type": "mcq",
-    "question": "Using the Born-Haber cycle with Delta H_f = -1675.7 kJ/mol and total gas-ion formation enthalpy = +13,624.4 kJ/mol, what is the lattice energy (U) of aluminium oxide (Al2O3)?",
+    "question": "Use the Born-Haber cycle to find the lattice energy (U) of Al2O3. Given: ΔHf = -1675.7 kJ/mol and total enthalpy to form the gaseous ions = +13,624.4 kJ/mol.",
     "options": [
       {
         "text": "-15,300.1 kJ/mol",
@@ -771,7 +771,7 @@
     "id": "CHM214-025",
     "topic": "ionic crystal structures",
     "type": "mcq",
-    "question": "Which of the following compounds crystallizes in the fluorite (CaF2) structure with 8:4 coordination (Ca2+ coordinated to 8 F-, and F- coordinated to 4 Ca2+)?",
+    "question": "Which compound has the fluorite (CaF2) structure, where each Ca2+ has 8 F- neighbors and each F- has 4 Ca2+ neighbors?",
     "options": [
       {
         "text": "Calcium fluoride, CaF2",
@@ -948,7 +948,7 @@
     "id": "CHM214-032",
     "topic": "unit cells and crystal systems",
     "type": "mcq",
-    "question": "Which crystal system has the lowest symmetry, with all three axes of unequal lengths and none of the interaxial angles equal to 90° (a != b != c, alpha != beta != gamma != 90°)?",
+    "question": "Which crystal system has the lowest symmetry? Its three axes have unequal lengths, and none of its angles is 90° (a != b != c; alpha, beta, gamma != 90°).",
     "options": [
       {
         "text": "Triclinic",
@@ -980,7 +980,7 @@
     "id": "CHM214-033",
     "topic": "ionic crystal structures",
     "type": "mcq",
-    "question": "According to the radius ratio rule (r+ / r-), an ionic compound with a cation-to-anion radius ratio between 0.414 and 0.732 is predicted to adopt which coordination number and geometry?",
+    "question": "By the radius-ratio rule, what coordination number and geometry are expected when r+/r- is between 0.414 and 0.732?",
     "options": [
       {
         "text": "6 (Octahedral geometry, like the NaCl rock salt structure)",
@@ -1108,7 +1108,7 @@
     "id": "CHM214-037",
     "topic": "molecular geometry and bonding",
     "type": "mcq",
-    "question": "What is the molecular geometry of chlorine trifluoride (ClF3), which has 5 electron domains around chlorine (3 bonding pairs and 2 equatorial lone pairs)?",
+    "question": "What is the molecular shape of ClF3, which has 3 bonding pairs and 2 lone pairs around chlorine?",
     "options": [
       {
         "text": "T-shaped",

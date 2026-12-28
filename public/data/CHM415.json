@@ -524,7 +524,7 @@
     "question": "According to Valence Bond Theory (VBT), why is [Co(NH3)6]3+ diamagnetic while [CoCl6]3- is paramagnetic with 4 unpaired electrons?",
     "options": [
       {
-        "text": "NH3 is a strong-field ligand that forces pairing of the 3d electrons to form a low-spin inner-orbital d2sp3 complex, while Cl- is a weak-field ligand that forms a high-spin outer-orbital sp3d2 complex",
+        "text": "NH3 is a strong-field ligand, so it pairs the 3d electrons and forms a low-spin d2sp3 complex. Cl- is weak-field, so it forms a high-spin sp3d2 complex with 4 unpaired electrons.",
         "correct": true,
         "why": "Co3+ is d6. Pairing gives (dxy)2(dyz)2(dxz)2 with zero unpaired electrons (diamagnetic, d2sp3). Unpaired d6 has 4 unpaired electrons (paramagnetic, sp3d2)."
       },
@@ -649,7 +649,7 @@
     "id": "CHM415-022",
     "topic": "f-block elements",
     "type": "mcq",
-    "question": "Why do early actinide elements (such as Th, Pa, U, Np, Pu) exhibit a wide range of oxidation states (up to +7), whereas lanthanides exhibit almost exclusively the +3 oxidation state?",
+    "question": "Why can early actinides (Th, Pa, U, Np, Pu) have many oxidation states, up to +7, while lanthanides are usually +3?",
     "options": [
       {
         "text": "The 5f, 6d, and 7s energy levels in early actinides are very close in energy, allowing all of these valence electrons to participate in bonding",
@@ -681,7 +681,7 @@
     "id": "CHM415-023",
     "topic": "f-block elements",
     "type": "mcq",
-    "question": "Why do the electronic absorption spectra of trivalent lanthanide ions (Ln3+) consist of remarkably sharp, line-like bands, unlike the broad bands of transition metal complexes?",
+    "question": "Why do Ln3+ ions have sharp, line-like absorption bands, while transition-metal complexes have broader bands?",
     "options": [
       {
         "text": "The 4f valence electrons are deeply buried and effectively shielded from the surrounding ligand crystal field by the filled outer 5s2 and 5p6 subshells",

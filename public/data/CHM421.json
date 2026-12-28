@@ -483,7 +483,7 @@
     "id": "CHM421-016",
     "topic": "nomenclature and classification",
     "type": "mcq",
-    "question": "What is the correct priority order of heteroatoms when numbering a monocyclic heterocycle containing multiple different heteroatoms according to Hantzsch-Widman rules?",
+    "question": "When numbering a monocyclic heterocycle with different heteroatoms, what priority order does the Hantzsch-Widman system use?",
     "options": [
       {
         "text": "O > S > N",
@@ -1817,7 +1817,7 @@
     "id": "CHM421-061",
     "topic": "pyrrole resonance and electrophilic substitution",
     "type": "mcq",
-    "question": "What is the product of reacting pyrrole with phosphorus oxychloride and N,N-dimethylformamide (POCl3/DMF), followed by aqueous hydrolysis (Vilsmeier-Haack reaction)?",
+    "question": "What product forms when pyrrole undergoes the Vilsmeier-Haack reaction (POCl3/DMF) followed by hydrolysis?",
     "options": [
       {
         "text": "Pyrrole-2-carboxaldehyde (2-formylpyrrole)",
@@ -1913,7 +1913,7 @@
     "id": "CHM421-064",
     "topic": "pyrrole resonance and electrophilic substitution",
     "type": "mcq",
-    "question": "In the Reimer-Tiemann reaction of pyrrole with chloroform and potassium hydroxide, what unexpected abnormal byproduct is formed alongside pyrrole-2-carboxaldehyde?",
+    "question": "In the Reimer-Tiemann reaction of pyrrole with CHCl3 and KOH, what unexpected byproduct forms alongside pyrrole-2-carboxaldehyde?",
     "options": [
       {
         "text": "3-Chloropyridine",
@@ -2137,7 +2137,7 @@
     "id": "CHM421-073",
     "topic": "benzofused heterocycles and quinoline reactivity",
     "type": "mcq",
-    "question": "What is the major organic product formed when quinoline is treated with sodium amide in liquid ammonia followed by hydrolysis [NaNH2/NH3, heat, then H2O]?",
+    "question": "What is the major product when quinoline reacts with NaNH2 in liquid NH3 with heat, then is hydrolyzed with water?",
     "options": [
       {
         "text": "2-Aminoquinoline",
@@ -2962,6 +2962,230 @@
     "why": "Two moles of acetylene (C2H2) condense with ammonia (NH3) at elevated temperatures over a catalyst to yield pyrrole and hydrogen gas.",
     "pattern": "2 HC≡CH + NH3 -> pyrrole + H2.",
     "source": "CHM 421 Test 01/04/2026 Q3(iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-101",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "How many atoms make up furan's ring?",
+    "options": [
+      {
+        "text": "4",
+        "correct": false,
+        "why": "The ring contains four carbon atoms plus one oxygen atom."
+      },
+      {
+        "text": "5 (four carbon atoms and one oxygen)",
+        "correct": true,
+        "why": "Furan is a five-membered ring with four carbons and one oxygen."
+      },
+      {
+        "text": "6",
+        "correct": false,
+        "why": "Furan has five ring atoms, not six."
+      },
+      {
+        "text": "7",
+        "correct": false,
+        "why": "Furan has five ring atoms, not seven."
+      }
+    ],
+    "accept": [],
+    "pattern": "Furan: 4 carbon atoms + 1 oxygen = a 5-membered ring.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-102",
+    "topic": "orbital structure and aromaticity",
+    "type": "mcq",
+    "question": "What is the hybridization of the four ring carbon atoms in furan?",
+    "options": [
+      {
+        "text": "sp",
+        "correct": false,
+        "why": "sp-hybridized carbon is linear, which does not fit furan's planar ring."
+      },
+      {
+        "text": "sp2",
+        "correct": true,
+        "why": "Each ring carbon is trigonal planar and has a p orbital that contributes to the conjugated pi system."
+      },
+      {
+        "text": "sp3",
+        "correct": false,
+        "why": "sp3 carbon does not provide the p orbital needed for furan's conjugated pi system."
+      },
+      {
+        "text": "sp3d",
+        "correct": false,
+        "why": "Furan's carbon atoms use sp2 hybridization."
+      }
+    ],
+    "accept": [],
+    "pattern": "Furan's ring carbons are sp2-hybridized, leaving p orbitals for conjugation.",
+    "source": "CHM 421 Test 01/04/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM421-103",
+    "topic": "pyrrole resonance and electrophilic substitution",
+    "type": "mcq",
+    "question": "In the resonance hybrid of pyrrole, what partial charge do the ring carbons carry?",
+    "options": [
+      {
+        "text": "Partial negative charge (delta-)",
+        "correct": true,
+        "why": "Dipolar resonance contributors place negative charge on one ring carbon at a time. The resonance hybrid spreads this extra electron density across the ring carbons."
+      },
+      {
+        "text": "Partial positive charge (delta+)",
+        "correct": false,
+        "why": "The ring carbons gain electron density; nitrogen carries partial positive character in the dipolar contributors."
+      },
+      {
+        "text": "No partial charge anywhere in the ring",
+        "correct": false,
+        "why": "The resonance hybrid has a non-uniform charge distribution."
+      },
+      {
+        "text": "A formal -1 charge on every carbon at the same time",
+        "correct": false,
+        "why": "Each individual contributor places a formal negative charge on one carbon; the hybrid has partial, delocalized charge."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole resonance: nitrogen is partially positive; negative charge is delocalized over the ring carbons.",
+    "source": "CHM 421 Test 01/04/2026 Q2(b)",
+    "check": false
+  },
+  {
+    "id": "CHM421-104",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Why are pyrazole and imidazole constitutional isomers?",
+    "options": [
+      {
+        "text": "They have the same molecular formula (C3H4N2), but their nitrogen atoms are in different ring positions.",
+        "correct": true,
+        "why": "Pyrazole has adjacent nitrogens (1,2-diazole), while imidazole has nitrogens at positions 1 and 3 (1,3-diazole)."
+      },
+      {
+        "text": "They have different molecular formulas but the same ring structure.",
+        "correct": false,
+        "why": "Both have the formula C3H4N2; their nitrogen positions differ."
+      },
+      {
+        "text": "They have the same atom connections but differ only in three-dimensional arrangement.",
+        "correct": false,
+        "why": "Their atoms are connected differently, so they are constitutional isomers, not stereoisomers."
+      },
+      {
+        "text": "One is saturated and the other is aromatic.",
+        "correct": false,
+        "why": "Both pyrazole and imidazole are aromatic five-membered rings."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrazole = 1,2-diazole; imidazole = 1,3-diazole. Same formula, different connectivity.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(i,iii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-105",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "Which of these is not a five-membered heterocycle?",
+    "options": [
+      {
+        "text": "Pyrrole",
+        "correct": false,
+        "why": "Pyrrole has a five-membered ring."
+      },
+      {
+        "text": "Furan",
+        "correct": false,
+        "why": "Furan has a five-membered ring."
+      },
+      {
+        "text": "Pyrazole",
+        "correct": false,
+        "why": "Pyrazole has a five-membered ring."
+      },
+      {
+        "text": "Piperazine",
+        "correct": true,
+        "why": "Piperazine is a saturated six-membered ring with nitrogen atoms at positions 1 and 4."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pyrrole, furan, and pyrazole have five-membered rings; piperazine has six.",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(ii), Q1(b)",
+    "check": false
+  },
+  {
+    "id": "CHM421-106",
+    "topic": "nomenclature and classification",
+    "type": "mcq",
+    "question": "How many N-H groups are in piperazine, and where are they in the ring?",
+    "options": [
+      {
+        "text": "Two, at positions 1 and 4 of the saturated six-membered ring",
+        "correct": true,
+        "why": "Piperazine is 1,4-diazacyclohexane; each of its two ring nitrogens bears one hydrogen."
+      },
+      {
+        "text": "One, at position 1 of a six-membered ring",
+        "correct": false,
+        "why": "That describes piperidine, which has one ring nitrogen."
+      },
+      {
+        "text": "Two, next to each other in a five-membered ring",
+        "correct": false,
+        "why": "Piperazine is a six-membered ring with nitrogens opposite each other."
+      },
+      {
+        "text": "No N-H groups; both nitrogens are tertiary",
+        "correct": false,
+        "why": "In piperazine, each ring nitrogen is bonded to two ring carbons and one hydrogen."
+      }
+    ],
+    "accept": [],
+    "pattern": "Piperazine has two opposite ring nitrogens, each bearing one H (positions 1 and 4).",
+    "source": "CHM 421 Test 01/04/2026 Q1(a)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM421-107",
+    "topic": "benzofused heterocycles and quinoline reactivity",
+    "type": "mcq",
+    "question": "In the Chichibabin amination of quinoline, what happens to the hydrogen displaced from C-2 after aqueous workup?",
+    "options": [
+      {
+        "text": "It remains as free H- in water",
+        "correct": false,
+        "why": "Hydride cannot persist as a free ion in aqueous solution."
+      },
+      {
+        "text": "It forms hydrogen gas (H2)",
+        "correct": true,
+        "why": "Hydride is formally displaced during the reaction; after workup it is converted to H2 rather than remaining free in solution."
+      },
+      {
+        "text": "It leaves as ammonia (NH3)",
+        "correct": false,
+        "why": "Ammonia is the solvent in the reaction, not the hydrogen-containing leaving product."
+      },
+      {
+        "text": "It becomes a hydroxide ion (OH-)",
+        "correct": false,
+        "why": "Hydroxide is not the fate of the hydrogen displaced from C-2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Chichibabin amination formally displaces C-2 hydride; the net byproduct is H2, not free H- in water.",
+    "source": "CHM 421 Test 01/04/2026 Q3(ii)",
     "check": false
   }
 ]

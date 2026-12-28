@@ -35,7 +35,7 @@
     "id": "CHM406-002",
     "topic": "reaction rates and stoichiometry",
     "type": "mcq",
-    "question": "For the gas-phase oxidation of ammonia: 4 NH3(g) + 5 O2(g) -> 4 NO(g) + 6 H2O(g), how is the rate of reaction correctly expressed in terms of reactants and products?",
+    "question": "For 4 NH3(g) + 5 O2(g) -> 4 NO(g) + 6 H2O(g), how is the reaction rate written using the rates of change of each substance?",
     "options": [
       {
         "text": "Rate = -(1/4)*d[NH3]/dt = -(1/5)*d[O2]/dt = +(1/4)*d[NO]/dt = +(1/6)*d[H2O]/dt",
@@ -183,7 +183,7 @@
     "question": "In chemical kinetics, how does 'reaction molecularity' differ fundamentally from 'reaction order'?",
     "options": [
       {
-        "text": "Molecularity is the theoretical number of reactant particles colliding in an elementary step (always a positive integer: 1, 2, or 3), whereas reaction order is an experimentally determined exponent in the rate law (can be zero, fractional, or negative)",
+        "text": "Molecularity counts reactant particles in one elementary step, so it is a positive integer (usually 1, 2, or 3). Reaction order is measured experimentally from the rate law and can be zero, fractional, or negative.",
         "correct": true,
         "why": "Molecularity is deduced from an elementary mechanism; reaction order is determined empirically from rate measurements."
       },
@@ -212,7 +212,7 @@
     "id": "CHM406-008",
     "topic": "mechanisms and molecularity",
     "type": "mcq",
-    "question": "Consider the proposed two-step mechanism: Step 1: O3 + NO2 -> NO3 + O2 (Slow); Step 2: NO3 + NO2 -> N2O5 (Fast). What is the overall stoichiometric equation for this reaction?",
+    "question": "What is the overall reaction for this two-step mechanism? Step 1: O3 + NO2 -> NO3 + O2; Step 2: NO3 + NO2 -> N2O5.",
     "options": [
       {
         "text": "O3 + 2 NO2 -> N2O5 + O2",
@@ -276,7 +276,7 @@
     "id": "CHM406-010",
     "topic": "mechanisms and molecularity",
     "type": "mcq",
-    "question": "For the mechanism: Step 1: O3 + NO2 -> NO3 + O2 (Slow); Step 2: NO3 + NO2 -> N2O5 (Fast), what is the rate law for the overall reaction and what is its overall reaction order?",
+    "question": "For this mechanism, what are the rate law and overall reaction order? Step 1 (slow): O3 + NO2 -> NO3 + O2; Step 2 (fast): NO3 + NO2 -> N2O5.",
     "options": [
       {
         "text": "Rate = k * [O3] * [NO2], and the overall order is 2 (second order)",
@@ -372,7 +372,7 @@
     "id": "CHM406-013",
     "topic": "integrated rate laws and calculations",
     "type": "mcq",
-    "question": "In the decomposition of dinitrogen pentoxide at 45 °C: 2 N2O5 -> 4 NO2 + O2, the reaction is first-order in [N2O5]. If 90% of the N2O5 reacts in 3600 seconds, what is the value of the rate constant k?",
+    "question": "N2O5 decomposes at 45 °C: 2 N2O5 -> 4 NO2 + O2. The reaction is first-order in N2O5. If 90% reacts in 3600 s, calculate the rate constant k.",
     "options": [
       {
         "text": "6.40 x 10^-4 s^-1",
@@ -599,7 +599,7 @@
     "question": "How does the rate constant (k) differ fundamentally from the equilibrium constant (K)?",
     "options": [
       {
-        "text": "The rate constant (k) measures reaction speed, has units depending on reaction order, and is altered by catalysts; the equilibrium constant (K = kf/kr) measures equilibrium composition, is thermodynamic, and is unaffected by catalysts",
+        "text": "The rate constant k describes reaction speed; its units depend on reaction order, and a catalyst can change it. The equilibrium constant K = kf/kr describes equilibrium composition, and a catalyst does not change it.",
         "correct": true,
         "why": "k is kinetic and time-dependent; K is thermodynamic and state-dependent."
       },
@@ -990,7 +990,7 @@
     "question": "What is a 'pseudo-first-order' reaction?",
     "options": [
       {
-        "text": "A bimolecular second-order reaction (Rate = k[A][B]) where one reactant [B] is present in such vast excess that its concentration remains practically constant, simplifying the rate law to Rate = k'[A]",
+        "text": "A bimolecular reaction where one reactant is in large excess and stays at nearly constant concentration. The rate then appears first-order in the other reactant: Rate = k'[A].",
         "correct": true,
         "why": "For example, ester hydrolysis in dilute aqueous acid: [H2O] is ~55.5 M and essentially constant, so Rate = k[ester][H2O] = k'[ester]."
       },
@@ -1073,7 +1073,7 @@
     "id": "CHM406-036",
     "topic": "collision theory and catalysis",
     "type": "fill",
-    "question": "What famous equation in chemical kinetics describes the exponential dependence of rate constant on temperature and activation energy: k = A * exp(-Ea / RT)?",
+    "question": "Which equation relates the rate constant to temperature and activation energy: k = A * exp(-Ea / RT)?",
     "options": [],
     "accept": [
       "Arrhenius equation",
@@ -1088,7 +1088,7 @@
     "id": "CHM406-037",
     "topic": "collision theory and catalysis",
     "type": "mcq",
-    "question": "If the rate constant of a reaction doubles when the temperature increases from 300 K to 310 K, what is the approximate activation energy (Ea) of the reaction? (R = 8.314 J/(mol·K))",
+    "question": "A reaction's rate constant doubles as the temperature rises from 300 K to 310 K. Estimate its activation energy, Ea. Use R = 8.314 J/(mol·K).",
     "options": [
       {
         "text": "53.6 kJ/mol",
@@ -1344,7 +1344,7 @@
     "id": "CHM406-045",
     "topic": "catalysis and photochemistry",
     "type": "mcq",
-    "question": "What law relates the absorbance (A) of a solution to the molar absorptivity (epsilon), concentration (c), and optical path length (l): A = epsilon * c * l?",
+    "question": "Which law gives the relationship A = epsilon * c * l between absorbance, molar absorptivity, concentration, and path length?",
     "options": [
       {
         "text": "Beer-Lambert law",
@@ -1376,7 +1376,7 @@
     "id": "CHM406-046",
     "topic": "mechanisms and molecularity",
     "type": "mcq",
-    "question": "In the Lindemann-Hinshelwood mechanism for gas-phase unimolecular reactions, what happens to the apparent reaction order as the pressure drops to very low values?",
+    "question": "In the Lindemann-Hinshelwood mechanism, how does the apparent reaction order change when the pressure becomes very low?",
     "options": [
       {
         "text": "The reaction transitions from first-order at high pressure to second-order at low pressure",

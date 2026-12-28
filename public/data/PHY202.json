@@ -99,7 +99,7 @@
     "id": "PHY202-004",
     "topic": "dc circuits and resistance",
     "type": "mcq",
-    "question": "A steel core of a supply cable has a cross-sectional area of 60 mm^2, length 140 m, and resistivity 9.0 x 10^-8 ohm·m. What is the electrical resistance of the steel core?",
+    "question": "A steel cable core has area 60 mm^2, length 140 m, and resistivity 9.0 x 10^-8 ohm·m. Find its resistance.",
     "options": [
       {
         "text": "0.210 ohm",
@@ -131,7 +131,7 @@
     "id": "PHY202-005",
     "topic": "dc circuits and resistance",
     "type": "mcq",
-    "question": "Six aluminum conductors, each of cross-sectional area 60 mm^2, are arranged in parallel around a steel core over a length of 140 m (resistivity of aluminum = 2.5 x 10^-8 ohm·m). What is the total combined resistance of the six aluminum conductors?",
+    "question": "Six aluminum conductors run in parallel around a steel core for 140 m. Each has area 60 mm^2, and aluminum resistivity is 2.5 x 10^-8 ohm·m. Find their combined resistance.",
     "options": [
       {
         "text": "0.00972 ohm (9.72 mohm)",
@@ -163,7 +163,7 @@
     "id": "PHY202-006",
     "topic": "dc circuits and resistance",
     "type": "mcq",
-    "question": "What is the total equivalent resistance of the composite cable consisting of the steel core (0.210 ohm) and the six aluminum conductors (0.00972 ohm) connected in parallel?",
+    "question": "A cable's steel core (0.210 ohm) and six aluminum conductors (0.00972 ohm combined) are connected in parallel. Find the total resistance.",
     "options": [
       {
         "text": "0.00929 ohm (9.29 mohm)",
@@ -195,7 +195,7 @@
     "id": "PHY202-007",
     "topic": "dc circuits and resistance",
     "type": "mcq",
-    "question": "A 14 kohm resistor (R1) and a 10 kohm resistor (R2) are connected in series across a 12 V DC battery. What is the actual potential difference across R2 before connecting any measuring device?",
+    "question": "A 14 kohm resistor (R1) and a 10 kohm resistor (R2) are in series across a 12 V battery. Before connecting a meter, what is the voltage across R2?",
     "options": [
       {
         "text": "5.0 V",
@@ -227,7 +227,7 @@
     "id": "PHY202-008",
     "topic": "dc circuits and resistance",
     "type": "mcq",
-    "question": "When a voltmeter with internal resistance Rv = 9 kohm is connected across the 10 kohm resistor (R2) in series with R1 = 14 kohm, what is the effective parallel resistance of R2 and the voltmeter?",
+    "question": "In a divider with R1 = 14 kohm and R2 = 10 kohm, a voltmeter with Rv = 9 kohm is connected across R2. What is the parallel resistance of R2 and the meter?",
     "options": [
       {
         "text": "4.74 kohm (90/19 kohm)",
@@ -259,7 +259,7 @@
     "id": "PHY202-009",
     "topic": "dc circuits and resistance",
     "type": "mcq",
-    "question": "In the potential divider circuit (12 V source, R1 = 14 kohm, R2 = 10 kohm), what voltage reading is recorded by the 9 kohm voltmeter connected across R2?",
+    "question": "A 12 V divider has R1 = 14 kohm and R2 = 10 kohm. What does a 9 kohm voltmeter connected across R2 read?",
     "options": [
       {
         "text": "3.03 V",
@@ -374,7 +374,7 @@
     "id": "PHY202-013",
     "topic": "kirchhoff's laws and network analysis",
     "type": "mcq",
-    "question": "Kirchhoff's Current Law (KCL), which states that the algebraic sum of currents entering any circuit junction is zero (sum I = 0), is a direct consequence of which fundamental conservation law?",
+    "question": "Kirchhoff's Current Law says the currents at a junction add algebraically to zero (sum I = 0). Which conservation law does it follow from?",
     "options": [
       {
         "text": "Conservation of electric charge",
@@ -406,7 +406,7 @@
     "id": "PHY202-014",
     "topic": "kirchhoff's laws and network analysis",
     "type": "mcq",
-    "question": "Kirchhoff's Voltage Law (KVL), which states that the directed sum of potential differences around any closed circuit loop is zero (sum V = 0), is a direct consequence of:",
+    "question": "Kirchhoff's Voltage Law says the voltage changes around a closed loop add to zero (sum V = 0). Which conservation law explains this?",
     "options": [
       {
         "text": "Conservation of energy",
@@ -438,7 +438,7 @@
     "id": "PHY202-015",
     "topic": "kirchhoff's laws and network analysis",
     "type": "mcq",
-    "question": "In the three-branch circuit of Fig. 2 (Page 1), branches connect Node A to reference Node B (0 V): Branch 1 has 5 V source and 2 ohm resistor; Branch 2 has 2 V source and 1 ohm resistor; Branch 3 has 6 V source and 4 ohm resistor. What is the node voltage VA?",
+    "question": "In Fig. 2 (page 1), Node B is 0 V and three branches connect it to Node A: (1) 5 V source and 2 ohm resistor, (2) 2 V source and 1 ohm resistor, (3) 6 V source and 4 ohm resistor. Find VA.",
     "options": [
       {
         "text": "3.43 V (24/7 V)",
@@ -502,7 +502,7 @@
     "id": "PHY202-017",
     "topic": "kirchhoff's laws and network analysis",
     "type": "mcq",
-    "question": "In the circuit of Fig. 2 (Page 1), what is the current i2 associated with the middle branch (2 V source and 1 ohm resistor), defined flowing into Node A?",
+    "question": "In Fig. 2 (page 1), find the middle-branch current i2 (2 V source, 1 ohm), taking current into Node A as positive.",
     "options": [
       {
         "text": "-1.429 A (meaning 1.429 A actually flows DOWNWARD out of Node A)",
@@ -534,7 +534,7 @@
     "id": "PHY202-018",
     "topic": "kirchhoff's laws and network analysis",
     "type": "mcq",
-    "question": "In Fig. 2 of Page 2, two DC sources (E1 = 8 V, r1 = 3 ohm; and E2 = 6 V, r2 = 2 ohm) are connected in parallel across an 8 ohm load resistor. What is the total current I flowing through the 8 ohm load?",
+    "question": "In Fig. 2 (page 2), an 8 V source (E1, r1 = 3 ohm) and a 6 V source (E2, r2 = 2 ohm) are in parallel across an 8 ohm load. Find the total current through the load.",
     "options": [
       {
         "text": "0.739 A (17/23 A)",
@@ -987,7 +987,7 @@
     "question": "What is an electrical transformer?",
     "options": [
       {
-        "text": "A static electromagnetic device that transfers alternating electrical energy between circuits through mutual induction, stepping voltage up or down while maintaining frequency constant",
+        "text": "A stationary device that transfers AC energy between circuits by mutual induction. It can raise or lower voltage without changing frequency.",
         "correct": true,
         "why": "Transformers step AC voltage up or down via magnetic flux linkage without changing signal frequency."
       },
@@ -1048,7 +1048,7 @@
     "id": "PHY202-035",
     "topic": "rlc resonance and transformers",
     "type": "mcq",
-    "question": "In an ideal step-down transformer where the secondary voltage is lower than the primary voltage (Vs < Vp), how does the secondary current (Is) compare to the primary current (Ip)?",
+    "question": "In an ideal step-down transformer (Vs < Vp), how does the secondary current Is compare with the primary current Ip?",
     "options": [
       {
         "text": "Is > Ip (secondary current is greater than primary current)",
@@ -1160,7 +1160,7 @@
     "id": "PHY202-039",
     "topic": "semiconductors and diodes",
     "type": "mcq",
-    "question": "What type of extrinsic semiconductor is produced when pure silicon (Group 14) is doped with pentavalent impurity atoms like phosphorus or arsenic (Group 15)?",
+    "question": "What type of semiconductor forms when silicon is doped with a Group 15 atom such as phosphorus or arsenic?",
     "options": [
       {
         "text": "n-type semiconductor (electrons are majority carriers)",
@@ -1256,7 +1256,7 @@
     "id": "PHY202-042",
     "topic": "semiconductors and diodes",
     "type": "mcq",
-    "question": "Which specially fabricated diode is designed to operate continuously in its reverse breakdown region without being damaged, making it ideal for voltage regulation?",
+    "question": "Which diode is designed to operate safely in reverse breakdown and is commonly used for voltage regulation?",
     "options": [
       {
         "text": "Zener diode",
@@ -1334,7 +1334,7 @@
     "id": "PHY202-045",
     "topic": "dc circuits and resistance",
     "type": "mcq",
-    "question": "If an electricity cable of length 280 m (twice 140 m) is constructed with the same 60 mm^2 steel core (rho = 9.0 x 10^-8 ohm·m), what is its resistance?",
+    "question": "A 280 m cable has the same 60 mm^2 steel core, with resistivity 9.0 x 10^-8 ohm·m. Find the core's resistance.",
     "options": [
       {
         "text": "0.420 ohm",
@@ -1965,7 +1965,7 @@
     "id": "PHY202-067",
     "topic": "kirchhoff's laws and network analysis",
     "type": "mcq",
-    "question": "In Fig. 2 (Page 2), what is the current I1 supplied by battery branch A (E1 = 8 V, r1 = 3 ohm) when connected to the 8 ohm load resistor (V_load = 5.913 V)?",
+    "question": "In Fig. 2 (page 2), branch A has an 8 V battery with internal resistance 3 ohm and supplies an 8 ohm load at V_load = 5.913 V. Find I1.",
     "options": [
       {
         "text": "0.696 A (16/23 A)",
@@ -1997,7 +1997,7 @@
     "id": "PHY202-068",
     "topic": "kirchhoff's laws and network analysis",
     "type": "mcq",
-    "question": "In Fig. 2 (Page 2), what is the current I2 supplied by battery branch B (E2 = 6 V, r2 = 2 ohm) connected to the 8 ohm load resistor (V_load = 5.913 V)?",
+    "question": "In Fig. 2 (page 2), branch B has a 6 V battery with internal resistance 2 ohm and supplies an 8 ohm load at V_load = 5.913 V. Find I2.",
     "options": [
       {
         "text": "0.043 A (1/23 A)",
