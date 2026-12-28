@@ -17,6 +17,7 @@ const OUTBOX_MAX = 2000;
 const SYNC_DELAY_MS = 1200;
 const URGENT_TIMER_SECONDS = 5 * 60;
 const CONTACT_URL = 'https://wa.me/2347062284169';
+const DISCLAIMER_TEXT = 'QUESTIONS ARE AI GENERATED FROM PAST QUESTION PAPERS FROM THE LAST 2 YEARS. THIS APP DOES NOT CLAIM TO PREDICT THE QUESTIONS THAT WILL BE SET IN THE CBT. USE IT FOR PRACTICE AND REVISION ONLY.';
 
 const ICON_PATHS = {
   layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/>',
@@ -1041,10 +1042,11 @@ function renderNameScreen(options = {}) {
     buildScreenHead({
       index: 'STUDENT',
       title: 'STUDENT NAME',
-      subtitle: 'ENTER YOUR NAME TO SAVE YOUR PROGRESS',
+      subtitle: 'MODIBBO ADAMA UNIVERSITY YOLA // CHEMISTRY & INDUSTRIAL CHEMISTRY',
       glyph: 'target'
     }),
     notice ? buildNotice('NOTICE', notice, 'callout--warning') : null,
+    buildNotice('ABOUT THE QUESTIONS', DISCLAIMER_TEXT),
     buildNotice('SAVING PROGRESS', 'YOUR PROGRESS IS SAVED ON THIS DEVICE AND SYNCED WHEN YOU ARE ONLINE.'),
     form,
     h('div', { class: 'result-actions' }, buildContactLink('btn btn--ghost cut-xs'))
@@ -1226,6 +1228,7 @@ function renderCoursesScreen() {
       { label: 'DUE NOW', value: String(totalDue), accent: totalDue > 0 }
     ]),
     courseList,
+    buildNotice('ABOUT THE QUESTIONS', DISCLAIMER_TEXT),
     h('div', { class: 'result-actions' }, buildContactLink('btn btn--ghost cut-xs'))
   );
 
