@@ -119,6 +119,12 @@ body.page-mock .hud-footer { display: none; }
 .feedback-panel.is-correct { border: 2px solid var(--success); background: var(--success-tint); color: var(--success); }
 .feedback-panel.is-wrong { border: 2px dashed var(--danger); background: var(--danger-tint); color: var(--danger); }
 .feedback-head { display: flex; gap: var(--s2); }
+.feedback-zone { scroll-margin-top: 90px; }
+.box-row { display: flex; align-items: center; flex-wrap: wrap; gap: var(--s2); }
+.box-track { display: flex; flex: 1 1 100px; gap: 4px; min-width: 80px; }
+.box-cell { flex: 1; height: 8px; border-radius: 2px; background: var(--line); }
+.box-cell.is-filled { background: currentColor; }
+.box-count { font-size: var(--small); font-weight: 600; font-variant-numeric: tabular-nums; }
 .answer-row { padding-left: var(--s2); border-left: 3px solid var(--line); }
 .answer-row--ok { border-left-color: var(--ink); }
 .answer-row--miss { border-left: 3px dashed var(--ink); }

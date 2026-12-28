@@ -1246,8 +1246,8 @@ function renderModesScreen(notice) {
       no: '01',
       icon: 'repeat',
       title: 'PRACTICE',
-      desc: `UP TO ${practiceCount} QUESTION${practiceCount === 1 ? '' : 'S'} // DUE FIRST, THEN NEW`,
-      meta: `${stats.due} DUE NOW // ${stats.fresh} NEW // MISSED QUESTIONS RETURN AFTER ABOUT ${REQUEUE_GAP} QUESTIONS`,
+      desc: `UP TO ${practiceCount} QUESTION${practiceCount === 1 ? '' : 'S'} // DUE FIRST, THEN NEW // FEEDBACK AFTER EACH ANSWER`,
+      meta: `${stats.due} DUE NOW // ${stats.fresh} NEW // REVIEW BOXES 1-${MASTERED_BOX} // MISSED QUESTIONS RETURN AFTER ABOUT ${REQUEUE_GAP} QUESTIONS`,
       disabled: locked,
       run: () => startPracticeSession('practice')
     },
@@ -1256,9 +1256,9 @@ function renderModesScreen(notice) {
       no: '02',
       icon: 'flag',
       title: 'MISSED ONLY',
-      desc: `${stats.missed} QUESTION${stats.missed === 1 ? '' : 'S'} TO RETRY`,
+      desc: `${stats.missed} QUESTION${stats.missed === 1 ? '' : 'S'} IN BOX 0 // RETRY THE ONES YOU MISSED`,
       meta: stats.missed > 0
-        ? `RETRY QUESTIONS YOU MISSED // THEY RETURN AFTER ABOUT ${REQUEUE_GAP} QUESTIONS`
+        ? `RETRY ONLY QUESTIONS IN BOX 0 // THEY RETURN AFTER ABOUT ${REQUEUE_GAP} QUESTIONS`
         : 'NO MISSED QUESTIONS YET // FINISH A PRACTICE ROUND FIRST',
       disabled: locked || stats.missed === 0,
       run: () => startPracticeSession('missed')
@@ -1511,20 +1511,43 @@ function buildPracticeFill(question, feedback) {
   return form;
 }
 
+function buildBoxTrack(box) {
+  const cells = [];
+  for (let i = 0; i <= MASTERED_BOX; i += 1) {
+    const classes = ['box-cell'];
+    if (i <= box) classes.push('is-filled');
+    if (i === box) classes.push('is-current');
+    cells.push(h('span', { class: classes.join(' ') }));
+  }
+  return h('div', { class: 'box-row' },
+    h('span', { class: 'callout-label' }, 'REVIEW BOX'),
+    h('div', {
+      class: 'box-track',
+      role: 'meter',
+      'aria-label': `Review box ${box} of ${MASTERED_BOX}`,
+      'aria-valuemin': 0,
+      'aria-valuemax': MASTERED_BOX,
+      'aria-valuenow': box
+    }, cells),
+    h('span', { class: 'box-count' }, `BOX ${box}/${MASTERED_BOX}`)
+  );
+}
+
 function buildFeedback(question, result, options = {}) {
+  const record = getRecord(question.id);
+  const box = result.correct ? (record ? record.box : 0) : 0;
   let statusText;
   if (result.correct) {
-    const record = getRecord(question.id);
-    if (record && record.box >= MASTERED_BOX) {
-      statusText = 'CORRECT // MASTERED';
+    if (record && box >= MASTERED_BOX) {
+      statusText = `BOX ${box} OF ${MASTERED_BOX} // MASTERED`;
     } else if (record) {
-      const days = BOX_INTERVALS_DAYS[record.box] || 0;
-      statusText = `CORRECT // NEXT REVIEW IN ${days} DAY${days === 1 ? '' : 'S'}`;
+      const days = BOX_INTERVALS_DAYS[box] || 0;
+      statusText = `BOX ${box} OF ${MASTERED_BOX} // NEXT REVIEW IN ${days} DAY${days === 1 ? '' : 'S'}`;
     } else {
       statusText = 'CORRECT';
     }
   } else {
-    statusText = 'INCORRECT // WILL APPEAR AGAIN SOON';
+    statusText = `BOX 0 OF ${MASTERED_BOX} // RESET // DUE NOW`;
   }
 
   const children = [
@@ -1534,7 +1557,8 @@ function buildFeedback(question, result, options = {}) {
         h('h2', { class: 'feedback-title' }, result.correct ? 'CORRECT' : 'INCORRECT'),
         h('span', { class: 'feedback-status' }, statusText)
       )
-    )
+    ),
+    buildBoxTrack(box)
   ];
 
   if (!result.correct && result.answered && question.type === 'fill') {
