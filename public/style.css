@@ -41,6 +41,7 @@ html {
   color-scheme: dark;
   scrollbar-color: var(--amber-line) var(--surface);
   scrollbar-width: thin;
+  -webkit-text-size-adjust: 100%;
 }
 
 body {
@@ -153,6 +154,7 @@ button {
   max-width: 1060px;
   min-height: calc(100vh - clamp(24px, 5.6vw, 56px));
   min-height: calc(100dvh - clamp(24px, 5.6vw, 56px));
+  min-height: calc(100dvh - clamp(24px, 5.6vw, 56px) - env(safe-area-inset-top) - env(safe-area-inset-bottom));
   margin: 0 auto;
   padding: 1px;
   background: linear-gradient(135deg, rgba(245, 166, 35, 0.74) 0%, rgba(245, 166, 35, 0.28) 22%, rgba(245, 166, 35, 0.18) 50%, rgba(245, 166, 35, 0.32) 78%, rgba(245, 166, 35, 0.7) 100%);
@@ -1678,13 +1680,61 @@ button {
   flex: 1 1 200px;
 }
 
+/* Per-page layout: each screen panel is tagged with panel--<page>, so every
+   page can be styled independently without affecting the others. */
+
+.panel--question .display-title,
+.panel--mock .display-title {
+  font-size: clamp(1.5rem, 6vw, 2.6rem);
+}
+
+.panel--question .title-row,
+.panel--mock .title-row {
+  flex-wrap: wrap;
+}
+
+.panel--question .title-row .head-glyph {
+  display: none;
+}
+
+.panel--question .micro-button {
+  min-height: 36px;
+  padding: 6px 10px;
+}
+
+.panel--question .section-head,
+.panel--mock .section-head {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  margin: calc(clamp(20px, 4.5vw, 38px) * -1) calc(clamp(18px, 4vw, 36px) * -1) 0;
+  padding: clamp(20px, 4.5vw, 38px) clamp(18px, 4vw, 36px) 10px;
+  background: linear-gradient(180deg, var(--surface) 82%, transparent);
+}
+
+.panel--question .question-tags {
+  margin-bottom: 2px;
+}
+
+.panel--debrief .display-title {
+  font-size: clamp(1.8rem, 7vw, 3.2rem);
+}
+
+.panel--debrief .result-hero-head {
+  flex-wrap: wrap;
+}
+
+body.page-mock .hud-footer {
+  display: none;
+}
+
 .hud-footer {
   display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 6px 12px;
   flex-wrap: wrap;
-  padding: 13px clamp(18px, 4vw, 36px) 15px;
+  padding: 13px clamp(18px, 4vw, 36px) max(15px, env(safe-area-inset-bottom));
   border-top: 1px solid var(--line);
   color: var(--text-mute);
   font-family: var(--font-mono);
@@ -1890,14 +1940,17 @@ button {
   }
 
   .mock-palette {
-    grid-auto-columns: minmax(40px, 1fr);
+    grid-auto-columns: minmax(36px, 1fr);
   }
 
   .mock-chip {
+    width: 100%;
     height: 40px;
-    font-size: 0.5rem;
+    min-width: 0;
+    font-size: 0.55rem;
     padding: 0;
   }
+
   .mock-actions {
     flex-direction: row;
     gap: 6px;
@@ -1908,25 +1961,14 @@ button {
   .mock-actions .btn {
     width: auto;
     font-size: 0.6rem;
-    min-height: 36px;
+    min-height: 44px;
     padding: 8px 10px;
-    max-width: 180px;
-
-
-
-
-
-
-
-
-
-
-
+    max-width: none;
   }
 
   .question-panel {
     gap: 10px;
-    padding: 10px;
+    padding: 12px;
   }
 
   .question-title {
@@ -1959,6 +2001,25 @@ button {
     gap: 6px 10px;
     flex-wrap: wrap;
     font-size: 0.55rem;
+  }
+
+  .timer-chip {
+    margin-left: 0;
+  }
+
+  .screen {
+    padding: 16px 12px 20px;
+  }
+
+  .topbar {
+    padding-left: 14px;
+    padding-right: 14px;
+  }
+
+  .panel--question .section-head,
+  .panel--mock .section-head {
+    margin: -16px -12px 0;
+    padding: 16px 12px 10px;
   }
 }
 
