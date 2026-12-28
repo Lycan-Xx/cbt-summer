@@ -213,12 +213,10 @@ function persistSession() {
     courseCode: session.courseCode,
     questionIds: queued.filter(Boolean).map((item) => item.id),
     orders: queued.filter(Boolean).map((item) => item.order),
-    answeredIds: session.results.map((result) => result.q.id),
-    answeredOrders: session.results.map((result) => result.q.type === 'mcq'
-      ? result.selectedText === ''
-        ? []
-        : session.results.map((r) => r.selected).slice(session.results.indexOf(result), session.results.indexOf(result) + 1)[0] === null ? [] : null
-      : []),
+    answered: session.results.map((result) => ({
+      id: result.q.id,
+      order: result.order || []
+    })),
     answers: session.results.map((result) => (result.selected === null ? null : result.selected)),
     corrects: session.results.map((result) => result.correct),
     feedback: session.feedback
@@ -291,6 +289,16 @@ function restoreSession() {
   }
 
   if (payload.mode !== 'practice' && payload.mode !== 'missed') return false;
+  if (!Array.isArray(payload.answered)) return false;
+  const answeredAttempts = [];
+  for (const entry of payload.answered) {
+    if (!isPlainObject(entry) || typeof entry.id !== 'string') return false;
+    const question = findQuestionById(course, entry.id);
+    if (!question) return false;
+    const attempt = makeAttemptFromStored(question, entry);
+    if (!attempt) return false;
+    answeredAttempts.push(attempt);
+  }
   const attempts = [];
   for (let i = 0; i < payload.questionIds.length; i += 1) {
     const question = findQuestionById(course, payload.questionIds[i]);
@@ -299,15 +307,15 @@ function restoreSession() {
     if (!attempt) return false;
     attempts.push(attempt);
   }
-  if (attempts.length === 0) return false;
+  if (answeredAttempts.length === 0 && attempts.length === 0) return false;
   const answers = Array.isArray(payload.answers) ? payload.answers : [];
   const corrects = Array.isArray(payload.corrects) ? payload.corrects : [];
-  const answeredCount = Math.min(answers.length, corrects.length, attempts.length - 1);
+  const answeredCount = Math.min(answers.length, corrects.length, answeredAttempts.length);
   const results = [];
   for (let i = 0; i < answeredCount; i += 1) {
-    results.push(makeResult(attempts[i], answers[i]));
+    results.push(makeResult(answeredAttempts[i], answers[i]));
   }
-  const remaining = attempts.slice(answeredCount);
+  const remaining = attempts;
   const feedback = isPlainObject(payload.feedback) && payload.feedback.answered === answeredCount && answeredCount > 0
     ? results[results.length - 1]
     : null;
@@ -501,6 +509,7 @@ function makeResult(attempt, answer) {
     const right = correctOption(question);
     return {
       q: question,
+      order: attempt.order || [],
       answered: chosen !== null,
       correct: Boolean(chosen && chosen.correct),
       selected,
@@ -515,6 +524,7 @@ function makeResult(attempt, answer) {
   const answered = trimmed.length > 0;
   return {
     q: question,
+    order: attempt.order || [],
     answered,
     correct: answered && checkFill(question, trimmed),
     selected: trimmed,
