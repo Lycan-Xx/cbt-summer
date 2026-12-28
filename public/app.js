@@ -10,6 +10,11 @@ const DAY_MS = 24 * 60 * 60 * 1000;
 const STORAGE_KEY = 'cbt.progress.v1';
 const SESSION_KEY = 'cbt.session.v1';
 const VIEW_KEY = 'cbt.view.v1';
+const IDENTITY_KEY = 'cbt.identity.v1';
+const OUTBOX_KEY = 'cbt.outbox.v1';
+const SYNC_BATCH_SIZE = 200;
+const OUTBOX_MAX = 2000;
+const SYNC_DELAY_MS = 1200;
 const URGENT_TIMER_SECONDS = 5 * 60;
 
 const ICON_PATHS = {
@@ -37,6 +42,7 @@ const state = {
   catalogError: null,
   currentCourseCode: null,
   progress: Object.create(null),
+  identity: null,
   storageError: false,
   session: null,
   lastSummary: null
@@ -44,6 +50,8 @@ const state = {
 
 let mockTimerId = null;
 let persistReady = false;
+let syncTimerId = null;
+let syncInFlight = false;
 
 function icon(name) {
   const template = document.createElement('template');
@@ -155,6 +163,249 @@ function saveProgress() {
     console.warn('Could not save progress.', err);
     state.storageError = true;
     return false;
+  }
+}
+
+function normalizeName(value) {
+  return String(value ?? '').trim().replace(/\s+/g, ' ');
+}
+
+function makeId() {
+  if (typeof crypto !== 'undefined' && typeof crypto.randomUUID === 'function') {
+    return crypto.randomUUID();
+  }
+  return `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 10)}-${Math.random().toString(36).slice(2, 10)}`;
+}
+
+function fetchWithTimeout(url, options = {}, timeoutMs = 8000) {
+  if (!timeoutMs) return fetch(url, options);
+  if (typeof AbortSignal !== 'undefined' && typeof AbortSignal.timeout === 'function') {
+    return fetch(url, { ...options, signal: AbortSignal.timeout(timeoutMs) });
+  }
+  const controller = new AbortController();
+  const timer = setTimeout(() => controller.abort(), timeoutMs);
+  return fetch(url, { ...options, signal: controller.signal }).finally(() => clearTimeout(timer));
+}
+
+function readIdentity() {
+  const raw = readStoredJson(IDENTITY_KEY);
+  if (!isPlainObject(raw)) return null;
+  const deviceId = typeof raw.deviceId === 'string' ? raw.deviceId.trim() : '';
+  const name = normalizeName(raw.name);
+  if (!deviceId || !name) return null;
+  return {
+    deviceId,
+    name,
+    studentId: Number.isFinite(Number(raw.studentId)) ? Number(raw.studentId) : null
+  };
+}
+
+function saveIdentity(identity) {
+  try {
+    window.localStorage.setItem(IDENTITY_KEY, JSON.stringify(identity));
+  } catch (err) {
+    console.warn('Could not save student identity.', err);
+  }
+}
+
+function readOutbox() {
+  const raw = readStoredJson(OUTBOX_KEY);
+  if (!Array.isArray(raw)) return [];
+  return raw.filter(isPlainObject);
+}
+
+function writeOutbox(queue) {
+  try {
+    window.localStorage.setItem(OUTBOX_KEY, JSON.stringify(queue));
+  } catch (err) {
+    console.warn('Could not queue answer for upload.', err);
+  }
+}
+
+function enqueueEvents(events) {
+  if (!events || events.length === 0) return;
+  const queue = readOutbox();
+  for (const event of events) queue.push(event);
+  if (queue.length > OUTBOX_MAX) queue.splice(0, queue.length - OUTBOX_MAX);
+  writeOutbox(queue);
+  scheduleSync();
+}
+
+function enqueueEvent(event) {
+  enqueueEvents([event]);
+}
+
+function scheduleSync(delay = SYNC_DELAY_MS) {
+  if (syncTimerId) clearTimeout(syncTimerId);
+  syncTimerId = setTimeout(() => {
+    syncTimerId = null;
+    flushOutbox();
+  }, delay);
+}
+
+function courseCodeForQuestion(questionId) {
+  for (const course of state.catalog) {
+    if (course.questions.some((question) => question.id === questionId)) return course.code;
+  }
+  return 'UNKNOWN';
+}
+
+function makeSnapshotEvent(identity, questionId, record) {
+  return {
+    eventId: `snapshot:${identity.deviceId}:${questionId}`,
+    questionId,
+    course: courseCodeForQuestion(questionId),
+    correct: null,
+    mode: 'snapshot',
+    box: record.box,
+    due: record.due,
+    updatedAt: record.updatedAt,
+    answeredAt: record.updatedAt
+  };
+}
+
+function applyRemoteState(data, identity) {
+  if (!data || !isPlainObject(data.progress)) return false;
+  if (Number.isFinite(Number(data.studentId))) {
+    identity.studentId = Number(data.studentId);
+    saveIdentity(identity);
+  }
+  if (typeof data.name === 'string' && normalizeName(data.name)) {
+    identity.name = normalizeName(data.name);
+    saveIdentity(identity);
+  }
+
+  const remote = Object.create(null);
+  for (const [qid, record] of Object.entries(data.progress)) {
+    if (!isPlainObject(record)) continue;
+    const box = Number(record.box);
+    const due = Number(record.due);
+    if (!Number.isFinite(box) || !Number.isFinite(due)) continue;
+    const updatedAt = Number(record.updatedAt);
+    remote[qid] = {
+      box: Math.min(MASTERED_BOX, Math.max(0, Math.trunc(box))),
+      due,
+      updatedAt: Number.isFinite(updatedAt) ? updatedAt : due
+    };
+  }
+
+  const snapshots = [];
+  for (const [qid, record] of Object.entries(state.progress)) {
+    const server = remote[qid];
+    if (!server || record.updatedAt > server.updatedAt) {
+      snapshots.push(makeSnapshotEvent(identity, qid, record));
+    }
+  }
+  if (snapshots.length > 0) enqueueEvents(snapshots);
+
+  let changed = false;
+  for (const [qid, record] of Object.entries(remote)) {
+    const local = getRecord(qid);
+    if (!local || record.updatedAt > local.updatedAt) {
+      state.progress[qid] = { box: record.box, due: record.due, updatedAt: record.updatedAt };
+      changed = true;
+    }
+  }
+  if (changed) saveProgress();
+  return changed;
+}
+
+async function registerIdentity(name) {
+  const clean = normalizeName(name);
+  if (!clean) return null;
+  const identity = { deviceId: makeId(), name: clean, studentId: null };
+  state.identity = identity;
+  saveIdentity(identity);
+  try {
+    const res = await fetchWithTimeout('/api/register', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ deviceId: identity.deviceId, name: identity.name })
+    });
+    if (res.ok) {
+      const data = await res.json();
+      applyRemoteState(data, identity);
+    }
+  } catch (err) {
+    console.warn('Could not register with the server; will retry when online.', err);
+  }
+  return identity;
+}
+
+async function ensureRegistered() {
+  const identity = state.identity;
+  if (!identity) return false;
+  try {
+    const res = await fetchWithTimeout('/api/register', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ deviceId: identity.deviceId, name: identity.name })
+    });
+    if (!res.ok) return false;
+    const data = await res.json();
+    applyRemoteState(data, identity);
+    return true;
+  } catch (err) {
+    console.warn('Could not register with the server; will retry when online.', err);
+    return false;
+  }
+}
+
+async function pullProgress() {
+  const identity = state.identity;
+  if (!identity) return false;
+  try {
+    const res = await fetchWithTimeout(
+      `/api/state?deviceId=${encodeURIComponent(identity.deviceId)}`,
+      { headers: { Accept: 'application/json' } }
+    );
+    if (res.status === 404) {
+      await ensureRegistered();
+      return false;
+    }
+    if (!res.ok) return false;
+    const data = await res.json();
+    return applyRemoteState(data, identity);
+  } catch (err) {
+    console.warn('Could not load synced progress; using local data.', err);
+    return false;
+  }
+}
+
+async function flushOutbox(useKeepalive = false) {
+  if (syncInFlight) return false;
+  const identity = state.identity;
+  if (!identity) return false;
+  if (readOutbox().length === 0) return true;
+  if (typeof navigator !== 'undefined' && navigator.onLine === false) return false;
+  syncInFlight = true;
+  try {
+    let reRegistered = false;
+    while (true) {
+      const batch = readOutbox().slice(0, SYNC_BATCH_SIZE);
+      if (batch.length === 0) return true;
+      const res = await fetchWithTimeout('/api/sync', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ deviceId: identity.deviceId, events: batch }),
+        keepalive: useKeepalive
+      }, useKeepalive ? 0 : 8000);
+      if (res.status === 404 && !reRegistered) {
+        reRegistered = true;
+        const ok = await ensureRegistered();
+        if (!ok) return false;
+        continue;
+      }
+      if (!res.ok) return false;
+      const sent = new Set(batch.map((event) => event.eventId));
+      writeOutbox(readOutbox().filter((event) => !sent.has(event.eventId)));
+      if (batch.length < SYNC_BATCH_SIZE) return true;
+    }
+  } catch (err) {
+    console.warn('Progress upload failed; will retry.', err);
+    return false;
+  } finally {
+    syncInFlight = false;
   }
 }
 
@@ -476,7 +727,7 @@ function getCourseStats(course) {
   return stats;
 }
 
-function recordAnswer(question, correct, persist) {
+function recordAnswer(question, correct, persist, meta) {
   const now = Date.now();
   const prev = getRecord(question.id);
   const prevBox = prev ? prev.box : 0;
@@ -491,6 +742,24 @@ function recordAnswer(question, correct, persist) {
   }
   state.progress[question.id] = { box, due, updatedAt: now };
   if (persist) saveProgress();
+  const session = state.session;
+  const mode = meta && meta.mode ? meta.mode : (session && session.mode) || 'practice';
+  const course = meta && meta.course
+    ? meta.course
+    : (session && session.courseCode) || courseCodeForQuestion(question.id);
+  if (state.identity) {
+    enqueueEvent({
+      eventId: makeId(),
+      questionId: question.id,
+      course,
+      correct: Boolean(correct),
+      mode,
+      box,
+      due,
+      updatedAt: now,
+      answeredAt: now
+    });
+  }
   return state.progress[question.id];
 }
 
@@ -703,6 +972,111 @@ function renderCoursesLoadingScreen() {
   }, { scrollTop: true });
 }
 
+function continueBoot() {
+  if (restoreSession()) return;
+  renderCoursesScreen();
+}
+
+function renderNameScreen(options = {}) {
+  const notice = options.notice || null;
+  const input = h('input', {
+    id: 'student-name',
+    class: 'text-input',
+    type: 'text',
+    name: 'student-name',
+    placeholder: 'YOUR NAME',
+    autocomplete: 'name',
+    maxlength: 60,
+    autocapitalize: 'words',
+    'aria-describedby': 'student-name-hint'
+  });
+  const submit = h('button', {
+    type: 'submit',
+    class: 'btn cut-xs',
+    disabled: true
+  }, icon('check'), 'START');
+  input.addEventListener('input', () => {
+    submit.disabled = normalizeName(input.value) === '' || form.dataset.busy === 'true';
+  });
+  const form = h('form', {
+    class: 'fill-form',
+    noValidate: true,
+    onsubmit: async (event) => {
+      event.preventDefault();
+      const name = normalizeName(input.value);
+      if (!name || form.dataset.busy === 'true') return;
+      form.dataset.busy = 'true';
+      submit.disabled = true;
+      submit.replaceChildren(icon('clock'), 'LINKING');
+      const identity = await registerIdentity(name);
+      if (!identity) {
+        form.dataset.busy = 'false';
+        submit.disabled = false;
+        submit.replaceChildren(icon('check'), 'START');
+        return;
+      }
+      continueBoot();
+    }
+  },
+    h('label', { class: 'field-label', for: 'student-name' }, 'STUDENT NAME'),
+    h('div', { class: 'fill-row' }, input, submit),
+    h('p', { class: 'field-hint', id: 'student-name-hint' },
+      'USE THE SAME NAME ON PHONE AND PC. ANSWERS UPLOAD AUTOMATICALLY WHEN ONLINE.'
+    )
+  );
+
+  const panel = h('section', { class: 'screen-panel' },
+    buildScreenHead({
+      index: '00_IDENTITY',
+      title: 'STUDENT NAME',
+      subtitle: 'BIND THIS DEVICE TO A STUDENT',
+      glyph: 'target'
+    }),
+    notice ? buildNotice('SESSION NOTE', notice, 'callout--warning') : null,
+    buildNotice('DEVICE LINK', 'PROGRESS SAVES ON THIS DEVICE AND UPLOADS FOR ANALYSIS.'),
+    form
+  );
+
+  renderPanel(panel, {
+    panelId: 'identity',
+    title: 'STUDENT NAME',
+    status: 'AWAITING NAME',
+    footer: 'NAME THE TERMINAL. TRACK THE WORK.'
+  }, { scrollTop: true, focusSelector: '#student-name' });
+}
+
+async function switchStudent() {
+  const identity = state.identity;
+  if (!identity) return;
+  const ok = window.confirm(
+    `Switch student? Local progress for ${identity.name} will be cleared from this device after syncing.`
+  );
+  if (!ok) return;
+  const synced = await flushOutbox();
+  if (!synced && readOutbox().length > 0) {
+    window.alert('Some answers have not uploaded yet. Connect to the internet and try again.');
+    return;
+  }
+  if (syncTimerId) {
+    clearTimeout(syncTimerId);
+    syncTimerId = null;
+  }
+  for (const key of [STORAGE_KEY, SESSION_KEY, VIEW_KEY, OUTBOX_KEY, IDENTITY_KEY]) {
+    try {
+      window.localStorage.removeItem(key);
+    } catch (err) {
+      console.warn('Could not clear local state.', err);
+    }
+  }
+  clearMockTimer();
+  state.identity = null;
+  state.progress = Object.create(null);
+  state.session = null;
+  state.lastSummary = null;
+  state.currentCourseCode = null;
+  renderNameScreen();
+}
+
 async function runCatalogLoad() {
   const bootView = readStoredJson(VIEW_KEY);
   renderCoursesLoadingScreen();
@@ -716,12 +1090,17 @@ async function runCatalogLoad() {
   }
   persistReady = true;
   state.progress = readProgress();
+  state.identity = readIdentity();
   if (bootView && isPlainObject(bootView) && typeof bootView.courseCode === 'string'
     && state.catalog.some((course) => course.code === bootView.courseCode)) {
     state.currentCourseCode = bootView.courseCode;
   }
-  if (restoreSession()) return;
-  renderCoursesScreen();
+  if (!state.identity) {
+    renderNameScreen();
+    return;
+  }
+  await pullProgress();
+  continueBoot();
 }
 
 function buildCourseCard(course, index) {
@@ -818,8 +1197,14 @@ function renderCoursesScreen() {
     buildScreenHead({
       index: '01_COURSES',
       title: 'SELECT COURSE',
-      subtitle: 'CHOOSE A COURSE TO OPEN ITS DRILL MODES // PROGRESS STAYS ON THIS DEVICE',
-      glyph: 'layers'
+      subtitle: `CHOOSE A COURSE TO OPEN ITS DRILL MODES // STUDENT: ${state.identity ? state.identity.name.toUpperCase() : 'UNLINKED'}`,
+      glyph: 'layers',
+      action: state.identity ? h('button', {
+        type: 'button',
+        class: 'micro-button',
+        'aria-label': `Current student ${state.identity.name}. Switch student`,
+        onclick: switchStudent
+      }, icon('radio'), 'SWITCH') : null
     }),
     buildStorageWarning(),
     buildTelemetry([
@@ -1295,7 +1680,7 @@ function answerPractice(value) {
   const result = makeResult(session.current, value);
   if (!result.answered) return;
   session.results.push(result);
-  recordAnswer(result.q, result.correct, true);
+  recordAnswer(result.q, result.correct, true, { mode: session.mode, course: session.courseCode });
   session.feedback = result;
   persistSession();
   renderPracticeQuestion();
@@ -2000,7 +2385,7 @@ function finishMock(options = {}) {
 
   const results = mock.attempts.map((attempt, index) => makeResult(attempt, mock.answers[index]));
   for (const result of results) {
-    if (result.answered) recordAnswer(result.q, result.correct, false);
+    if (result.answered) recordAnswer(result.q, result.correct, false, { mode: 'mock', course: session.courseCode });
   }
   saveProgress();
 
@@ -2113,8 +2498,15 @@ function handleKeydown(event) {
 function init() {
   document.addEventListener('keydown', handleKeydown);
   document.addEventListener('visibilitychange', () => {
-    if (!document.hidden) tickMock();
+    if (!document.hidden) {
+      tickMock();
+      flushOutbox();
+    } else {
+      flushOutbox(true);
+    }
   });
+  window.addEventListener('online', () => { flushOutbox(); });
+  window.addEventListener('pagehide', () => { flushOutbox(true); });
   runCatalogLoad();
 }
 

@@ -1,3 +1,6 @@
 materials/
 material/
 .env
+
+.wrangler/
+.dev.vars*

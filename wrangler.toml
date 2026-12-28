@@ -1,0 +1,8 @@
+name = "cbt-summer"
+pages_build_output_dir = "public"
+compatibility_date = "2026-12-28"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "cbt-progress"
+database_id = "483720ed-7eff-44e6-a251-c430fa10e895"
