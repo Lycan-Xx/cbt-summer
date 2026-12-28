@@ -36,13 +36,26 @@ const ICON_PATHS = {
   tag: '<path d="M20 13 13 20a2 2 0 0 1-2.8 0L3 12.8V3h9.8L20 10.2a2 2 0 0 1 0 2.8Z"/><circle cx="8" cy="8" r="1"/>',
   sliders: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
   message: '<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 3 12a8.4 8.4 0 0 1 8.4-8.4h.6A8.4 8.4 0 0 1 21 11.5Z"/>',
-  code: '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>'
+  code: '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>',
+  flask: '<path d="M9 3h6"/><path d="M10 3v6l-5.5 9.5A2 2 0 0 0 6.2 21h11.6a2 2 0 0 0 1.7-2.5L14 9V3"/><path d="M7.5 15h9"/>',
+  atom: '<circle cx="12" cy="12" r="1.5"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(45 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.5" transform="rotate(-45 12 12)"/>',
+  molecule: '<circle cx="6" cy="6" r="2"/><circle cx="18" cy="6" r="2"/><circle cx="12" cy="18" r="2"/><path d="m7.7 7.2 2.9 8.8M16.3 7.2l-2.9 8.8M8 6h8"/>',
+  beaker: '<path d="M6 3h12"/><path d="M8 3v14a4 4 0 0 0 8 0V3"/><path d="M8 12h8"/>',
+  bolt: '<path d="M13 2 4 14h6l-1 8 9-12h-6l1-8Z"/>',
+  book: '<path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2V5Z"/><path d="M19 19H6a2 2 0 0 0-2 2"/>',
+  globe: '<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/>',
+  hexagon: '<path d="m12 2 8.5 5v10L12 22l-8.5-5V7L12 2Z"/><circle cx="12" cy="12" r="2.5"/>'
 };
+
+const COURSE_COLORS = ['#86EFAC', '#93C5FD', '#FDE68A', '#FCA5A5', '#C4B5FD', '#67E8F9', '#F9A8D4', '#FDBA74'];
+const COURSE_ICONS = ['flask', 'atom', 'molecule', 'beaker', 'bolt', 'book', 'globe', 'hexagon'];
+const RECENT_COURSES_LIMIT = 6;
 
 const state = {
   catalog: [],
   catalogError: null,
   currentCourseCode: null,
+  recentCourses: [],
   progress: Object.create(null),
   identity: null,
   storageError: false,
@@ -54,6 +67,9 @@ let mockTimerId = null;
 let persistReady = false;
 let syncTimerId = null;
 let syncInFlight = false;
+let sessionGuardPushed = false;
+let suppressGuardPop = false;
+let allowSessionExit = false;
 
 function icon(name) {
   const template = document.createElement('template');
@@ -81,6 +97,8 @@ function h(tag, attrs, ...children) {
         for (const [dataKey, dataValue] of Object.entries(value)) {
           if (dataValue !== null && dataValue !== undefined) el.dataset[dataKey] = String(dataValue);
         }
+      } else if (key === 'style') {
+        el.setAttribute('style', value);
       } else if (key.startsWith('on') && typeof value === 'function') {
         el.addEventListener(key.slice(2).toLowerCase(), value);
       } else if (key in el && !key.startsWith('aria') && !key.startsWith('data') && typeof el[key] !== 'function') {
@@ -501,10 +519,48 @@ function persistSession() {
 function persistView() {
   if (!persistReady) return;
   try {
-    window.localStorage.setItem(VIEW_KEY, JSON.stringify({ courseCode: state.currentCourseCode }));
+    window.localStorage.setItem(VIEW_KEY, JSON.stringify({
+      courseCode: state.currentCourseCode,
+      recentCourses: state.recentCourses
+    }));
   } catch (err) {
     console.warn('Could not save the last page.', err);
   }
+}
+
+function touchRecentCourse(code) {
+  if (!code) return;
+  const next = [code, ...state.recentCourses.filter((item) => item !== code)];
+  state.recentCourses = next.slice(0, RECENT_COURSES_LIMIT);
+  persistView();
+}
+
+function orderCoursesByRecent(catalog, recentCourses) {
+  const byCode = new Map(catalog.map((course) => [course.code, course]));
+  const ordered = [];
+  for (const code of recentCourses) {
+    const course = byCode.get(code);
+    if (course) {
+      ordered.push(course);
+      byCode.delete(code);
+    }
+  }
+  for (const course of catalog) {
+    if (byCode.has(course.code)) ordered.push(course);
+  }
+  return ordered;
+}
+
+function courseVisual(course) {
+  const code = String(course.code || '');
+  let hash = 0;
+  for (let i = 0; i < code.length; i += 1) {
+    hash = (hash * 31 + code.charCodeAt(i)) >>> 0;
+  }
+  return {
+    color: COURSE_COLORS[hash % COURSE_COLORS.length],
+    iconName: course.error ? 'alert' : COURSE_ICONS[hash % COURSE_ICONS.length]
+  };
 }
 
 function findQuestionById(course, id) {
@@ -714,7 +770,15 @@ function getCurrentCourse() {
 }
 
 function getCourseStats(course) {
-  const stats = { total: course.questions.length, mastered: 0, due: 0, missed: 0, fresh: 0 };
+  const stats = {
+    total: course.questions.length,
+    seen: 0,
+    mastered: 0,
+    due: 0,
+    missed: 0,
+    fresh: 0,
+    boxes: new Array(MASTERED_BOX + 1).fill(0)
+  };
   const now = Date.now();
   for (const question of course.questions) {
     const record = getRecord(question.id);
@@ -722,11 +786,28 @@ function getCourseStats(course) {
       stats.fresh += 1;
       continue;
     }
+    stats.seen += 1;
+    stats.boxes[record.box] += 1;
     if (record.box >= MASTERED_BOX) stats.mastered += 1;
     if (record.box === 0) stats.missed += 1;
     if (record.due <= now) stats.due += 1;
   }
   return stats;
+}
+
+function getCourseStatus(stats, course) {
+  if (course.error) return { label: 'ERROR', tone: 'error' };
+  if (stats.total === 0) return { label: 'NO QUESTIONS', tone: 'error' };
+  if (stats.seen === 0) return { label: 'NOT STARTED', tone: 'new' };
+  if (stats.mastered === stats.total) return { label: 'MASTERED', tone: 'done' };
+  if (stats.missed > 0) return { label: 'RETRY MISSED', tone: 'due' };
+  if (stats.due > 0) return { label: 'REVIEW DUE', tone: 'due' };
+  if (stats.seen < stats.total) return { label: 'IN PROGRESS', tone: 'progress' };
+  return { label: 'UP TO DATE', tone: 'done' };
+}
+
+function buildStatusChip(status) {
+  return h('span', { class: `card-status card-status--${status.tone}` }, status.label);
 }
 
 function recordAnswer(question, correct, persist, meta) {
@@ -837,6 +918,54 @@ function setChrome(meta) {
   if (footerEl && meta.footer) footerEl.textContent = meta.footer;
 }
 
+function syncExitGuard() {
+  const active = Boolean(state.session);
+  if (active && !sessionGuardPushed) {
+    try {
+      window.history.pushState({ cbtGuard: true }, '');
+      sessionGuardPushed = true;
+    } catch (err) {
+      sessionGuardPushed = false;
+    }
+  } else if (!active && sessionGuardPushed) {
+    sessionGuardPushed = false;
+    if (window.history.state && window.history.state.cbtGuard) {
+      suppressGuardPop = true;
+      try {
+        window.history.back();
+      } catch (err) {
+        suppressGuardPop = false;
+      }
+    }
+  }
+}
+
+function handlePopState() {
+  if (suppressGuardPop) {
+    suppressGuardPop = false;
+    return;
+  }
+  if (!state.session) return;
+  const leave = window.confirm('Leave CHEM CBT? Your progress is saved and you can continue later.');
+  if (!leave) {
+    try {
+      window.history.pushState({ cbtGuard: true }, '');
+      sessionGuardPushed = true;
+    } catch (err) {
+      sessionGuardPushed = false;
+    }
+    return;
+  }
+  allowSessionExit = true;
+  sessionGuardPushed = false;
+  try {
+    window.history.back();
+  } catch (err) {
+    allowSessionExit = false;
+  }
+  window.setTimeout(() => { allowSessionExit = false; }, 800);
+}
+
 function renderPanel(panel, meta, options = {}) {
   const screen = document.getElementById('screen');
   screen.replaceChildren(panel);
@@ -857,6 +986,7 @@ function renderPanel(panel, meta, options = {}) {
     const target = screen.querySelector(options.focusSelector);
     if (target && typeof target.focus === 'function') target.focus({ preventScroll: true });
   }
+  syncExitGuard();
 }
 
 function buildSegmentedMeter(total, filled, label) {
@@ -1050,7 +1180,7 @@ async function switchStudent() {
   const identity = state.identity;
   if (!identity) return;
   const ok = window.confirm(
-    `Switch student? Local progress for ${identity.name} will be cleared from this device after syncing.`
+    `Change student? Local progress for ${identity.name} will be cleared from this device after syncing.`
   );
   if (!ok) return;
   const synced = await flushOutbox();
@@ -1075,6 +1205,7 @@ async function switchStudent() {
   state.session = null;
   state.lastSummary = null;
   state.currentCourseCode = null;
+  state.recentCourses = [];
   renderNameScreen();
 }
 
@@ -1092,9 +1223,17 @@ async function runCatalogLoad() {
   persistReady = true;
   state.progress = readProgress();
   state.identity = readIdentity();
-  if (bootView && isPlainObject(bootView) && typeof bootView.courseCode === 'string'
-    && state.catalog.some((course) => course.code === bootView.courseCode)) {
-    state.currentCourseCode = bootView.courseCode;
+  if (bootView && isPlainObject(bootView)) {
+    if (typeof bootView.courseCode === 'string'
+      && state.catalog.some((course) => course.code === bootView.courseCode)) {
+      state.currentCourseCode = bootView.courseCode;
+    }
+    if (Array.isArray(bootView.recentCourses)) {
+      const validCodes = new Set(state.catalog.map((course) => course.code));
+      state.recentCourses = bootView.recentCourses
+        .filter((code, index, arr) => typeof code === 'string' && validCodes.has(code) && arr.indexOf(code) === index)
+        .slice(0, RECENT_COURSES_LIMIT);
+    }
   }
   if (!state.identity) {
     renderNameScreen();
@@ -1104,27 +1243,30 @@ async function runCatalogLoad() {
   continueBoot();
 }
 
-function buildCourseCard(course, index) {
+function buildCourseCard(course, index, options = {}) {
   const stats = getCourseStats(course);
+  const status = getCourseStatus(stats, course);
+  const visual = courseVisual(course);
   const hasError = Boolean(course.error);
   const total = course.questions.length;
+  const isRecent = Boolean(options.isRecent);
   const ariaLabel = hasError
     ? `${course.code} ${course.title}. Error loading questions: ${course.error}`
-    : `${course.code} ${course.title}. ${total} questions, ${stats.mastered} mastered, ${stats.due} due now.`;
+    : `${course.code} ${course.title}. ${status.label}. ${stats.seen} of ${total} practised, ${stats.mastered} mastered, ${stats.due} due now.`;
 
   const bodyChildren = [];
   if (hasError) {
     bodyChildren.push(h('span', { class: 'card-error' }, `COULD NOT LOAD QUESTIONS // ${course.error}`));
   } else {
     bodyChildren.push(h('span', { class: 'card-stats' },
-      buildStat('QUESTIONS', String(total), false),
+      buildStat('SEEN', `${stats.seen}/${total}`, false),
       buildStat('MASTERED', String(stats.mastered), false),
       buildStat('DUE', String(stats.due), stats.due > 0)
     ));
-    const lit = total > 0 ? Math.round((stats.mastered / total) * 12) : 0;
+    const lit = total > 0 ? Math.round((stats.seen / total) * 12) : 0;
     bodyChildren.push(h('span', { class: 'meter-row' },
-      buildCourseMeter(lit, `${stats.mastered} of ${total} mastered`),
-      h('span', { class: 'meter-ratio' }, `${stats.mastered}/${total}`),
+      buildCourseMeter(lit, `${stats.seen} of ${total} questions practised`),
+      h('span', { class: 'meter-ratio' }, `${stats.seen}/${total}`),
       total > 0 && stats.mastered === total
         ? h('span', { class: 'status-control is-complete', 'aria-hidden': 'true' }, icon('check'))
         : null
@@ -1134,21 +1276,27 @@ function buildCourseCard(course, index) {
   return h('li', { class: 'card-item' },
     h('button', {
       type: 'button',
-      class: 'course-card cut-sm',
+      class: `course-card cut-sm course-card--${status.tone}`,
+      style: `--course-accent: ${visual.color}`,
       dataset: { code: course.code },
       disabled: hasError,
       'aria-label': ariaLabel,
       onclick: hasError ? null : () => {
         state.currentCourseCode = course.code;
         state.lastSummary = null;
+        touchRecentCourse(course.code);
         renderModesScreen();
       }
     },
       h('span', { class: 'card-index' }, pad2(index + 1)),
       h('span', { class: 'card-body' },
         h('span', { class: 'card-topline' },
-          h('span', { class: 'card-code' }, course.code),
-          h('span', { class: 'card-icon', 'aria-hidden': 'true' }, icon(hasError ? 'alert' : 'layers'))
+          h('span', { class: 'card-code-wrap' },
+            h('span', { class: 'card-code' }, course.code),
+            buildStatusChip(status),
+            isRecent ? h('span', { class: 'card-recent' }, stats.seen > 0 ? 'LAST PRACTISED' : 'RECENT') : null
+          ),
+          h('span', { class: 'card-icon', 'aria-hidden': 'true' }, icon(visual.iconName))
         ),
         h('span', { class: 'card-title' }, course.title),
         bodyChildren
@@ -1184,15 +1332,19 @@ function renderCoursesScreen() {
     return;
   }
 
-  const totalQuestions = state.catalog.reduce((sum, course) => sum + course.questions.length, 0);
-  const totalDue = state.catalog.reduce((sum, course) => sum + getCourseStats(course).due, 0);
+  const orderedCatalog = orderCoursesByRecent(state.catalog, state.recentCourses);
+  const statsByCode = new Map(state.catalog.map((course) => [course.code, getCourseStats(course)]));
+  const totalDue = state.catalog.reduce((sum, course) => sum + statsByCode.get(course.code).due, 0);
+  const practisedCourses = state.catalog.reduce((sum, course) => sum + (statsByCode.get(course.code).seen > 0 ? 1 : 0), 0);
   const courseList = state.catalog.length === 0
     ? buildNotice(
       'NO COURSES YET',
       'ADD A QUESTION FILE TO public/data/ AND ITS ENTRY TO public/data/index.json, THEN RELOAD.',
       'callout--warning'
     )
-    : h('ul', { class: 'card-list' }, state.catalog.map((course, index) => buildCourseCard(course, index)));
+    : h('ul', { class: 'card-list' }, orderedCatalog.map((course, index) =>
+      buildCourseCard(course, index, { isRecent: state.recentCourses[0] === course.code })
+    ));
 
   const panel = h('section', { class: 'screen-panel' },
     buildScreenHead({
@@ -1203,14 +1355,14 @@ function renderCoursesScreen() {
       action: state.identity ? h('button', {
         type: 'button',
         class: 'micro-button',
-        'aria-label': `Current student ${state.identity.name}. Switch student`,
+        'aria-label': `Change student (currently ${state.identity.name})`,
         onclick: switchStudent
-      }, icon('radio'), 'SWITCH') : null
+      }, icon('radio'), 'CHANGE STUDENT') : null
     }),
     buildStorageWarning(),
     buildTelemetry([
       { label: 'COURSES', value: String(state.catalog.length) },
-      { label: 'QUESTIONS', value: String(totalQuestions) },
+      { label: 'PRACTISED', value: `${practisedCourses}/${state.catalog.length}` },
       { label: 'DUE NOW', value: String(totalDue), accent: totalDue > 0 }
     ]),
     courseList
@@ -1233,6 +1385,8 @@ function renderModesScreen(notice) {
   persistView();
 
   const stats = getCourseStats(course);
+  const status = getCourseStatus(stats, course);
+  const visual = courseVisual(course);
   const total = course.questions.length;
   const bankBroken = Boolean(course.error);
   const bankEmpty = total === 0;
@@ -1315,10 +1469,26 @@ function renderModesScreen(notice) {
       ? buildNotice('NO QUESTIONS', `NO QUESTIONS FOUND IN ${course.file}.`, 'callout--warning')
       : null,
     buildTelemetry([
-      { label: 'QUESTIONS', value: String(total) },
-      { label: 'DUE NOW', value: String(stats.due), accent: stats.due > 0 },
-      { label: 'MASTERED', value: `${stats.mastered}/${total}` }
+      { label: 'PRACTISED', value: `${stats.seen}/${total}` },
+      { label: 'MASTERED', value: `${stats.mastered}/${total}` },
+      { label: 'DUE NOW', value: String(stats.due), accent: stats.due > 0 }
     ]),
+    h('div', { class: 'progress-card', style: `--course-accent: ${visual.color}` },
+      h('div', { class: 'progress-card-head' },
+        h('span', { class: 'card-code' }, course.code),
+        buildStatusChip(status)
+      ),
+      h('div', { class: 'meter-row' },
+        buildCourseMeter(total > 0 ? Math.round((stats.seen / total) * 12) : 0, `${stats.seen} of ${total} questions practised`),
+        h('span', { class: 'meter-ratio' }, `${stats.seen}/${total}`)
+      ),
+      h('p', { class: 'section-note' },
+        `BOX 0 (MISSED): ${stats.boxes[0]} // BOX 1: ${stats.boxes[1]} // BOX 2: ${stats.boxes[2]} // MASTERED (BOX ${MASTERED_BOX}): ${stats.boxes[MASTERED_BOX]} // NOT STARTED: ${stats.fresh}`
+      ),
+      h('p', { class: 'section-note' },
+        `A QUESTION IS MASTERED AFTER ${MASTERED_BOX} CORRECT ANSWERS IN SEPARATE REVIEWS. BOTH PRACTICE AND MOCK EXAMS COUNT.`
+      )
+    ),
     modeCards
   );
 
@@ -1734,6 +1904,12 @@ function nextPractice() {
 function endPracticeSession() {
   const session = state.session;
   if (!session || session.mode === 'mock') return;
+  const ok = window.confirm(
+    session.results.length === 0
+      ? 'End this session? No answers have been recorded yet.'
+      : 'End this session and view your results?'
+  );
+  if (!ok) return;
   if (session.results.length === 0) {
     state.session = null;
     persistSession();
@@ -2532,6 +2708,13 @@ function init() {
   });
   window.addEventListener('online', () => { flushOutbox(); });
   window.addEventListener('pagehide', () => { flushOutbox(true); });
+  window.addEventListener('popstate', handlePopState);
+  window.addEventListener('beforeunload', (event) => {
+    if (!state.session || allowSessionExit) return undefined;
+    event.preventDefault();
+    event.returnValue = '';
+    return '';
+  });
   runCatalogLoad();
 }
 
