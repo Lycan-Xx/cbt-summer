@@ -203,10 +203,10 @@ function renderMockQuestion(options = {}) {
           disabled: confirmOpen,
           'aria-pressed': isSelected ? 'true' : 'false',
           dataset: { optionIndex: i },
-          'aria-label': `Option ${i + 1}: ${option.text}`,
+          'aria-label': `Option ${String.fromCharCode(97 + i)}: ${option.text}`,
           onclick: confirmOpen ? null : () => selectMockOption(i)
         },
-          h('span', { class: 'option-key' }, String(i + 1)),
+          h('span', { class: 'option-key' }, String.fromCharCode(97 + i)),
           h('span', { class: 'option-text' }, option.text),
           h('span', { class: 'option-indicator', 'aria-hidden': 'true' }, icon(isSelected ? 'radioOn' : 'radio'))
         );

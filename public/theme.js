@@ -1,13 +1,14 @@
 (function () {
   var root = document.documentElement;
   var media = window.matchMedia('(prefers-color-scheme: dark)');
+  var saved = null;
   try {
-    var saved = localStorage.getItem('theme');
-    if (saved === 'light' || saved === 'dark') root.dataset.theme = saved;
+    saved = localStorage.getItem('theme');
   } catch (e) {}
+  root.dataset.theme = saved === 'light' || saved === 'dark' ? saved : 'dark';
 
   function isDark() {
-    return root.dataset.theme ? root.dataset.theme === 'dark' : media.matches;
+    return root.dataset.theme !== 'light';
   }
 
   document.addEventListener('DOMContentLoaded', function () {
@@ -26,7 +27,6 @@
       try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
       paint();
     });
-    media.addEventListener('change', paint);
     if (bar) bar.appendChild(btn);
     paint();
   });

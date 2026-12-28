@@ -1,32 +1,30 @@
 /* CBT design system: white + purple (tints are mixes of the two).
    Flat, no gradients, cut corners or motion. */
 :root {
-  color-scheme: light;
-  --bg: #FFFFFF;
-  --ink: #5B21B6;
-  --success: #15803D;
-  --success-tint: #DCFCE7;
-  --danger: #B91C1C;
-  --danger-tint: #FEE2E2;
-  --tint: #F4F0FB;   /* 7% purple */
-  --line: #D6C8ED;   /* 25% purple */
+  color-scheme: dark;
+  --bg: #170F26;
+  --ink: #E9E1FA;
+  --success: #86EFAC;
+  --success-tint: #163827;
+  --danger: #FCA5A5;
+  --danger-tint: #3F2022;
+  --tint: #261A40;
+  --line: #4A3A70;
   --r: 8px;
   --s1: 4px; --s2: 8px; --s3: 16px; --s4: 24px;
   --small: 0.875rem;
   --font: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
 }
-/* Dark: follows the device unless the person picks a theme */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) { color-scheme: dark; --bg: #170F26; --ink: #E9E1FA; --success: #86EFAC; --success-tint: #163827; --danger: #FCA5A5; --danger-tint: #3F2022; --tint: #261A40; --line: #4A3A70; }
-}
 :root[data-theme="dark"] { color-scheme: dark; --bg: #170F26; --ink: #E9E1FA; --success: #86EFAC; --success-tint: #163827; --danger: #FCA5A5; --danger-tint: #3F2022; --tint: #261A40; --line: #4A3A70; }
+:root[data-theme="light"] { color-scheme: light; --bg: #FFFFFF; --ink: #5B21B6; --success: #15803D; --success-tint: #DCFCE7; --danger: #B91C1C; --danger-tint: #FEE2E2; --tint: #F4F0FB; --line: #D6C8ED; }
 *, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--font); }
+body { margin: 0; min-width: 0; background: var(--bg); color: var(--ink); font: 16px/1.5 var(--font); }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; }
 button:disabled { cursor: not-allowed; }
 :where(a, button, input):focus-visible { outline: 3px solid var(--ink); outline-offset: 2px; }
 h1, h2, h3, p, dl, dd, ul { margin: 0; padding: 0; }
+p, dd, li, button { overflow-wrap: anywhere; }
 ul { list-style: none; }
 
 /* Old decoration: hidden until removed from the HTML */
@@ -53,8 +51,8 @@ body.page-mock .hud-footer { display: none; }
 .question-tags, .missed-head, .missed-tags, .source-line { justify-content: flex-start; }
 
 /* Type */
-.display-title { font-size: clamp(1.5rem, 5vw, 2rem); line-height: 1.2; }
-.question-title { font-size: clamp(1.2rem, 4vw, 1.5rem); line-height: 1.4; }
+.display-title { font-size: 2rem; line-height: 1.2; }
+.question-title { font-size: 1.25rem; line-height: 1.4; overflow-wrap: anywhere; }
 .card-title, .mode-title, .feedback-title, .missed-question, .topic-name { font-size: 1.05rem; font-weight: 600; overflow-wrap: anywhere; }
 .index-heading, .section-sub, .card-code, .card-index, .stat-label, .telemetry-label, .callout-label,
 .mode-desc, .mode-meta, .field-label, .field-hint, .progress-label, .progress-mode, .feedback-status,
@@ -100,7 +98,7 @@ body.page-mock .hud-footer { display: none; }
 .timer-chip.is-urgent { background: var(--ink); color: var(--bg); }
 
 /* Answers */
-.option { display: flex; align-items: center; gap: var(--s3); width: 100%; min-height: 52px; padding: var(--s2) var(--s3); border: 2px solid var(--line); border-radius: var(--r); background: var(--bg); text-align: left; }
+.option { display: flex; align-items: flex-start; gap: var(--s3); width: 100%; min-width: 0; min-height: 52px; padding: var(--s2) var(--s3); border: 2px solid var(--line); border-radius: var(--r); background: var(--bg); text-align: left; }
 .option:hover:not(:disabled) { border-color: var(--ink); }
 .option:disabled { cursor: default; }
 .option-key { display: inline-grid; place-items: center; width: 32px; height: 32px; flex-shrink: 0; border-radius: 4px; background: var(--tint); font-weight: 700; }
@@ -141,8 +139,22 @@ body.page-mock .hud-footer { display: none; }
 .mock-chip.is-current { background: var(--ink); border-color: var(--ink); color: var(--bg); }
 
 @media (max-width: 480px) {
+  .bezel { width: 100%; }
+  .screen { padding: var(--s3) var(--s2); }
+  .topbar, .hud-footer { padding: var(--s2); }
+  .brand-wordmark { font-size: 0.875rem; }
+  .topbar-meta { max-width: 55%; justify-content: flex-end; }
+  .display-title { font-size: 1.5rem; }
+  .question-title { font-size: 1.1rem; }
   .card-arrow { display: none; }
+  .course-card, .mode-card { gap: var(--s2); padding: var(--s2); }
   .fill-row { flex-direction: column; }
   .question-actions .btn { width: 100%; }
-  .question-panel { padding: var(--s3) 0; border: 0; }
+  .question-panel, .feedback-panel, .result-hero, .missed-card { padding: var(--s2); }
+  .question-panel { border: 0; }
+  .option { align-items: flex-start; gap: var(--s2); min-height: 48px; padding: var(--s2); }
+  .option-key { width: 28px; height: 28px; }
+  .option-indicator { margin-left: auto; }
+  .telemetry-panel { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .topic-row { grid-template-columns: auto minmax(0, 1fr) auto; }
 }

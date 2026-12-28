@@ -1054,7 +1054,7 @@ function buildPracticeOption(option, index, feedback) {
     }
   }
 
-  let ariaLabel = `Option ${index + 1}: ${option.text}`;
+  let ariaLabel = `Option ${String.fromCharCode(97 + index)}: ${option.text}`;
   if (feedback) {
     if (option.correct) ariaLabel += '. Correct answer';
     else if (selected) ariaLabel += '. Your answer, incorrect';
@@ -1068,7 +1068,7 @@ function buildPracticeOption(option, index, feedback) {
     'aria-label': ariaLabel,
     onclick: feedback ? null : () => answerPractice(index)
   },
-    h('span', { class: 'option-key' }, String(index + 1)),
+    h('span', { class: 'option-key' }, String.fromCharCode(97 + index)),
     h('span', { class: 'option-text' }, option.text),
     h('span', { class: 'option-indicator', 'aria-hidden': 'true' }, icon(indicatorName))
   );
@@ -1809,10 +1809,10 @@ function renderMockQuestion(options = {}) {
           disabled: confirmOpen,
           'aria-pressed': isSelected ? 'true' : 'false',
           dataset: { optionIndex: i },
-          'aria-label': `Option ${i + 1}: ${option.text}`,
+          'aria-label': `Option ${String.fromCharCode(97 + i)}: ${option.text}`,
           onclick: confirmOpen ? null : () => selectMockOption(i)
         },
-          h('span', { class: 'option-key' }, String(i + 1)),
+          h('span', { class: 'option-key' }, String.fromCharCode(97 + i)),
           h('span', { class: 'option-text' }, option.text),
           h('span', { class: 'option-indicator', 'aria-hidden': 'true' }, icon(isSelected ? 'radioOn' : 'radio'))
         );
