@@ -927,24 +927,6 @@ function renderModesScreen(notice) {
   }, { scrollTop: true });
 }
 
-const PRACTICE_MODE_META = {
-  practice: {
-    label: 'PRACTICE',
-    index: '03_PRACTICE',
-    title: 'PRACTICE',
-    glyph: 'repeat',
-    status: 'PRACTICE // ACTIVE',
-    footer: 'READ. DECIDE. LEARN.'
-  },
-  missed: {
-    label: 'MISSED ONLY',
-    index: '03_MISSED',
-    title: 'MISSED ONLY',
-    glyph: 'flag',
-    status: 'MISSED // ACTIVE',
-    footer: 'RECLAIM THE MISS. LOCK IT IN.'
-  }
-};
 
 function buildPracticeQueue(questions) {
   const now = Date.now();
