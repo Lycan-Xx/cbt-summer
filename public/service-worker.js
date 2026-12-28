@@ -1,4 +1,4 @@
-const CACHE_NAME = 'v3-cbt-summer';
+const CACHE_NAME = 'v5-cbt-summer';
 const STATIC_ASSETS = [
   './',
   'index.html',

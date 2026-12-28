@@ -167,12 +167,27 @@ function getRecord(questionId) {
 }
 
 function makeAttemptFromStored(question, stored) {
-  const attempt = prepareAttempt(question);
-  if (isPlainObject(stored) && Array.isArray(stored.order) && attempt.order.length === stored.order.length) {
-    const valid = attempt.order.every((value, i) => stored.order[i] === value);
-    if (valid) return attempt;
+  if (!isPlainObject(stored) || !Array.isArray(stored.order)) return null;
+  if (question.type !== 'mcq') {
+    return stored.order.length === 0 ? prepareAttempt(question) : null;
   }
-  return null;
+  const order = stored.order;
+  if (order.length !== question.options.length) return null;
+  const valid = order.every((value, index) =>
+    Number.isInteger(value)
+      && value >= 0
+      && value < question.options.length
+      && order.indexOf(value) === index
+  );
+  if (!valid) return null;
+  return {
+    q: question,
+    order,
+    options: order.map((index) => {
+      const option = question.options[index];
+      return { text: option.text, correct: option.correct, why: option.why };
+    })
+  };
 }
 
 function persistSession() {
@@ -299,15 +314,18 @@ function restoreSession() {
     if (!attempt) return false;
     answeredAttempts.push(attempt);
   }
-  const attempts = [];
+  const answeredIds = new Set(answeredAttempts.map((attempt) => attempt.q.id));
+  const remaining = [];
   for (let i = 0; i < payload.questionIds.length; i += 1) {
-    const question = findQuestionById(course, payload.questionIds[i]);
+    const questionId = payload.questionIds[i];
+    if (answeredIds.has(questionId)) continue;
+    const question = findQuestionById(course, questionId);
     if (!question) return false;
     const attempt = makeAttemptFromStored(question, { order: payload.orders[i] });
     if (!attempt) return false;
-    attempts.push(attempt);
+    remaining.push(attempt);
   }
-  if (answeredAttempts.length === 0 && attempts.length === 0) return false;
+  if (answeredAttempts.length === 0 && remaining.length === 0) return false;
   const answers = Array.isArray(payload.answers) ? payload.answers : [];
   const corrects = Array.isArray(payload.corrects) ? payload.corrects : [];
   const answeredCount = Math.min(answers.length, corrects.length, answeredAttempts.length);
@@ -315,15 +333,14 @@ function restoreSession() {
   for (let i = 0; i < answeredCount; i += 1) {
     results.push(makeResult(answeredAttempts[i], answers[i]));
   }
-  const remaining = attempts;
   const feedback = isPlainObject(payload.feedback) && payload.feedback.answered === answeredCount && answeredCount > 0
     ? results[results.length - 1]
     : null;
   state.session = {
     mode: payload.mode,
     courseCode: course.code,
-    queue: remaining.slice(feedback ? 0 : 1),
-    current: feedback ? null : remaining[0] || null,
+    queue: remaining,
+    current: feedback ? null : remaining.shift() || null,
     feedback,
     results
   };
