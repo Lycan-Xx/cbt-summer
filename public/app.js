@@ -16,6 +16,7 @@ const SYNC_BATCH_SIZE = 200;
 const OUTBOX_MAX = 2000;
 const SYNC_DELAY_MS = 1200;
 const URGENT_TIMER_SECONDS = 5 * 60;
+const CONTACT_URL = 'https://wa.me/2347062284169';
 
 const ICON_PATHS = {
   layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/>',
@@ -34,7 +35,8 @@ const ICON_PATHS = {
   radioOn: '<circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="3" fill="currentColor" stroke="none"/>',
   target: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/>',
   tag: '<path d="M20 13 13 20a2 2 0 0 1-2.8 0L3 12.8V3h9.8L20 10.2a2 2 0 0 1 0 2.8Z"/><circle cx="8" cy="8" r="1"/>',
-  sliders: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>'
+  sliders: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
+  message: '<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 3 12a8.4 8.4 0 0 1 8.4-8.4h.6A8.4 8.4 0 0 1 21 11.5Z"/>'
 };
 
 const state = {
@@ -57,6 +59,16 @@ function icon(name) {
   const template = document.createElement('template');
   template.innerHTML = `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICON_PATHS[name] || ''}</svg>`;
   return template.content.firstElementChild;
+}
+
+function buildContactLink(className, label) {
+  return h('a', {
+    class: className,
+    href: CONTACT_URL,
+    target: '_blank',
+    rel: 'noopener noreferrer',
+    'aria-label': 'Contact us on WhatsApp'
+  }, icon('message'), label || 'CONTACT ON WHATSAPP');
 }
 
 function appendChildren(parent, children) {
@@ -828,7 +840,7 @@ function hasMockAnswer(answer) {
 }
 
 function setChrome(meta) {
-  if (meta.title) document.title = `${meta.title} // CBT FIELD TERMINAL`;
+  if (meta.title) document.title = `${meta.title} | CHEM CBT`;
   const statusEl = document.getElementById('top-status');
   if (statusEl && meta.status) statusEl.textContent = meta.status;
   const footerEl = document.getElementById('footer-affirmation');
@@ -955,20 +967,20 @@ function goToCourses() {
 
 function renderCoursesLoadingScreen() {
   const panel = h('section', { class: 'screen-panel' },
-    buildScreenHead({ index: '01_COURSES', title: 'SELECT COURSE', glyph: 'layers' }),
+    buildScreenHead({ index: 'COURSES', title: 'SELECT COURSE', glyph: 'layers' }),
     h('div', { class: 'callout cut-xs' },
       h('span', { class: 'callout-icon', 'aria-hidden': 'true' }, icon('layers')),
       h('div', {},
-        h('span', { class: 'callout-label' }, 'DATA LINK'),
-        h('p', { class: 'callout-text' }, 'LOADING COURSE INDEX...')
+        h('span', { class: 'callout-label' }, 'LOADING'),
+        h('p', { class: 'callout-text' }, 'LOADING COURSES...')
       )
     )
   );
   renderPanel(panel, {
     panelId: 'courses-loading',
     title: 'SELECT COURSE',
-    status: 'SYNCING',
-    footer: 'DISCIPLINE IS THE INTERFACE.'
+    status: 'LOADING',
+    footer: 'PRACTICE MAKES PROGRESS.'
   }, { scrollTop: true });
 }
 
@@ -1007,7 +1019,7 @@ function renderNameScreen(options = {}) {
       if (!name || form.dataset.busy === 'true') return;
       form.dataset.busy = 'true';
       submit.disabled = true;
-      submit.replaceChildren(icon('clock'), 'LINKING');
+      submit.replaceChildren(icon('clock'), 'SAVING');
       const identity = await registerIdentity(name);
       if (!identity) {
         form.dataset.busy = 'false';
@@ -1021,27 +1033,28 @@ function renderNameScreen(options = {}) {
     h('label', { class: 'field-label', for: 'student-name' }, 'STUDENT NAME'),
     h('div', { class: 'fill-row' }, input, submit),
     h('p', { class: 'field-hint', id: 'student-name-hint' },
-      'USE THE SAME NAME ON PHONE AND PC. ANSWERS UPLOAD AUTOMATICALLY WHEN ONLINE.'
+      'USE THE SAME NAME ON YOUR PHONE AND PC TO KEEP YOUR PROGRESS IN SYNC.'
     )
   );
 
   const panel = h('section', { class: 'screen-panel' },
     buildScreenHead({
-      index: '00_IDENTITY',
+      index: 'STUDENT',
       title: 'STUDENT NAME',
-      subtitle: 'BIND THIS DEVICE TO A STUDENT',
+      subtitle: 'ENTER YOUR NAME TO SAVE YOUR PROGRESS',
       glyph: 'target'
     }),
-    notice ? buildNotice('SESSION NOTE', notice, 'callout--warning') : null,
-    buildNotice('DEVICE LINK', 'PROGRESS SAVES ON THIS DEVICE AND UPLOADS FOR ANALYSIS.'),
-    form
+    notice ? buildNotice('NOTICE', notice, 'callout--warning') : null,
+    buildNotice('SAVING PROGRESS', 'YOUR PROGRESS IS SAVED ON THIS DEVICE AND SYNCED WHEN YOU ARE ONLINE.'),
+    form,
+    h('div', { class: 'result-actions' }, buildContactLink('btn btn--ghost cut-xs'))
   );
 
   renderPanel(panel, {
     panelId: 'identity',
     title: 'STUDENT NAME',
-    status: 'AWAITING NAME',
-    footer: 'NAME THE TERMINAL. TRACK THE WORK.'
+    status: 'ENTER YOUR NAME',
+    footer: 'YOUR PROGRESS IS SAVED AS YOU PRACTISE.'
   }, { scrollTop: true, focusSelector: '#student-name' });
 }
 
@@ -1108,12 +1121,12 @@ function buildCourseCard(course, index) {
   const hasError = Boolean(course.error);
   const total = course.questions.length;
   const ariaLabel = hasError
-    ? `${course.code} ${course.title}. Question bank error: ${course.error}`
+    ? `${course.code} ${course.title}. Error loading questions: ${course.error}`
     : `${course.code} ${course.title}. ${total} questions, ${stats.mastered} mastered, ${stats.due} due now.`;
 
   const bodyChildren = [];
   if (hasError) {
-    bodyChildren.push(h('span', { class: 'card-error' }, `BANK ERROR // ${course.error}`));
+    bodyChildren.push(h('span', { class: 'card-error' }, `COULD NOT LOAD QUESTIONS // ${course.error}`));
   } else {
     bodyChildren.push(h('span', { class: 'card-stats' },
       buildStat('QUESTIONS', String(total), false),
@@ -1161,24 +1174,24 @@ function renderCoursesScreen() {
   persistView();
   if (state.catalogError) {
     const panel = h('section', { class: 'screen-panel' },
-      buildScreenHead({ index: '01_COURSES', title: 'SELECT COURSE', glyph: 'layers' }),
+      buildScreenHead({ index: 'COURSES', title: 'SELECT COURSE', glyph: 'layers' }),
       buildNotice(
-        'INDEX ERROR',
-        `${state.catalogError} // CHECK public/data/index.json, THEN RETRY THE LINK.`,
+        'COURSE LIST ERROR',
+        `${state.catalogError} // CHECK public/data/index.json AND TRY AGAIN.`,
         'callout--warning'
       ),
       h('div', { class: 'result-actions' },
         h('button', { type: 'button', class: 'btn cut-xs', onclick: () => { runCatalogLoad(); } },
           icon('repeat'),
-          'RETRY LINK'
+          'TRY AGAIN'
         )
       )
     );
     renderPanel(panel, {
       panelId: 'courses',
       title: 'SELECT COURSE',
-      status: 'INDEX ERROR',
-      footer: 'SIGNAL LOST. RE-ESTABLISH.'
+      status: 'ERROR',
+      footer: 'CHECK YOUR CONNECTION AND TRY AGAIN.'
     }, { scrollTop: true });
     return;
   }
@@ -1187,17 +1200,17 @@ function renderCoursesScreen() {
   const totalDue = state.catalog.reduce((sum, course) => sum + getCourseStats(course).due, 0);
   const courseList = state.catalog.length === 0
     ? buildNotice(
-      'NO COURSES INDEXED',
-      'ADD A QUESTION BANK TO public/data/, ADD ITS ENTRY TO public/data/index.json, THEN RELOAD. NO CODE CHANGES REQUIRED.',
+      'NO COURSES YET',
+      'ADD A QUESTION FILE TO public/data/ AND ITS ENTRY TO public/data/index.json, THEN RELOAD.',
       'callout--warning'
     )
     : h('ul', { class: 'card-list' }, state.catalog.map((course, index) => buildCourseCard(course, index)));
 
   const panel = h('section', { class: 'screen-panel' },
     buildScreenHead({
-      index: '01_COURSES',
+      index: 'COURSES',
       title: 'SELECT COURSE',
-      subtitle: `CHOOSE A COURSE TO OPEN ITS DRILL MODES // STUDENT: ${state.identity ? state.identity.name.toUpperCase() : 'UNLINKED'}`,
+      subtitle: `CHOOSE A COURSE TO START PRACTISING // STUDENT: ${state.identity ? state.identity.name.toUpperCase() : 'NOT SET'}`,
       glyph: 'layers',
       action: state.identity ? h('button', {
         type: 'button',
@@ -1212,14 +1225,15 @@ function renderCoursesScreen() {
       { label: 'QUESTIONS', value: String(totalQuestions) },
       { label: 'DUE NOW', value: String(totalDue), accent: totalDue > 0 }
     ]),
-    courseList
+    courseList,
+    h('div', { class: 'result-actions' }, buildContactLink('btn btn--ghost cut-xs'))
   );
 
   renderPanel(panel, {
     panelId: 'courses',
     title: 'SELECT COURSE',
-    status: 'COURSES READY',
-    footer: 'DISCIPLINE IS THE INTERFACE.'
+    status: 'READY',
+    footer: 'PRACTICE MAKES PROGRESS.'
   }, { scrollTop: true, keepView: true });
 }
 
@@ -1246,7 +1260,7 @@ function renderModesScreen(notice) {
       icon: 'repeat',
       title: 'PRACTICE',
       desc: `UP TO ${practiceCount} QUESTION${practiceCount === 1 ? '' : 'S'} // DUE FIRST, THEN NEW`,
-      meta: `${stats.due} DUE NOW // ${stats.fresh} NEW // FALLBACK: NOT-YET-DUE // MISSED RETURNS IN ~${REQUEUE_GAP}`,
+      meta: `${stats.due} DUE NOW // ${stats.fresh} NEW // MISSED QUESTIONS RETURN AFTER ABOUT ${REQUEUE_GAP} QUESTIONS`,
       disabled: locked,
       run: () => startPracticeSession('practice')
     },
@@ -1255,10 +1269,10 @@ function renderModesScreen(notice) {
       no: '02',
       icon: 'flag',
       title: 'MISSED ONLY',
-      desc: `${stats.missed} QUESTION${stats.missed === 1 ? '' : 'S'} IN BOX 0 // RECLAIM THE MISSES`,
+      desc: `${stats.missed} QUESTION${stats.missed === 1 ? '' : 'S'} TO RETRY`,
       meta: stats.missed > 0
-        ? `RETRY ONLY SAVED BOX 0 ITEMS // MISSED RETURNS IN ~${REQUEUE_GAP}`
-        : 'NO MISSED QUESTIONS ON RECORD // CLEAR A ROUND FIRST',
+        ? `RETRY QUESTIONS YOU MISSED // THEY RETURN AFTER ABOUT ${REQUEUE_GAP} QUESTIONS`
+        : 'NO MISSED QUESTIONS YET // FINISH A PRACTICE ROUND FIRST',
       disabled: locked || stats.missed === 0,
       run: () => startPracticeSession('missed')
     },
@@ -1267,8 +1281,8 @@ function renderModesScreen(notice) {
       no: '03',
       icon: 'clock',
       title: 'MOCK EXAM',
-      desc: `${mockCount} QUESTION${mockCount === 1 ? '' : 'S'} // ${MOCK_TIMER_MINUTES}-MINUTE TIMER // FEEDBACK AT DEBRIEF`,
-      meta: 'ONE PASS // NO FEEDBACK DURING THE RUN // UNANSWERED ITEMS COUNT AS MISSED',
+      desc: `${mockCount} QUESTION${mockCount === 1 ? '' : 'S'} // ${MOCK_TIMER_MINUTES}-MINUTE TIMER // FEEDBACK AT THE END`,
+      meta: 'NO FEEDBACK DURING THE EXAM // UNANSWERED QUESTIONS COUNT AS MISSED',
       disabled: locked,
       run: startMockSession
     }
@@ -1296,7 +1310,7 @@ function renderModesScreen(notice) {
 
   const panel = h('section', { class: 'screen-panel' },
     buildScreenHead({
-      index: '02_MODES',
+      index: 'MODES',
       title: 'SELECT MODE',
       subtitle: `${course.code} // ${course.title}`,
       glyph: 'sliders',
@@ -1308,13 +1322,13 @@ function renderModesScreen(notice) {
       }, icon('arrowLeft'), 'COURSES')
     }),
     buildStorageWarning(),
-    notice ? buildNotice('SESSION NOTE', notice) : null,
-    bankBroken ? buildNotice('BANK ERROR', course.error, 'callout--warning') : null,
+    notice ? buildNotice('NOTICE', notice) : null,
+    bankBroken ? buildNotice('COURSE ERROR', course.error, 'callout--warning') : null,
     bankEmpty && !bankBroken
-      ? buildNotice('EMPTY BANK', `NO QUESTIONS FOUND IN ${course.file}. MODES ARE LOCKED.`, 'callout--warning')
+      ? buildNotice('NO QUESTIONS', `NO QUESTIONS FOUND IN ${course.file}.`, 'callout--warning')
       : null,
     buildTelemetry([
-      { label: 'BANK', value: String(total) },
+      { label: 'QUESTIONS', value: String(total) },
       { label: 'DUE NOW', value: String(stats.due), accent: stats.due > 0 },
       { label: 'MASTERED', value: `${stats.mastered}/${total}` }
     ]),
@@ -1324,8 +1338,8 @@ function renderModesScreen(notice) {
   renderPanel(panel, {
     panelId: 'modes',
     title: 'SELECT MODE',
-    status: bankBroken ? 'BANK ERROR' : 'MODES READY',
-    footer: 'CHOOSE THE MODE. COMMIT TO THE REP.'
+    status: bankBroken ? 'ERROR' : 'CHOOSE A MODE',
+    footer: 'CHOOSE A MODE TO START.'
   }, { scrollTop: true });
 }
 
@@ -1352,7 +1366,7 @@ function startPracticeSession(mode) {
   clearMockTimer();
   const course = getCurrentCourse();
   if (!course || course.questions.length === 0) {
-    renderModesScreen('NO QUESTIONS AVAILABLE // ADD A BANK FIRST.');
+    renderModesScreen('NO QUESTIONS AVAILABLE YET.');
     return;
   }
   let source;
@@ -1368,7 +1382,7 @@ function startPracticeSession(mode) {
   }
   if (source.length === 0) {
     renderModesScreen(mode === 'missed'
-      ? 'NO MISSED QUESTIONS LEFT // SIGNAL CLEAR.'
+      ? 'NO MISSED QUESTIONS LEFT.'
       : 'NO QUESTIONS AVAILABLE.');
     return;
   }
@@ -1466,7 +1480,7 @@ function buildPracticeFill(question, feedback) {
     class: 'text-input',
     type: 'text',
     inputmode: 'text',
-    placeholder: 'ENTER ANSWER',
+    placeholder: 'ENTER YOUR ANSWER',
     autocomplete: 'off',
     autocapitalize: 'off',
     value,
@@ -1501,9 +1515,9 @@ function buildPracticeFill(question, feedback) {
     h('p', { class: 'field-hint', id: 'fill-hint' },
       feedback
         ? (feedback.correct
-          ? 'ACCEPTED // CASE AND EXTRA SPACES IGNORED'
-          : 'NOT ACCEPTED // COMPARE WITH THE CORRECT ANSWER BELOW')
-        : 'CASE AND EXTRA SPACES ARE IGNORED'
+          ? 'ACCEPTED'
+          : 'NOT ACCEPTED // SEE THE CORRECT ANSWER BELOW')
+        : 'CAPITALISATION AND EXTRA SPACES ARE IGNORED'
     )
   );
 
@@ -1515,15 +1529,15 @@ function buildFeedback(question, result, options = {}) {
   if (result.correct) {
     const record = getRecord(question.id);
     if (record && record.box >= MASTERED_BOX) {
-      statusText = `SIGNAL CONFIRMED // BOX ${record.box} // MASTERED`;
+      statusText = 'CORRECT // MASTERED';
     } else if (record) {
       const days = BOX_INTERVALS_DAYS[record.box] || 0;
-      statusText = `SIGNAL CONFIRMED // BOX ${record.box} // DUE IN ${days} DAY${days === 1 ? '' : 'S'}`;
+      statusText = `CORRECT // NEXT REVIEW IN ${days} DAY${days === 1 ? '' : 'S'}`;
     } else {
-      statusText = 'SIGNAL CONFIRMED';
+      statusText = 'CORRECT';
     }
   } else {
-    statusText = 'SIGNAL MISSED // RESET TO BOX 0 // DUE NOW';
+    statusText = 'INCORRECT // WILL APPEAR AGAIN SOON';
   }
 
   const children = [
@@ -1555,21 +1569,21 @@ function buildFeedback(question, result, options = {}) {
 
   if (!result.correct && question.type === 'mcq' && result.selectedWhy && result.selectedWhy !== result.explanation) {
     children.push(h('div', { class: 'why-block' },
-      h('span', { class: 'why-secondary-label' }, 'YOUR PICK // WHY IT FAILED'),
+      h('span', { class: 'why-secondary-label' }, 'YOUR OPTION // WHY IT WAS WRONG'),
       h('p', { class: 'why-secondary' }, result.selectedWhy)
     ));
   }
 
   if (question.pattern) {
     children.push(h('div', { class: 'pattern-block' },
-      h('span', { class: 'callout-label' }, 'PATTERN'),
+      h('span', { class: 'callout-label' }, 'HOW TO SOLVE'),
       h('p', {}, question.pattern)
     ));
   }
 
   if (!result.correct && options.requeue !== false) {
     children.push(h('div', { class: 'feedback-requeue' },
-      `REQUEUED // RETURNS IN ABOUT ${REQUEUE_GAP} QUESTIONS`
+      `THIS QUESTION WILL APPEAR AGAIN IN ABOUT ${REQUEUE_GAP} QUESTIONS`
     ));
   }
 
@@ -1601,7 +1615,7 @@ function renderPracticeQuestion(options = {}) {
   const head = buildScreenHead({
     index: meta.index,
     title: meta.title,
-    subtitle: `${courseCode} // ${course ? course.title : 'COURSE BANK'}`,
+    subtitle: `${courseCode} // ${course ? course.title : 'COURSE'}`,
     glyph: meta.glyph,
     action: endButton
   });
@@ -1619,7 +1633,7 @@ function renderPracticeQuestion(options = {}) {
     question.check
       ? h('span', {
         class: 'tag verify-tag',
-        title: 'Not confirmed by the supplied materials'
+        title: 'This answer has not been confirmed by the supplied materials'
       }, icon('alert'), 'VERIFY THIS')
       : null
   );
@@ -1722,12 +1736,12 @@ function buildMissedCard(entry, index) {
   const { q, miss, recovered } = entry;
   const tags = [];
   if (recovered) {
-    tags.push(h('span', { class: 'tag tag--recovered' }, icon('check'), 'RECOVERED LATER'));
+    tags.push(h('span', { class: 'tag tag--recovered' }, icon('check'), 'ANSWERED CORRECTLY LATER'));
   }
   if (q.check) {
     tags.push(h('span', {
       class: 'tag verify-tag',
-      title: 'Not confirmed by the supplied materials'
+      title: 'This answer has not been confirmed by the supplied materials'
     }, icon('alert'), 'VERIFY THIS'));
   }
 
@@ -1740,7 +1754,7 @@ function buildMissedCard(entry, index) {
     h('h3', { class: 'missed-question' }, q.question),
     h('dl', { class: 'answer-review' },
       h('div', { class: 'answer-row answer-row--miss' },
-        h('dt', {}, miss.answered ? 'YOUR ANSWER' : 'YOUR ANSWER // UNANSWERED'),
+        h('dt', {}, miss.answered ? 'YOUR ANSWER' : 'YOUR ANSWER // NOT ANSWERED'),
         h('dd', {},
           h('span', { class: 'answer-mark answer-mark--miss', 'aria-hidden': 'true' }, icon('x')),
           miss.answered ? (miss.selectedText || 'NO ANSWER') : 'NO ANSWER'
@@ -1762,14 +1776,14 @@ function buildMissedCard(entry, index) {
 
   if (miss.answered && q.type === 'mcq' && miss.selectedWhy && miss.selectedWhy !== miss.explanation) {
     children.push(h('div', { class: 'why-block' },
-      h('span', { class: 'why-secondary-label' }, 'YOUR PICK // WHY IT FAILED'),
+      h('span', { class: 'why-secondary-label' }, 'YOUR OPTION // WHY IT WAS WRONG'),
       h('p', { class: 'why-secondary' }, miss.selectedWhy)
     ));
   }
 
   if (q.pattern) {
     children.push(h('div', { class: 'pattern-block' },
-      h('span', { class: 'callout-label' }, 'PATTERN'),
+      h('span', { class: 'callout-label' }, 'HOW TO SOLVE'),
       h('p', {}, q.pattern)
     ));
   }
@@ -1796,7 +1810,7 @@ function renderResultScreen() {
   const percent = total > 0 ? Math.round((correct / total) * 100) : 0;
   const unansweredCount = summary.unansweredCount || 0;
   const modeLabels = { practice: 'PRACTICE', missed: 'MISSED ONLY', mock: 'MOCK EXAM' };
-  const modeLabel = modeLabels[summary.mode] || 'DRILL';
+  const modeLabel = modeLabels[summary.mode] || 'PRACTICE';
 
   const missedByQuestion = new Map();
   for (const result of results) {
@@ -1832,8 +1846,8 @@ function renderResultScreen() {
   const shownTopics = topics.slice(0, 5);
 
   const head = buildScreenHead({
-    index: '04_DEBRIEF',
-    title: 'DEBRIEF',
+    index: 'RESULTS',
+    title: 'RESULTS',
     subtitle: `${summary.courseCode} // ${modeLabel} // ${courseTitle}`,
     glyph: percent === 100 && total > 0 ? 'checkCircle' : 'target'
   });
@@ -1842,12 +1856,12 @@ function renderResultScreen() {
   if (summary.mode === 'mock') {
     const answeredCount = total - unansweredCount;
     if (summary.timedOut) {
-      summaryText = `TIME EXPIRED // ${answeredCount} ANSWERED // ${unansweredCount} UNANSWERED COUNTED AS MISSED`;
+      summaryText = `TIME EXPIRED // ${answeredCount} ANSWERED // ${unansweredCount} NOT ANSWERED (COUNTED AS MISSED)`;
     } else {
-      summaryText = `SUBMITTED // ${answeredCount} ANSWERED // ${unansweredCount} UNANSWERED${unansweredCount > 0 ? ' COUNTED AS MISSED' : ''}`;
+      summaryText = `SUBMITTED // ${answeredCount} ANSWERED // ${unansweredCount} NOT ANSWERED${unansweredCount > 0 ? ' (COUNTED AS MISSED)' : ''}`;
     }
   } else {
-    summaryText = `${correct} OF ${total} CORRECT // ${topics.length} TOPIC${topics.length === 1 ? '' : 'S'} DRILLED // ${missed.length} MISSED${summary.early ? ' // ENDED EARLY' : ''}`;
+    summaryText = `${correct} OF ${total} CORRECT // ${topics.length} TOPIC${topics.length === 1 ? '' : 'S'} PRACTISED // ${missed.length} MISSED${summary.early ? ' // ENDED EARLY' : ''}`;
   }
 
   const perfect = percent === 100 && total > 0;
@@ -1894,7 +1908,7 @@ function renderResultScreen() {
     ),
     shownTopics.length > 0
       ? h('ul', { class: 'topic-list' }, topicRows)
-      : buildNotice('NO TOPICS', 'NO ANSWERED TOPICS TO SUMMARIZE.')
+      : buildNotice('NO TOPICS', 'NO TOPICS TO SHOW YET.')
   );
 
   const missedSection = h('div', { class: 'result-section' },
@@ -1907,7 +1921,7 @@ function renderResultScreen() {
       : h('div', { class: 'callout callout--success cut-xs' },
         h('span', { class: 'callout-icon', 'aria-hidden': 'true' }, icon('checkCircle')),
         h('div', {},
-          h('span', { class: 'callout-label' }, 'CLEAN RUN'),
+          h('span', { class: 'callout-label' }, 'ALL CORRECT'),
           h('p', { class: 'callout-text' }, 'NO MISSED QUESTIONS IN THIS SET.')
         )
       )
@@ -1919,10 +1933,10 @@ function renderResultScreen() {
     summary.mode !== 'missed' || Boolean(liveStats && liveStats.missed > 0)
   );
   const repeatLabel = summary.mode === 'mock'
-    ? 'ANOTHER MOCK'
+    ? 'START ANOTHER MOCK'
     : summary.mode === 'missed'
       ? 'RETRY MISSED'
-      : 'PRACTICE AGAIN';
+      : 'PRACTISE AGAIN';
 
   const repeatButton = h('button', {
     type: 'button',
@@ -1954,15 +1968,15 @@ function renderResultScreen() {
     }, icon('layers'), 'COURSES')
   );
 
-  let footer = 'REVIEW THE MISS. CLOSE THE GAP.';
-  if (summary.timedOut) footer = 'TIME CALLED. REVIEW THE GAPS.';
-  else if (perfect) footer = 'SIGNAL LOCKED. HOLD THE STANDARD.';
-  else if (summary.early) footer = 'SESSION LOGGED. RETURN WHEN READY.';
+  let footer = 'REVIEW YOUR MISSED QUESTIONS AND TRY AGAIN.';
+  if (summary.timedOut) footer = 'TIME IS UP. REVIEW YOUR MISSED QUESTIONS.';
+  else if (perfect) footer = 'ALL CORRECT. GREAT WORK.';
+  else if (summary.early) footer = 'SESSION SAVED. COME BACK WHEN READY.';
 
   const timedOutNotice = summary.timedOut
     ? buildNotice(
       'TIME EXPIRED',
-      'THE MOCK AUTO-SUBMITTED AT 00:00 // UNANSWERED ITEMS COUNTED AS MISSED.',
+      'TIME RAN OUT // UNANSWERED QUESTIONS COUNTED AS MISSED.',
       'callout--warning'
     )
     : null;
@@ -1979,8 +1993,8 @@ function renderResultScreen() {
 
   renderPanel(panel, {
     panelId: 'debrief',
-    title: 'DEBRIEF',
-    status: summary.timedOut ? 'TIME EXPIRED' : 'DEBRIEF READY',
+    title: 'RESULTS',
+    status: summary.timedOut ? 'TIME EXPIRED' : 'RESULTS READY',
     footer
   }, { scrollTop: true });
 }
@@ -2025,7 +2039,7 @@ function updateMockTimerUI(remainingMs) {
     timer.setAttribute('aria-label', `Time remaining ${Math.floor(seconds / 60)} minutes ${seconds % 60} seconds`);
   }
   const statusEl = document.getElementById('top-status');
-  if (statusEl) statusEl.textContent = `MOCK // ${text}`;
+  if (statusEl) statusEl.textContent = `MOCK ${text}`;
 }
 
 function tickMock() {
@@ -2042,7 +2056,7 @@ function tickMock() {
 function startMockSession() {
   const course = getCurrentCourse();
   if (!course || course.questions.length === 0) {
-    renderModesScreen('NO QUESTIONS AVAILABLE // ADD A BANK FIRST.');
+    renderModesScreen('NO QUESTIONS AVAILABLE YET.');
     return;
   }
   clearMockTimer();
@@ -2075,7 +2089,7 @@ function buildMockFill(index, selected, disabled) {
     class: 'text-input',
     type: 'text',
     inputmode: 'text',
-    placeholder: 'ENTER ANSWER',
+    placeholder: 'ENTER YOUR ANSWER',
     autocomplete: 'off',
     autocapitalize: 'off',
     value: typeof selected === 'string' ? selected : '',
@@ -2105,7 +2119,7 @@ function buildMockFill(index, selected, disabled) {
     h('label', { class: 'field-label', for: 'fill-answer' }, 'TYPE YOUR ANSWER'),
     h('div', { class: 'fill-row' }, input),
     h('p', { class: 'field-hint', id: 'mock-fill-hint' },
-      'CASE AND EXTRA SPACES IGNORED // GRADED AT DEBRIEF'
+      'CAPITALISATION AND EXTRA SPACES ARE IGNORED // GRADED AT THE END'
     )
   );
 }
@@ -2127,16 +2141,16 @@ function renderMockQuestion(options = {}) {
   const seconds = mockSecondsLeft(mock.deadline);
 
   const head = buildScreenHead({
-    index: '03_MOCK',
+    index: 'MOCK',
     title: 'MOCK EXAM',
-    subtitle: `${courseCode} // ${course ? course.title : 'COURSE BANK'} // NO FEEDBACK UNTIL DEBRIEF`,
+    subtitle: `${courseCode} // ${course ? course.title : 'COURSE'} // NO FEEDBACK UNTIL THE END`,
     glyph: 'clock',
     action: h('button', {
       type: 'button',
       class: 'micro-button',
-      'aria-label': 'Abandon mock and discard answers',
+      'aria-label': 'Leave this mock exam and discard answers',
       onclick: abandonMock
-    }, icon('x'), 'ABANDON')
+    }, icon('x'), 'EXIT')
   });
 
   const questionHeader = h('div', { class: 'question-header' },
@@ -2178,7 +2192,7 @@ function renderMockQuestion(options = {}) {
     question.check
       ? h('span', {
         class: 'tag verify-tag',
-        title: 'Not confirmed by the supplied materials'
+        title: 'This answer has not been confirmed by the supplied materials'
       }, icon('alert'), 'VERIFY THIS')
       : null
   );
@@ -2226,11 +2240,11 @@ function renderMockQuestion(options = {}) {
     children.push(h('div', { class: 'callout callout--warning cut-xs' },
       h('span', { class: 'callout-icon', 'aria-hidden': 'true' }, icon('alert')),
       h('div', {},
-        h('span', { class: 'callout-label' }, 'SUBMIT MOCK NOW?'),
+        h('span', { class: 'callout-label' }, 'SUBMIT MOCK EXAM?'),
         h('p', { class: 'callout-text' },
           unanswered > 0
-            ? `${unanswered} UNANSWERED QUESTION${unanswered === 1 ? '' : 'S'} WILL COUNT AS MISSED // YOU CAN STILL REVIEW.`
-            : 'ALL QUESTIONS ANSWERED // SUBMISSION LOCKS YOUR ANSWERS AND SHOWS THE DEBRIEF.'
+            ? `${unanswered} UNANSWERED QUESTION${unanswered === 1 ? '' : 'S'} WILL COUNT AS MISSED // YOU CAN STILL GO BACK.`
+            : 'ALL QUESTIONS ANSWERED // SUBMITTING LOCKS YOUR ANSWERS AND SHOWS YOUR RESULTS.'
         )
       )
     ));
@@ -2273,8 +2287,8 @@ function renderMockQuestion(options = {}) {
   renderPanel(panel, {
     panelId: 'mock',
     title: 'MOCK EXAM',
-    status: `MOCK // ${formatClock(seconds)}`,
-    footer: 'CLOCK RUNNING. STAY SHARP.'
+    status: `MOCK ${formatClock(seconds)}`,
+    footer: 'TIME IS RUNNING. GOOD LUCK.'
   }, {
     scrollTop: Boolean(options.scrollTop),
     revealSelector: confirmOpen ? '.mock-actions' : null,
@@ -2406,12 +2420,12 @@ function finishMock(options = {}) {
 function abandonMock() {
   const session = state.session;
   if (!session || session.mode !== 'mock' || !session.mock) return;
-  if (!window.confirm('Abandon this mock? Your answers will not be saved.')) return;
+  if (!window.confirm('Leave this mock exam? Your answers will not be saved.')) return;
   session.mock.finished = true;
   clearMockTimer();
   state.session = null;
   persistSession();
-  renderModesScreen('MOCK ABANDONED // NO ANSWERS OR PROGRESS SAVED.');
+  renderModesScreen('MOCK EXAM LEFT // NO ANSWERS OR PROGRESS SAVED.');
 }
 
 function isTypingTarget(target) {

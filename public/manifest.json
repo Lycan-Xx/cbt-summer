@@ -1,7 +1,7 @@
 {
-  "name": "CBT // Field Terminal",
-  "short_name": "CBT",
-  "description": "Advanced CBT drills and mock exams for comprehensive exam prep",
+  "name": "CHEM CBT",
+  "short_name": "CHEM CBT",
+  "description": "CBT practice and mock exams for chemistry and industrial chemistry students",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

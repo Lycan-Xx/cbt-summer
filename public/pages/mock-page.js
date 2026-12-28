@@ -114,7 +114,7 @@ function buildMockFill(index, selected, disabled) {
     h('label', { class: 'field-label', for: 'fill-answer' }, 'TYPE YOUR ANSWER'),
     h('div', { class: 'fill-row' }, input),
     h('p', { class: 'field-hint', id: 'mock-fill-hint' },
-      'CASE AND EXTRA SPACES IGNORED // GRADED AT DEBRIEF'
+      'CAPITALISATION AND EXTRA SPACES ARE IGNORED // GRADED AT THE END'
     )
   );
 }
@@ -136,16 +136,16 @@ function renderMockQuestion(options = {}) {
   const seconds = mockSecondsLeft(mock.deadline);
 
   const head = buildScreenHead({
-    index: '03_MOCK',
+    index: 'MOCK',
     title: 'MOCK EXAM',
-    subtitle: `${courseCode} // ${course ? course.title : 'COURSE BANK'} // NO FEEDBACK UNTIL DEBRIEF`,
+    subtitle: `${courseCode} // ${course ? course.title : 'COURSE'} // NO FEEDBACK UNTIL THE END`,
     glyph: 'clock',
     action: h('button', {
       type: 'button',
       class: 'micro-button',
       'aria-label': 'Abandon mock and discard answers',
       onclick: abandonMock
-    }, icon('x'), 'ABANDON')
+    }, icon('x'), 'EXIT')
   });
 
   const questionHeader = h('div', { class: 'question-header' },
@@ -239,7 +239,7 @@ function renderMockQuestion(options = {}) {
         h('p', { class: 'callout-text' },
           unanswered > 0
             ? `${unanswered} UNANSWERED QUESTION${unanswered === 1 ? '' : 'S'} WILL COUNT AS MISSED // YOU CAN STILL REVIEW.`
-            : 'ALL QUESTIONS ANSWERED // SUBMISSION LOCKS YOUR ANSWERS AND SHOWS THE DEBRIEF.'
+            : 'ALL QUESTIONS ANSWERED // SUBMITTING LOCKS YOUR ANSWERS AND SHOWS YOUR RESULTS.'
         )
       )
     ));
@@ -421,5 +421,5 @@ function abandonMock() {
   clearMockTimer();
   state.session = null;
   persistSession();
-  renderModesScreen('MOCK ABANDONED // NO ANSWERS OR PROGRESS SAVED.');
+  renderModesScreen('MOCK EXAM LEFT // NO ANSWERS OR PROGRESS SAVED.');
 }

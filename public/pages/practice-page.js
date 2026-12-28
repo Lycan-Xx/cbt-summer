@@ -3,19 +3,19 @@
 const PRACTICE_MODE_META = {
   practice: {
     label: 'PRACTICE',
-    index: '03_PRACTICE',
+    index: 'PRACTICE',
     title: 'PRACTICE',
     glyph: 'repeat',
-    status: 'PRACTICE // ACTIVE',
-    footer: 'READ. DECIDE. LEARN.'
+    status: 'PRACTICE',
+    footer: 'KEEP GOING.'
   },
   missed: {
     label: 'MISSED ONLY',
-    index: '03_MISSED',
+    index: 'MISSED',
     title: 'MISSED ONLY',
     glyph: 'flag',
-    status: 'MISSED // ACTIVE',
-    footer: 'RECLAIM THE MISS. LOCK IT IN.'
+    status: 'MISSED QUESTIONS',
+    footer: 'TRY THE QUESTIONS YOU MISSED AGAIN.'
   }
 };
 
@@ -42,7 +42,7 @@ function renderPracticeQuestion(options = {}) {
   const head = buildScreenHead({
     index: meta.index,
     title: meta.title,
-    subtitle: `${courseCode} // ${course ? course.title : 'COURSE BANK'}`,
+    subtitle: `${courseCode} // ${course ? course.title : 'COURSE'}`,
     glyph: meta.glyph,
     action: endButton
   });
@@ -60,7 +60,7 @@ function renderPracticeQuestion(options = {}) {
     question.check
       ? h('span', {
         class: 'tag verify-tag',
-        title: 'Not confirmed by the supplied materials'
+        title: 'This answer has not been confirmed by the supplied materials'
       }, icon('alert'), 'VERIFY THIS')
       : null
   );
