@@ -1031,7 +1031,7 @@ function renderNameScreen(options = {}) {
     buildScreenHead({
       index: 'WELCOME',
       title: 'CHEM CBT',
-      subtitle: 'MODIBBO ADAMA UNIVERSITY YOLA // CHEMISTRY & INDUSTRIAL CHEMISTRY',
+      subtitle: 'INDEPENDENT STUDENT PROJECT // CHEMISTRY & INDUSTRIAL CHEMISTRY',
       glyph: 'target'
     }),
     notice ? buildNotice('NOTICE', notice, 'callout--warning') : null,

@@ -1,7 +1,7 @@
 {
-  "name": "CHEM CBT - Modibbo Adama University Yola",
+  "name": "CHEM CBT - Independent Student Study Project",
   "short_name": "CHEM CBT",
-  "description": "CBT practice and mock exams for Chemistry and Industrial Chemistry students at Modibbo Adama University, Yola. Questions are AI generated from past question papers from the last 2 years.",
+  "description": "Unofficial independent student study project for chemistry practice and mock drills. Questions are AI generated from past papers and do not predict actual exams.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
