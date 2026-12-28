@@ -1,4 +1,4 @@
-const CACHE_NAME = 'v1-cbt-summer';
+const CACHE_NAME = 'v2-cbt-summer';
 const STATIC_ASSETS = [
   './',
   'index.html',
@@ -69,7 +69,7 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Cache-first for static assets (CSS, JS, images, fonts)
+  // Network-first for app shell assets so deployments replace stale code quickly.
   if (
     url.pathname.endsWith('.css') ||
     url.pathname.endsWith('.js') ||
@@ -77,24 +77,22 @@ self.addEventListener('fetch', (event) => {
     url.pathname.endsWith('.jpg') ||
     url.pathname.endsWith('.jpeg') ||
     url.pathname.endsWith('.webp') ||
-    url.pathname.endsWith('.woff2') ||
-    url.pathname.endsWith('.json')
+    url.pathname.endsWith('.woff2')
   ) {
     event.respondWith(
-      caches.match(request).then((cached) => {
-        if (cached) {
-          return cached;
-        }
-        return fetch(request).then((response) => {
+      fetch(request)
+        .then((response) => {
           if (response && response.status === 200) {
             const cache = caches.open(CACHE_NAME);
             cache.then((c) => c.put(request, response.clone()));
           }
           return response;
-        });
-      }).catch(() => {
-        return caches.match('offline.html');
-      })
+        })
+        .catch(() => {
+          return caches.match(request).then((cached) => {
+            return cached || caches.match('offline.html');
+          });
+        })
     );
     return;
   }
