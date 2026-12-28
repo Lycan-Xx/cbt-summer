@@ -16,9 +16,6 @@ const SYNC_BATCH_SIZE = 200;
 const OUTBOX_MAX = 2000;
 const SYNC_DELAY_MS = 1200;
 const URGENT_TIMER_SECONDS = 5 * 60;
-const CONTACT_URL = 'https://wa.me/2347062284169';
-const REPO_URL = 'https://github.com/Lycan-Xx/cbt-summer';
-const DISCLAIMER_TEXT = 'QUESTIONS ARE AI GENERATED FROM PAST QUESTION PAPERS FROM THE LAST 2 YEARS. THIS APP DOES NOT CLAIM TO PREDICT THE QUESTIONS THAT WILL BE SET IN THE CBT. USE IT FOR PRACTICE AND REVISION ONLY.';
 
 const ICON_PATHS = {
   layers: '<path d="m12 3 9 5-9 5-9-5 9-5Z"/><path d="m3 12 9 5 9-5"/><path d="m3 16 9 5 9-5"/>',
@@ -62,16 +59,6 @@ function icon(name) {
   const template = document.createElement('template');
   template.innerHTML = `<svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">${ICON_PATHS[name] || ''}</svg>`;
   return template.content.firstElementChild;
-}
-
-function buildContactLink(className, label) {
-  return h('a', {
-    class: className,
-    href: CONTACT_URL,
-    target: '_blank',
-    rel: 'noopener noreferrer',
-    'aria-label': 'Contact us on WhatsApp'
-  }, icon('message'), label || 'CONTACT ON WHATSAPP');
 }
 
 function appendChildren(parent, children) {
@@ -999,7 +986,7 @@ function renderNameScreen(options = {}) {
     class: 'text-input',
     type: 'text',
     name: 'student-name',
-    placeholder: 'YOUR NAME',
+    placeholder: 'E.G. AMINA YUSUF',
     autocomplete: 'name',
     maxlength: 60,
     autocapitalize: 'words',
@@ -1009,12 +996,12 @@ function renderNameScreen(options = {}) {
     type: 'submit',
     class: 'btn cut-xs',
     disabled: true
-  }, icon('check'), 'START');
+  }, icon('check'), 'START PRACTISING');
   input.addEventListener('input', () => {
     submit.disabled = normalizeName(input.value) === '' || form.dataset.busy === 'true';
   });
   const form = h('form', {
-    class: 'fill-form',
+    class: 'fill-form form-card',
     noValidate: true,
     onsubmit: async (event) => {
       event.preventDefault();
@@ -1027,48 +1014,36 @@ function renderNameScreen(options = {}) {
       if (!identity) {
         form.dataset.busy = 'false';
         submit.disabled = false;
-        submit.replaceChildren(icon('check'), 'START');
+        submit.replaceChildren(icon('check'), 'START PRACTISING');
         return;
       }
       continueBoot();
     }
   },
-    h('label', { class: 'field-label', for: 'student-name' }, 'STUDENT NAME'),
+    h('label', { class: 'field-label', for: 'student-name' }, 'YOUR NAME'),
     h('div', { class: 'fill-row' }, input, submit),
     h('p', { class: 'field-hint', id: 'student-name-hint' },
-      'USE THE SAME NAME ON YOUR PHONE AND PC TO KEEP YOUR PROGRESS IN SYNC.'
+      'YOUR PROGRESS IS SAVED ON THIS DEVICE AND SYNCED WHEN YOU USE THE SAME NAME ON YOUR PHONE AND PC.'
     )
   );
 
   const panel = h('section', { class: 'screen-panel' },
     buildScreenHead({
-      index: 'STUDENT',
-      title: 'STUDENT NAME',
+      index: 'WELCOME',
+      title: 'CHEM CBT',
       subtitle: 'MODIBBO ADAMA UNIVERSITY YOLA // CHEMISTRY & INDUSTRIAL CHEMISTRY',
       glyph: 'target'
     }),
     notice ? buildNotice('NOTICE', notice, 'callout--warning') : null,
-    buildNotice('ABOUT THE QUESTIONS', DISCLAIMER_TEXT),
-    buildNotice('SAVING PROGRESS', 'YOUR PROGRESS IS SAVED ON THIS DEVICE AND SYNCED WHEN YOU ARE ONLINE.'),
-    form,
-    h('div', { class: 'result-actions' },
-      buildContactLink('btn btn--ghost cut-xs'),
-      h('a', {
-        class: 'btn btn--ghost cut-xs',
-        href: REPO_URL,
-        target: '_blank',
-        rel: 'noopener noreferrer',
-        'aria-label': 'View source code on GitHub'
-      }, icon('code'), 'GITHUB REPO')
-    )
+    form
   );
 
   renderPanel(panel, {
     panelId: 'identity',
-    title: 'STUDENT NAME',
-    status: 'ENTER YOUR NAME',
-    footer: 'YOUR PROGRESS IS SAVED AS YOU PRACTISE.'
-  }, { scrollTop: true, focusSelector: '#student-name' });
+    title: 'WELCOME',
+    status: 'ONLINE',
+    footer: 'PRACTICE MAKES PROGRESS.'
+  }, { scrollTop: true });
 }
 
 async function switchStudent() {
@@ -1238,18 +1213,7 @@ function renderCoursesScreen() {
       { label: 'QUESTIONS', value: String(totalQuestions) },
       { label: 'DUE NOW', value: String(totalDue), accent: totalDue > 0 }
     ]),
-    courseList,
-    buildNotice('ABOUT THE QUESTIONS', DISCLAIMER_TEXT),
-    h('div', { class: 'result-actions' },
-      buildContactLink('btn btn--ghost cut-xs'),
-      h('a', {
-        class: 'btn btn--ghost cut-xs',
-        href: REPO_URL,
-        target: '_blank',
-        rel: 'noopener noreferrer',
-        'aria-label': 'View source code on GitHub'
-      }, icon('code'), 'GITHUB REPO')
-    )
+    courseList
   );
 
   renderPanel(panel, {
