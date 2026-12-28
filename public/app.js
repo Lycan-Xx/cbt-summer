@@ -1116,7 +1116,7 @@ function renderNameScreen(options = {}) {
     class: 'text-input',
     type: 'text',
     name: 'student-name',
-    placeholder: 'E.G. AMINA YUSUF',
+    placeholder: 'E.G Young Graduate',
     autocomplete: 'name',
     maxlength: 60,
     autocapitalize: 'words',
