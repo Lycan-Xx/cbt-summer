@@ -42,6 +42,7 @@ body.page-mock .hud-footer { display: none; }
 .brand-sub { font-size: 0.68rem; font-weight: 600; letter-spacing: 0.03em; }
 .brand-slash { margin: 0 var(--s1); }
 .disclaimer { padding: var(--s2) var(--s3); border-top: 1px solid var(--line); font-size: 0.75rem; line-height: 1.45; }
+.repo-link { color: var(--ink); font-size: var(--small); font-weight: 600; text-decoration: underline; }
 .screen { padding: var(--s4) var(--s3); }
 .screen-panel, .card-list, .options, .feedback-zone, .feedback-panel, .result-section,
 .topic-list, .missed-list, .answer-review, .question-header, .question-panel, .section-head,

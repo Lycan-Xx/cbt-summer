@@ -17,6 +17,7 @@ const OUTBOX_MAX = 2000;
 const SYNC_DELAY_MS = 1200;
 const URGENT_TIMER_SECONDS = 5 * 60;
 const CONTACT_URL = 'https://wa.me/2347062284169';
+const REPO_URL = 'https://github.com/Lycan-Xx/cbt-summer';
 const DISCLAIMER_TEXT = 'QUESTIONS ARE AI GENERATED FROM PAST QUESTION PAPERS FROM THE LAST 2 YEARS. THIS APP DOES NOT CLAIM TO PREDICT THE QUESTIONS THAT WILL BE SET IN THE CBT. USE IT FOR PRACTICE AND REVISION ONLY.';
 
 const ICON_PATHS = {
@@ -37,7 +38,8 @@ const ICON_PATHS = {
   target: '<circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 1v4M12 19v4M1 12h4M19 12h4"/>',
   tag: '<path d="M20 13 13 20a2 2 0 0 1-2.8 0L3 12.8V3h9.8L20 10.2a2 2 0 0 1 0 2.8Z"/><circle cx="8" cy="8" r="1"/>',
   sliders: '<path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/>',
-  message: '<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 3 12a8.4 8.4 0 0 1 8.4-8.4h.6A8.4 8.4 0 0 1 21 11.5Z"/>'
+  message: '<path d="M21 11.5a8.4 8.4 0 0 1-9 8.4 8.4 8.4 0 0 1-3.8-.9L3 21l1.9-5.2A8.4 8.4 0 0 1 3 12a8.4 8.4 0 0 1 8.4-8.4h.6A8.4 8.4 0 0 1 21 11.5Z"/>',
+  code: '<path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/>'
 };
 
 const state = {
@@ -1049,7 +1051,16 @@ function renderNameScreen(options = {}) {
     buildNotice('ABOUT THE QUESTIONS', DISCLAIMER_TEXT),
     buildNotice('SAVING PROGRESS', 'YOUR PROGRESS IS SAVED ON THIS DEVICE AND SYNCED WHEN YOU ARE ONLINE.'),
     form,
-    h('div', { class: 'result-actions' }, buildContactLink('btn btn--ghost cut-xs'))
+    h('div', { class: 'result-actions' },
+      buildContactLink('btn btn--ghost cut-xs'),
+      h('a', {
+        class: 'btn btn--ghost cut-xs',
+        href: REPO_URL,
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        'aria-label': 'View source code on GitHub'
+      }, icon('code'), 'GITHUB REPO')
+    )
   );
 
   renderPanel(panel, {
@@ -1229,7 +1240,16 @@ function renderCoursesScreen() {
     ]),
     courseList,
     buildNotice('ABOUT THE QUESTIONS', DISCLAIMER_TEXT),
-    h('div', { class: 'result-actions' }, buildContactLink('btn btn--ghost cut-xs'))
+    h('div', { class: 'result-actions' },
+      buildContactLink('btn btn--ghost cut-xs'),
+      h('a', {
+        class: 'btn btn--ghost cut-xs',
+        href: REPO_URL,
+        target: '_blank',
+        rel: 'noopener noreferrer',
+        'aria-label': 'View source code on GitHub'
+      }, icon('code'), 'GITHUB REPO')
+    )
   );
 
   renderPanel(panel, {
