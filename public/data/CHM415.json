@@ -2267,5 +2267,293 @@
     "pattern": "4f series = lanthanides; 5f series = actinides.",
     "source": "CHM 415 Exam 2025/2026 Q5(a)",
     "check": true
+  },
+  {
+    "id": "CHM415-076",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Which configuration is the general electron configuration of the lanthanides?",
+    "options": [
+      {
+        "text": "[Xe] 4f1-14 5d0-1 6s2",
+        "correct": true,
+        "why": "Across the lanthanide series, the 4f subshell fills while the outer 5d and 6s occupations can vary slightly."
+      },
+      {
+        "text": "[Rn] 5f1-14 6d0-1 7s2",
+        "correct": false,
+        "why": "This is the general configuration pattern for the actinides."
+      },
+      {
+        "text": "[Ar] 3d1-10 4s2",
+        "correct": false,
+        "why": "This describes the general pattern for the first transition series."
+      },
+      {
+        "text": "[Ne] 3s2 3p1-6",
+        "correct": false,
+        "why": "This is a valence-shell pattern for period 3 p-block elements."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lanthanides fill the 4f subshell: [Xe] 4f1-14 5d0-1 6s2.",
+    "source": "CHM 415 Bonus Practice Set: f-block elements",
+    "check": true
+  },
+  {
+    "id": "CHM415-077",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Which two elements immediately follow actinium at the start of the actinide series?",
+    "options": [
+      {
+        "text": "Thorium (Th) and protactinium (Pa)",
+        "correct": true,
+        "why": "Actinium is followed by thorium and then protactinium in the actinide series."
+      },
+      {
+        "text": "Cerium (Ce) and praseodymium (Pr)",
+        "correct": false,
+        "why": "Cerium and praseodymium are lanthanides."
+      },
+      {
+        "text": "Radium (Ra) and francium (Fr)",
+        "correct": false,
+        "why": "Radium and francium are s-block elements."
+      },
+      {
+        "text": "Scandium (Sc) and yttrium (Y)",
+        "correct": false,
+        "why": "Scandium and yttrium are d-block elements."
+      }
+    ],
+    "accept": [],
+    "pattern": "Actinium (Ac) is followed by thorium (Th) and protactinium (Pa).",
+    "source": "CHM 415 Exam 2025/2026 Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM415-078",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Why are the electron configurations and periodic-table positions of the heaviest elements difficult to predict?",
+    "options": [
+      {
+        "text": "Strong relativistic effects and closely spaced 5f, 6d, and 7s energy levels",
+        "correct": true,
+        "why": "Relativistic effects alter orbital energies in very heavy atoms, while nearby 5f, 6d, and 7s levels can make their occupations difficult to distinguish."
+      },
+      {
+        "text": "They have no electrons in their outer shells",
+        "correct": false,
+        "why": "Heavy elements have electrons in outer subshells; their energy ordering is the difficulty."
+      },
+      {
+        "text": "They are all gases at room temperature",
+        "correct": false,
+        "why": "Physical state does not explain the uncertainty in their electron configurations."
+      },
+      {
+        "text": "They strictly obey the octet rule",
+        "correct": false,
+        "why": "The octet rule does not determine the configurations of heavy elements."
+      }
+    ],
+    "accept": [],
+    "pattern": "For very heavy atoms, relativistic effects and near-degenerate 5f/6d/7s levels complicate orbital ordering.",
+    "source": "CHM 415 Bonus Practice Set: heavy elements",
+    "check": true
+  },
+  {
+    "id": "CHM415-079",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the coordination number of chromium in [Cr(en)3]Cl3? (en is bidentate.)",
+    "options": [
+      {
+        "text": "3",
+        "correct": false,
+        "why": "Three is the number of en ligands, not the number of donor atoms attached to chromium."
+      },
+      {
+        "text": "4",
+        "correct": false,
+        "why": "Each of the three en ligands binds through two donor atoms."
+      },
+      {
+        "text": "6",
+        "correct": true,
+        "why": "Each en ligand contributes two donor atoms, so 3 x 2 = 6."
+      },
+      {
+        "text": "9",
+        "correct": false,
+        "why": "The coordination number counts donor atoms, not ligand atoms or the total number of atoms in the ligands."
+      }
+    ],
+    "accept": [],
+    "pattern": "Coordination number = total donor atoms: 3 bidentate en ligands x 2 = 6.",
+    "source": "CHM 415 Bonus Practice Set: coordination compounds",
+    "check": false
+  },
+  {
+    "id": "CHM415-080",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the coordination number of platinum in Na2[PtCl4]?",
+    "options": [
+      {
+        "text": "2",
+        "correct": false,
+        "why": "There are four chloride ligands bonded to platinum."
+      },
+      {
+        "text": "4",
+        "correct": true,
+        "why": "Each chloride is monodentate, so four chloride donor atoms are attached to platinum."
+      },
+      {
+        "text": "6",
+        "correct": false,
+        "why": "The complex contains four, not six, chloride ligands."
+      },
+      {
+        "text": "8",
+        "correct": false,
+        "why": "The coordination number is the number of donor atoms directly bonded to platinum."
+      }
+    ],
+    "accept": [],
+    "pattern": "Four monodentate Cl- ligands give Pt coordination number 4.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-081",
+    "topic": "transition elements",
+    "type": "mcq",
+    "question": "In the first transition series, which group reaches the highest oxidation state, +7, before the maximum declines across later groups?",
+    "options": [
+      {
+        "text": "Group 7 (manganese)",
+        "correct": true,
+        "why": "Manganese can use all seven valence electrons to reach the +7 oxidation state."
+      },
+      {
+        "text": "Group 1 (sodium)",
+        "correct": false,
+        "why": "Sodium is an alkali metal and commonly forms +1 ions."
+      },
+      {
+        "text": "Group 12 (zinc)",
+        "correct": false,
+        "why": "Zinc most commonly forms +2 ions."
+      },
+      {
+        "text": "Group 18 (argon)",
+        "correct": false,
+        "why": "Argon is a noble gas and is not part of the first transition series."
+      }
+    ],
+    "accept": [],
+    "pattern": "The maximum first-row transition-metal oxidation state peaks at Mn, Group 7 (+7).",
+    "source": "CHM 415 Bonus Practice Set: transition elements",
+    "check": true
+  },
+  {
+    "id": "CHM415-082",
+    "topic": "p-block trends",
+    "type": "mcq",
+    "question": "Which set of properties helps explain periodic changes in p-block elements across a period and down a group?",
+    "options": [
+      {
+        "text": "Atomic size, ionization energy, electronegativity, and the inert pair effect",
+        "correct": true,
+        "why": "These properties vary with atomic structure and help explain trends in bonding, reactivity, and oxidation-state stability."
+      },
+      {
+        "text": "Neutron number alone",
+        "correct": false,
+        "why": "Neutron number alone does not explain the main periodic chemical trends."
+      },
+      {
+        "text": "The color of the element alone",
+        "correct": false,
+        "why": "Color alone cannot account for broad periodic changes in physical and chemical properties."
+      },
+      {
+        "text": "The absence of valence electrons",
+        "correct": false,
+        "why": "P-block elements have valence electrons, and their arrangement drives their chemistry."
+      }
+    ],
+    "accept": [],
+    "pattern": "p-block trends reflect changes in size, ionization energy, electronegativity, and inert-pair stability.",
+    "source": "CHM 415 Bonus Practice Set: p-block trends",
+    "check": true
+  },
+  {
+    "id": "CHM415-083",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "Which ligand is bidentate because it can bind through two donor atoms?",
+    "options": [
+      {
+        "text": "Ethylenediamine (en)",
+        "correct": true,
+        "why": "Ethylenediamine has two nitrogen donor atoms that can bind to the same metal ion."
+      },
+      {
+        "text": "Chloride (Cl-)",
+        "correct": false,
+        "why": "Chloride binds through one donor atom and is monodentate."
+      },
+      {
+        "text": "Ammonia (NH3)",
+        "correct": false,
+        "why": "Ammonia binds through one nitrogen donor atom and is monodentate."
+      },
+      {
+        "text": "Water (H2O)",
+        "correct": false,
+        "why": "Water binds through one oxygen donor atom and is monodentate."
+      }
+    ],
+    "accept": [],
+    "pattern": "en has two nitrogen donor atoms, so it is bidentate; NH3, H2O, and Cl- are monodentate.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-084",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the charge on the complex ion in K4[Fe(CN)6]?",
+    "options": [
+      {
+        "text": "+4",
+        "correct": false,
+        "why": "Four K+ ions contribute a total charge of +4, so the complex ion must balance it with -4."
+      },
+      {
+        "text": "-4",
+        "correct": true,
+        "why": "The compound is neutral and contains four K+ ions, so [Fe(CN)6] has a 4- charge."
+      },
+      {
+        "text": "-2",
+        "correct": false,
+        "why": "A 2- complex would not balance the four K+ ions in the neutral salt."
+      },
+      {
+        "text": "0",
+        "correct": false,
+        "why": "The complex ion is charged; its 4- charge balances four K+ ions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Neutral salt: 4 K+ contribute +4, so [Fe(CN)6] must be 4-.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": false
   }
 ]

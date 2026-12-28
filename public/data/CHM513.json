@@ -1431,5 +1431,341 @@
     "pattern": "Synthesis from simple commercial starting materials is total synthesis.",
     "source": "CHM 513 Summary p.1",
     "check": false
+  },
+  {
+    "id": "CHM513-051",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Which set lists groups that sodium borohydride can reduce under suitable mild conditions?",
+    "options": [
+      {"text": "Aldehydes, ketones, acid chlorides, and some imines", "correct": true, "why": "NaBH4 commonly reduces aldehydes and ketones and can reduce acid chlorides; imine reactivity depends on the substrate and conditions."},
+      {"text": "Isolated alkanes and alkenes", "correct": false, "why": "NaBH4 is not a general reagent for reducing isolated C-C bonds."},
+      {"text": "Ethers and tertiary amines", "correct": false, "why": "These groups are not normally reduced by NaBH4 under mild conditions."},
+      {"text": "Esters and amides only", "correct": false, "why": "Esters and amides are generally resistant to NaBH4 under standard mild conditions."}
+    ],
+    "accept": [],
+    "pattern": "NaBH4 is mild: it commonly reduces aldehydes and ketones; other groups depend on conditions.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
+  },
+  {
+    "id": "CHM513-052",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "A diol has one benzylic secondary alcohol and one primary aliphatic alcohol. What does MnO2 in acetone selectively oxidize?",
+    "options": [
+      {"text": "The benzylic secondary alcohol to a ketone, leaving the primary aliphatic alcohol largely unchanged", "correct": true, "why": "MnO2 selectively oxidizes activated benzylic and allylic alcohols, while an unactivated aliphatic alcohol is usually left unchanged."},
+      {"text": "The primary alcohol to a carboxylic acid, leaving the benzylic alcohol unchanged", "correct": false, "why": "MnO2 preferentially oxidizes the activated benzylic alcohol here."},
+      {"text": "Both alcohols to ketones", "correct": false, "why": "The primary alcohol is not a ketone precursor, and MnO2 is selective for the activated site."},
+      {"text": "The aromatic ring to a cyclohexanone", "correct": false, "why": "MnO2 oxidizes the benzylic alcohol here, not the aromatic ring."}
+    ],
+    "accept": [],
+    "pattern": "MnO2 favors benzylic/allylic alcohol oxidation over an unactivated aliphatic alcohol.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-053",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "A molecule contains an aldehyde and a ketone. In the supplied scheme, what is selectively oxidized by aqueous NaOCl in AcOH/MeOH?",
+    "options": [
+      {"text": "The aldehyde group; the ketone remains unchanged", "correct": true, "why": "The supplied scheme identifies the aldehyde as the selectively oxidized group. The exact acid-versus-ester product depends on conditions and should be verified."},
+      {"text": "The ketone group; the aldehyde remains unchanged", "correct": false, "why": "The supplied scheme specifies selective oxidation of the aldehyde."},
+      {"text": "Both carbonyl groups are reduced to alcohols", "correct": false, "why": "NaOCl is the oxidant in this scheme, not a reducing agent."},
+      {"text": "Both carbonyl groups are removed to form alkanes", "correct": false, "why": "This is an oxidation, not a deoxygenation."}
+    ],
+    "accept": [],
+    "pattern": "For the supplied NaOCl scheme, identify aldehyde oxidation; verify the final acid/ester under the stated solvent conditions.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
+  },
+  {
+    "id": "CHM513-054",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What product class results when an aldehyde or primary alcohol is treated successively with H2CrO4, SOCl2, and CH3OH?",
+    "options": [
+      {"text": "A methyl ester", "correct": true, "why": "H2CrO4 oxidizes the starting material to a carboxylic acid, SOCl2 forms the acid chloride, and methanol gives the methyl ester."},
+      {"text": "An alkene", "correct": false, "why": "These reagents oxidize and then esterify; they do not perform dehydration."},
+      {"text": "A primary amine", "correct": false, "why": "No nitrogen-containing reagent is used."},
+      {"text": "A Grignard reagent", "correct": false, "why": "Grignard reagents are formed from organic halides and magnesium in dry ether."}
+    ],
+    "accept": [],
+    "pattern": "Oxidize to carboxylic acid -> SOCl2 gives acid chloride -> CH3OH gives methyl ester.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-055",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "What does thionyl chloride (SOCl2) do to a carboxylic acid in an ester-forming sequence?",
+    "options": [
+      {"text": "Converts it to an acid chloride (RCOCl)", "correct": true, "why": "SOCl2 replaces the acid's hydroxyl group with chloride, forming an acid chloride."},
+      {"text": "Reduces a ketone to an alcohol", "correct": false, "why": "SOCl2 is not a hydride reducing agent."},
+      {"text": "Oxidizes an alkene to a diol", "correct": false, "why": "SOCl2 does not perform alkene dihydroxylation."},
+      {"text": "Forms an enolate from a ketone", "correct": false, "why": "Enolates are formed with bases, not SOCl2."}
+    ],
+    "accept": [],
+    "pattern": "Carboxylic acid + SOCl2 -> acid chloride (RCOCl).",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-056",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Which reagent is a Gilman organocuprate?",
+    "options": [
+      {"text": "(CH3)2CuLi", "correct": true, "why": "A Gilman reagent is a lithium diorganocuprate with general formula R2CuLi."},
+      {"text": "CH3CH2MgBr", "correct": false, "why": "This is a Grignard reagent."},
+      {"text": "LiAlH4", "correct": false, "why": "This is a hydride reducing agent."},
+      {"text": "NaBH4", "correct": false, "why": "This is a hydride reducing agent."}
+    ],
+    "accept": [],
+    "pattern": "Gilman reagent = lithium diorganocuprate, R2CuLi.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-057",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Which description best matches a soft nucleophile in HSAB theory?",
+    "options": [
+      {"text": "Large, polarizable, and with diffuse negative charge", "correct": true, "why": "Soft species are generally larger and more polarizable, with charge spread over a larger volume."},
+      {"text": "Small, weakly polarizable, and with concentrated negative charge", "correct": false, "why": "This describes a hard nucleophile."},
+      {"text": "Always positively charged", "correct": false, "why": "Nucleophiles donate an electron pair and are commonly neutral or negatively charged."},
+      {"text": "Defined only by insolubility in organic solvents", "correct": false, "why": "Solubility alone does not define hardness or softness."}
+    ],
+    "accept": [],
+    "pattern": "Soft nucleophile: larger, more polarizable, diffuse charge.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
+  },
+  {
+    "id": "CHM513-058",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Which description best matches a hard nucleophile in HSAB theory?",
+    "options": [
+      {"text": "Small, weakly polarizable, and with concentrated negative charge", "correct": true, "why": "Hard species are generally small and not easily polarized, with charge concentrated in a compact region."},
+      {"text": "Large, highly polarizable, and with diffuse charge", "correct": false, "why": "This describes a soft nucleophile."},
+      {"text": "Always neutral and unreactive", "correct": false, "why": "Many hard nucleophiles are reactive anions or organometallic reagents."},
+      {"text": "Found only in transition metals", "correct": false, "why": "Hard nucleophiles include many main-group species."}
+    ],
+    "accept": [],
+    "pattern": "Hard nucleophile: small, less polarizable, concentrated charge.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
+  },
+  {
+    "id": "CHM513-059",
+    "topic": "retrosynthetic analysis",
+    "type": "mcq",
+    "question": "In a beta-hydroxy ketone, how are the hydroxyl and carbonyl groups positioned relative to each other?",
+    "options": [
+      {"text": "They form a 1,3-dioxygenated pattern, typical of an aldol product", "correct": true, "why": "The hydroxyl group is on the beta carbon relative to the ketone carbonyl, giving the 1,3 relationship characteristic of aldol addition."},
+      {"text": "They form a 1,2-diol", "correct": false, "why": "A beta-hydroxy ketone has its OH at the beta position, not on the carbon adjacent to the carbonyl."},
+      {"text": "They form a 1,4-dicarboxylic acid", "correct": false, "why": "A beta-hydroxy ketone contains a ketone and an alcohol, not two carboxylic acids."},
+      {"text": "The molecule contains a terminal alkyne", "correct": false, "why": "A beta-hydroxy ketone contains no alkyne by definition."}
+    ],
+    "accept": [],
+    "pattern": "Beta-hydroxy ketone = 1,3-dioxygenated aldol addition product; disconnect by aldol cleavage.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-060",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "A common route to a 1,3-diol is to form a beta-hydroxy ketone by aldol addition, then perform which step?",
+    "options": [
+      {"text": "Reduce the remaining ketone carbonyl to an alcohol", "correct": true, "why": "Aldol addition gives a beta-hydroxy ketone; reducing its carbonyl converts it to a 1,3-diol."},
+      {"text": "Perform free-radical halogenation", "correct": false, "why": "Halogenation does not convert the ketone carbonyl into the second alcohol."},
+      {"text": "Carry out a Wolff-Kishner reduction", "correct": false, "why": "Wolff-Kishner removes the carbonyl oxygen to form CH2 rather than an alcohol."},
+      {"text": "Perform a Friedel-Crafts alkylation", "correct": false, "why": "This does not reduce the ketone carbonyl to an alcohol."}
+    ],
+    "accept": [],
+    "pattern": "Aldol addition gives beta-hydroxy ketone; carbonyl reduction gives 1,3-diol.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-061",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "In the supplied route from ethane to acetylene, what product forms after bromination, elimination, bromine addition, and double dehydrohalogenation?",
+    "options": [
+      {"text": "Acetylene (ethyne, HC≡CH)", "correct": true, "why": "The sequence forms ethene, adds bromine to make a vicinal dibromide, then eliminates two equivalents of HBr to give ethyne."},
+      {"text": "Ethanol", "correct": false, "why": "The sequence uses bromination and eliminations, not alkene hydration."},
+      {"text": "Acetic acid", "correct": false, "why": "No oxidation or carbonyl-forming step is included."},
+      {"text": "Propane", "correct": false, "why": "The route does not add carbon atoms to the two-carbon chain."}
+    ],
+    "accept": [],
+    "pattern": "Alkane -> haloalkane -> alkene -> vicinal dihalide -> alkyne by double elimination.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
+  },
+  {
+    "id": "CHM513-062",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "In reductive ozonolysis, what is the role of dimethyl sulfide, (CH3)2S, in the workup?",
+    "options": [
+      {"text": "It helps form carbonyl products without further oxidizing aldehydes", "correct": true, "why": "A reductive workup such as dimethyl sulfide releases the carbonyl products and avoids further oxidation that can occur with oxidative workup."},
+      {"text": "It hydrogenates the alkene to an alkane", "correct": false, "why": "Ozonolysis cleaves the alkene; dimethyl sulfide is not a hydrogenation catalyst."},
+      {"text": "It dehydrates an alcohol to an alkene", "correct": false, "why": "Dimethyl sulfide is used as an ozonolysis workup reagent, not as a dehydrating agent."},
+      {"text": "It esterifies the carbonyl products", "correct": false, "why": "Dimethyl sulfide does not esterify the ozonolysis products."}
+    ],
+    "accept": [],
+    "pattern": "O3 then (CH3)2S = reductive ozonolysis, giving aldehydes/ketones without further oxidation.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-063",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "How can acetylene (HC≡CH) be converted to 2-butyne (CH3C≡CCH3)?",
+    "options": [
+      {"text": "Use two sequential deprotonations with NaNH2, each followed by methylation with CH3Br", "correct": true, "why": "Each deprotonation forms an acetylide nucleophile that can be alkylated with CH3Br; repeating the sequence adds a methyl group to each end."},
+      {"text": "Oxidize acetylene with KMnO4", "correct": false, "why": "Oxidation does not add the two methyl groups needed for 2-butyne."},
+      {"text": "Reduce acetylene with NaBH4", "correct": false, "why": "NaBH4 does not convert an alkyne into a higher-carbon alkyne."},
+      {"text": "Treat acetylene with SOCl2", "correct": false, "why": "SOCl2 does not perform acetylide alkylation."}
+    ],
+    "accept": [],
+    "pattern": "Terminal alkyne: deprotonate with NaNH2, alkylate with CH3Br; repeat to add two methyl groups.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
+  },
+  {
+    "id": "CHM513-064",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Which method can convert a ketone carbonyl into a carbon-carbon double bond?",
+    "options": [
+      {"text": "Reduce the ketone to an alcohol, then dehydrate it; alternatively, use a Wittig reaction", "correct": true, "why": "Alcohol formation followed by dehydration creates an alkene, while a Wittig reaction directly converts a carbonyl into an alkene."},
+      {"text": "Oxidize the ketone with H2CrO4", "correct": false, "why": "Chromic acid is an oxidant and does not generally convert a ketone carbonyl to an alkene."},
+      {"text": "Nitrate the ketone with HNO3/H2SO4", "correct": false, "why": "Nitration introduces a nitro group; it does not form an alkene from the carbonyl."},
+      {"text": "Brominate an allylic carbon with NBS", "correct": false, "why": "NBS performs allylic or benzylic bromination, not carbonyl olefination."}
+    ],
+    "accept": [],
+    "pattern": "Ketone -> alcohol -> dehydration gives alkene; Wittig is a direct carbonyl-to-alkene method.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-065",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "After an alkene is brominated to a vicinal dibromide, what step converts it to an alkyne?",
+    "options": [
+      {"text": "Eliminate two equivalents of HBr with a strong base", "correct": true, "why": "A vicinal dibromide can undergo double dehydrohalogenation to form an alkyne."},
+      {"text": "Oxidize with MnO2 only", "correct": false, "why": "MnO2 oxidizes activated alcohols to carbonyl compounds."},
+      {"text": "Reduce directly with LiAlH4", "correct": false, "why": "LiAlH4 is a reducing agent and does not build a triple bond from an alcohol."},
+      {"text": "Add a Grignard reagent to the alcohol", "correct": false, "why": "An alcohol proton quenches a Grignard reagent; this does not create an alkyne."}
+    ],
+    "accept": [],
+    "pattern": "Vicinal dibromide -> alkyne by double dehydrohalogenation with strong base.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
+  },
+  {
+    "id": "CHM513-066",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Which is an important purpose of organic synthesis?",
+    "options": [
+      {"text": "To prepare useful molecules such as natural products, medicines, agrochemicals, and polymers, and to test structural ideas", "correct": true, "why": "Synthesis produces compounds for practical use and can help chemists confirm or investigate molecular structures."},
+      {"text": "To replace all spectroscopy and analytical methods", "correct": false, "why": "Synthesis does not eliminate the need for analytical characterization."},
+      {"text": "To lower the molecular weight of every element", "correct": false, "why": "Chemical synthesis rearranges atoms and bonds; it does not change elemental atomic weights."},
+      {"text": "To eliminate solvents from all chemical processes", "correct": false, "why": "Solvent use depends on the reaction; eliminating solvents is not the general purpose of synthesis."}
+    ],
+    "accept": [],
+    "pattern": "Synthesis makes useful compounds and helps test or confirm proposed structures.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-067",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "What does chemoselectivity mean in organic synthesis?",
+    "options": [
+      {"text": "Reacting one functional group selectively when another is also present", "correct": true, "why": "Chemoselectivity describes preference for reaction at one functional group over other groups in the same molecule."},
+      {"text": "Choosing which position in a molecule reacts", "correct": false, "why": "Choosing a reaction position is regioselectivity."},
+      {"text": "Choosing one three-dimensional product over another", "correct": false, "why": "Preference for a stereoisomer is stereoselectivity."},
+      {"text": "Changing the solubility of a reactant", "correct": false, "why": "Solubility is not the definition of chemoselectivity."}
+    ],
+    "accept": [],
+    "pattern": "Chemoselectivity = choose which functional group reacts.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-068",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "What does regioselectivity mean in organic synthesis?",
+    "options": [
+      {"text": "Favoring reaction at one position in a molecule over another", "correct": true, "why": "Regioselectivity describes preference for forming one constitutional isomer based on where the reaction occurs."},
+      {"text": "Reacting one functional group while leaving another unchanged", "correct": false, "why": "That is chemoselectivity."},
+      {"text": "Favoring one three-dimensional arrangement of a product", "correct": false, "why": "That is stereoselectivity."},
+      {"text": "Increasing the rate by heating the reaction", "correct": false, "why": "Reaction rate and temperature do not define regioselectivity."}
+    ],
+    "accept": [],
+    "pattern": "Regioselectivity = choose where in the molecule the reaction occurs.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-069",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "How is a Grignard reagent (RMgX) commonly prepared from an organic halide?",
+    "options": [
+      {"text": "React the organic halide with magnesium metal in dry ether or THF", "correct": true, "why": "Magnesium inserts into the carbon-halogen bond in an anhydrous ether solvent to form RMgX."},
+      {"text": "React it with sodium metal in water", "correct": false, "why": "Water would destroy the organomagnesium reagent."},
+      {"text": "Oxidize it with KMnO4 in acid", "correct": false, "why": "This is not the standard method for preparing a Grignard reagent."},
+      {"text": "Hydrogenate it over Pd/C", "correct": false, "why": "Hydrogenation does not insert magnesium into the carbon-halogen bond."}
+    ],
+    "accept": [],
+    "pattern": "Organic halide + Mg in dry ether/THF -> Grignard reagent (RMgX).",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-070",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "Why must Grignard and organolithium reagents be used in anhydrous solvents?",
+    "options": [
+      {"text": "Water or alcohols protonate and destroy these strongly basic reagents", "correct": true, "why": "Organomagnesium and organolithium reagents are strongly basic; protic substances quench them."},
+      {"text": "They are insoluble in all organic solvents", "correct": false, "why": "They are commonly prepared and used in ether or THF."},
+      {"text": "Water is needed to prevent their oxidation", "correct": false, "why": "Water reacts with and consumes these reagents."},
+      {"text": "They react only in nitrogen gas", "correct": false, "why": "An inert atmosphere may be used, but water exclusion is required because water quenches the reagents."}
+    ],
+    "accept": [],
+    "pattern": "Keep RMgX and RLi dry: protic solvents protonate and quench them.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": false
+  },
+  {
+    "id": "CHM513-071",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "2-Butanone is treated with NaBH4, then aqueous acid and heat. What product mixture is expected?",
+    "options": [
+      {"text": "Butenes, mainly cis- and trans-2-butene, with some 1-butene", "correct": true, "why": "NaBH4 reduces 2-butanone to 2-butanol; acid-catalyzed dehydration then gives butene isomers, with the more substituted 2-butenes favored."},
+      {"text": "Butanoic acid", "correct": false, "why": "The sequence reduces the ketone and then dehydrates the alcohol; it does not oxidize the carbon chain."},
+      {"text": "1-Butanol only", "correct": false, "why": "The initial reduction gives 2-butanol, which is then dehydrated under acidic heat."},
+      {"text": "Butane only", "correct": false, "why": "NaBH4 does not reduce the carbon-carbon double bond formed by dehydration."}
+    ],
+    "accept": [],
+    "pattern": "Ketone -> alcohol by NaBH4; acid and heat dehydrate it to a butene mixture.",
+    "source": "CHM 419/513 Practice MCQs: user-provided set",
+    "check": true
   }
 ]
