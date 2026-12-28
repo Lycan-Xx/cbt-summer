@@ -1,5 +1,6 @@
 materials/
 material/
+.bolt/
 .env
 
 .wrangler/
