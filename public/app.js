@@ -8,6 +8,8 @@ const MASTERED_BOX = 3;
 const BOX_INTERVALS_DAYS = [0, 1, 2, 4];
 const DAY_MS = 24 * 60 * 60 * 1000;
 const STORAGE_KEY = 'cbt.progress.v1';
+const SESSION_KEY = 'cbt.session.v1';
+const VIEW_KEY = 'cbt.view.v1';
 const URGENT_TIMER_SECONDS = 5 * 60;
 
 const ICON_PATHS = {
@@ -41,6 +43,7 @@ const state = {
 };
 
 let mockTimerId = null;
+let persistReady = false;
 
 function icon(name) {
   const template = document.createElement('template');
@@ -132,6 +135,17 @@ function readProgress() {
   return clean;
 }
 
+function readStoredJson(key) {
+  try {
+    const raw = window.localStorage.getItem(key);
+    if (!raw) return null;
+    return JSON.parse(raw);
+  } catch (err) {
+    console.warn('Could not read saved app state.', err);
+    return null;
+  }
+}
+
 function saveProgress() {
   try {
     window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state.progress));
@@ -150,6 +164,175 @@ function getRecord(questionId) {
     return null;
   }
   return record;
+}
+
+function makeAttemptFromStored(question, stored) {
+  const attempt = prepareAttempt(question);
+  if (isPlainObject(stored) && Array.isArray(stored.order) && attempt.order.length === stored.order.length) {
+    const valid = attempt.order.every((value, i) => stored.order[i] === value);
+    if (valid) return attempt;
+  }
+  return null;
+}
+
+function persistSession() {
+  if (!persistReady) return;
+  const session = state.session;
+  if (!session) {
+    try {
+      window.localStorage.removeItem(SESSION_KEY);
+    } catch (err) {
+      console.warn('Could not clear saved session.', err);
+    }
+    return;
+  }
+  if (session.mode === 'mock') {
+    if (!session.mock || session.mock.finished || session.mock.confirmSubmit) return;
+    const payload = {
+      mode: 'mock',
+      courseCode: session.courseCode,
+      questionIds: session.mock.attempts.map((attempt) => attempt.q.id),
+      orders: session.mock.attempts.map((attempt) => attempt.order),
+      answers: session.mock.answers,
+      index: session.mock.index,
+      deadline: session.mock.deadline
+    };
+    try {
+      window.localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+    } catch (err) {
+      console.warn('Could not save the running mock.', err);
+    }
+    return;
+  }
+  const queued = [
+    session.current ? { id: session.current.q.id, order: session.current.order } : null,
+    ...session.queue.map((attempt) => ({ id: attempt.q.id, order: attempt.order }))
+  ];
+  const payload = {
+    mode: session.mode,
+    courseCode: session.courseCode,
+    questionIds: queued.filter(Boolean).map((item) => item.id),
+    orders: queued.filter(Boolean).map((item) => item.order),
+    answered: session.results.map((result) => ({
+      id: result.q.id,
+      order: result.order || []
+    })),
+    answers: session.results.map((result) => (result.selected === null ? null : result.selected)),
+    corrects: session.results.map((result) => result.correct),
+    feedback: session.feedback
+      ? { answered: session.results.length, correct: session.feedback.correct }
+      : null
+  };
+  try {
+    window.localStorage.setItem(SESSION_KEY, JSON.stringify(payload));
+  } catch (err) {
+    console.warn('Could not save the running session.', err);
+  }
+}
+
+function persistView() {
+  if (!persistReady) return;
+  try {
+    window.localStorage.setItem(VIEW_KEY, JSON.stringify({ courseCode: state.currentCourseCode }));
+  } catch (err) {
+    console.warn('Could not save the last page.', err);
+  }
+}
+
+function findQuestionById(course, id) {
+  return course.questions.find((question) => question.id === id) || null;
+}
+
+function restoreSession() {
+  const payload = readStoredJson(SESSION_KEY);
+  if (!isPlainObject(payload)) return false;
+  const courseCode = typeof payload.courseCode === 'string' ? payload.courseCode : '';
+  const course = state.catalog.find((item) => item.code === courseCode);
+  if (!course || course.questions.length === 0) return false;
+  if (!Array.isArray(payload.questionIds) || !Array.isArray(payload.orders)) return false;
+
+  if (payload.mode === 'mock') {
+    if (typeof payload.deadline !== 'number' || payload.deadline - Date.now() <= 0) return false;
+    const attempts = [];
+    for (let i = 0; i < payload.questionIds.length; i += 1) {
+      const question = findQuestionById(course, payload.questionIds[i]);
+      if (!question) return false;
+      const attempt = makeAttemptFromStored(question, { order: payload.orders[i] });
+      if (!attempt) return false;
+      attempts.push(attempt);
+    }
+    if (attempts.length === 0) return false;
+    const answers = Array.isArray(payload.answers)
+      ? payload.answers.slice(0, attempts.length)
+      : new Array(attempts.length).fill(null);
+    while (answers.length < attempts.length) answers.push(null);
+    const index = Math.min(attempts.length - 1, Math.max(0, Math.trunc(Number(payload.index) || 0)));
+    state.session = {
+      mode: 'mock',
+      courseCode: course.code,
+      queue: [],
+      current: null,
+      feedback: null,
+      results: [],
+      mock: {
+        attempts,
+        answers,
+        index,
+        deadline: payload.deadline,
+        finished: false,
+        confirmSubmit: false
+      }
+    };
+    mockTimerId = window.setInterval(tickMock, 250);
+    renderMockQuestion({ scrollTop: true, centerCurrentChip: true });
+    return true;
+  }
+
+  if (payload.mode !== 'practice' && payload.mode !== 'missed') return false;
+  if (!Array.isArray(payload.answered)) return false;
+  const answeredAttempts = [];
+  for (const entry of payload.answered) {
+    if (!isPlainObject(entry) || typeof entry.id !== 'string') return false;
+    const question = findQuestionById(course, entry.id);
+    if (!question) return false;
+    const attempt = makeAttemptFromStored(question, entry);
+    if (!attempt) return false;
+    answeredAttempts.push(attempt);
+  }
+  const attempts = [];
+  for (let i = 0; i < payload.questionIds.length; i += 1) {
+    const question = findQuestionById(course, payload.questionIds[i]);
+    if (!question) return false;
+    const attempt = makeAttemptFromStored(question, { order: payload.orders[i] });
+    if (!attempt) return false;
+    attempts.push(attempt);
+  }
+  if (answeredAttempts.length === 0 && attempts.length === 0) return false;
+  const answers = Array.isArray(payload.answers) ? payload.answers : [];
+  const corrects = Array.isArray(payload.corrects) ? payload.corrects : [];
+  const answeredCount = Math.min(answers.length, corrects.length, answeredAttempts.length);
+  const results = [];
+  for (let i = 0; i < answeredCount; i += 1) {
+    results.push(makeResult(answeredAttempts[i], answers[i]));
+  }
+  const remaining = attempts;
+  const feedback = isPlainObject(payload.feedback) && payload.feedback.answered === answeredCount && answeredCount > 0
+    ? results[results.length - 1]
+    : null;
+  state.session = {
+    mode: payload.mode,
+    courseCode: course.code,
+    queue: remaining.slice(feedback ? 0 : 1),
+    current: feedback ? null : remaining[0] || null,
+    feedback,
+    results
+  };
+  if (!state.session.current && !feedback) {
+    finishPracticeSession(false);
+    return true;
+  }
+  renderPracticeQuestion({ scrollTop: true });
+  return true;
 }
 
 function normalizeCatalogEntry(raw) {
@@ -295,10 +478,13 @@ function recordAnswer(question, correct, persist) {
 }
 
 function prepareAttempt(question) {
-  const options = question.type === 'mcq'
-    ? shuffle(question.options.map((option) => ({ text: option.text, correct: option.correct, why: option.why })))
-    : [];
-  return { q: question, options };
+  if (question.type !== 'mcq') return { q: question, order: [], options: [] };
+  const order = shuffle(question.options.map((_, index) => index));
+  const options = order.map((index) => {
+    const option = question.options[index];
+    return { text: option.text, correct: option.correct, why: option.why };
+  });
+  return { q: question, order, options };
 }
 
 function normalizeFill(value) {
@@ -323,6 +509,7 @@ function makeResult(attempt, answer) {
     const right = correctOption(question);
     return {
       q: question,
+      order: attempt.order || [],
       answered: chosen !== null,
       correct: Boolean(chosen && chosen.correct),
       selected,
@@ -337,6 +524,7 @@ function makeResult(attempt, answer) {
   const answered = trimmed.length > 0;
   return {
     q: question,
+    order: attempt.order || [],
     answered,
     correct: answered && checkFill(question, trimmed),
     selected: trimmed,
@@ -364,8 +552,15 @@ function setChrome(meta) {
 function renderPanel(panel, meta, options = {}) {
   const screen = document.getElementById('screen');
   screen.replaceChildren(panel);
+  for (const name of Array.from(document.body.classList)) {
+    if (name.startsWith('page-')) document.body.classList.remove(name);
+  }
+  if (meta.panelId) {
+    screen.classList.add(`panel--${meta.panelId}`);
+    document.body.classList.add(`page-${meta.panelId}`);
+  }
   setChrome(meta);
-  if (options.scrollTop) window.scrollTo(0, 0);
+  if (options.scrollTop && !options.keepView) window.scrollTo(0, 0);
   if (options.revealSelector) {
     const reveal = screen.querySelector(options.revealSelector);
     if (reveal && typeof reveal.scrollIntoView === 'function') reveal.scrollIntoView({ block: 'nearest' });
@@ -465,8 +660,10 @@ function buildStat(label, value, accent) {
 function goToCourses() {
   clearMockTimer();
   state.session = null;
+  persistSession();
   state.lastSummary = null;
   state.currentCourseCode = null;
+  persistView();
   renderCoursesScreen();
 }
 
@@ -482,6 +679,7 @@ function renderCoursesLoadingScreen() {
     )
   );
   renderPanel(panel, {
+    panelId: 'courses-loading',
     title: 'SELECT COURSE',
     status: 'SYNCING',
     footer: 'DISCIPLINE IS THE INTERFACE.'
@@ -489,6 +687,7 @@ function renderCoursesLoadingScreen() {
 }
 
 async function runCatalogLoad() {
+  const bootView = readStoredJson(VIEW_KEY);
   renderCoursesLoadingScreen();
   try {
     await loadCatalog();
@@ -498,6 +697,13 @@ async function runCatalogLoad() {
     state.catalogError = err && err.message ? err.message : 'Unable to load course index.';
     state.catalog = [];
   }
+  persistReady = true;
+  state.progress = readProgress();
+  if (bootView && isPlainObject(bootView) && typeof bootView.courseCode === 'string'
+    && state.catalog.some((course) => course.code === bootView.courseCode)) {
+    state.currentCourseCode = bootView.courseCode;
+  }
+  if (restoreSession()) return;
   renderCoursesScreen();
 }
 
@@ -556,6 +762,7 @@ function buildCourseCard(course, index) {
 }
 
 function renderCoursesScreen() {
+  persistView();
   if (state.catalogError) {
     const panel = h('section', { class: 'screen-panel' },
       buildScreenHead({ index: '01_COURSES', title: 'SELECT COURSE', glyph: 'layers' }),
@@ -572,6 +779,7 @@ function renderCoursesScreen() {
       )
     );
     renderPanel(panel, {
+      panelId: 'courses',
       title: 'SELECT COURSE',
       status: 'INDEX ERROR',
       footer: 'SIGNAL LOST. RE-ESTABLISH.'
@@ -606,10 +814,11 @@ function renderCoursesScreen() {
   );
 
   renderPanel(panel, {
+    panelId: 'courses',
     title: 'SELECT COURSE',
     status: 'COURSES READY',
     footer: 'DISCIPLINE IS THE INTERFACE.'
-  }, { scrollTop: true });
+  }, { scrollTop: true, keepView: true });
 }
 
 function renderModesScreen(notice) {
@@ -618,6 +827,7 @@ function renderModesScreen(notice) {
     renderCoursesScreen();
     return;
   }
+  persistView();
 
   const stats = getCourseStats(course);
   const total = course.questions.length;
@@ -710,6 +920,7 @@ function renderModesScreen(notice) {
   );
 
   renderPanel(panel, {
+    panelId: 'modes',
     title: 'SELECT MODE',
     status: bankBroken ? 'BANK ERROR' : 'MODES READY',
     footer: 'CHOOSE THE MODE. COMMIT TO THE REP.'
@@ -787,6 +998,7 @@ function startPracticeSession(mode) {
     results: []
   };
   state.session.current = state.session.queue.shift();
+  persistSession();
   renderPracticeQuestion({ scrollTop: true });
 }
 
@@ -807,6 +1019,7 @@ function finishPracticeSession(early) {
     return;
   }
   state.session = null;
+  persistSession();
   state.lastSummary = {
     courseCode: session.courseCode,
     mode: session.mode,
@@ -1066,6 +1279,7 @@ function renderPracticeQuestion(options = {}) {
   const panel = h('section', { class: 'screen-panel' }, panelChildren);
 
   renderPanel(panel, {
+    panelId: 'question',
     title: meta.title,
     status: meta.status,
     footer: meta.footer
@@ -1084,6 +1298,7 @@ function answerPractice(value) {
   session.results.push(result);
   recordAnswer(result.q, result.correct, true);
   session.feedback = result;
+  persistSession();
   renderPracticeQuestion();
 }
 
@@ -1103,6 +1318,7 @@ function nextPractice() {
     return;
   }
   session.current = session.queue.shift();
+  persistSession();
   renderPracticeQuestion({ scrollTop: true });
 }
 
@@ -1111,6 +1327,7 @@ function endPracticeSession() {
   if (!session || session.mode === 'mock') return;
   if (session.results.length === 0) {
     state.session = null;
+    persistSession();
     renderModesScreen('SESSION ENDED // NO ANSWERS RECORDED.');
     return;
   }
@@ -1377,6 +1594,7 @@ function renderResultScreen() {
   );
 
   renderPanel(panel, {
+    panelId: 'debrief',
     title: 'DEBRIEF',
     status: summary.timedOut ? 'TIME EXPIRED' : 'DEBRIEF READY',
     footer
@@ -1486,6 +1704,7 @@ function buildMockFill(index, selected, disabled) {
     if (!session || session.mode !== 'mock' || !session.mock || session.mock.confirmSubmit) return;
     const value = input.value;
     session.mock.answers[index] = value.trim() === '' ? null : value;
+    persistSession();
     refreshMockStatusUI();
   });
 
@@ -1668,6 +1887,7 @@ function renderMockQuestion(options = {}) {
 
   const panel = h('section', { class: 'screen-panel' }, children);
   renderPanel(panel, {
+    panelId: 'mock',
     title: 'MOCK EXAM',
     status: `MOCK // ${formatClock(seconds)}`,
     footer: 'CLOCK RUNNING. STAY SHARP.'
@@ -1715,6 +1935,7 @@ function selectMockOption(optionIndex) {
   if (!attempt || attempt.q.type !== 'mcq') return;
   if (optionIndex < 0 || optionIndex >= attempt.options.length) return;
   mock.answers[mock.index] = optionIndex;
+  persistSession();
 
   const screen = document.getElementById('screen');
   if (!screen) return;
@@ -1736,6 +1957,7 @@ function navigateMock(delta) {
   const next = session.mock.index + delta;
   if (next < 0 || next >= session.mock.attempts.length) return;
   session.mock.index = next;
+  persistSession();
   renderMockQuestion({ scrollTop: true, centerCurrentChip: true });
 }
 
@@ -1745,6 +1967,7 @@ function jumpMock(index) {
   if (index < 0 || index >= session.mock.attempts.length) return;
   session.mock.confirmSubmit = false;
   session.mock.index = index;
+  persistSession();
   renderMockQuestion({ scrollTop: true, centerCurrentChip: true });
 }
 
@@ -1752,6 +1975,11 @@ function requestMockSubmit() {
   const session = state.session;
   if (!session || session.mode !== 'mock' || !session.mock || session.mock.finished) return;
   session.mock.confirmSubmit = true;
+  try {
+    window.localStorage.removeItem(SESSION_KEY);
+  } catch (err) {
+    console.warn('Could not update the saved mock.', err);
+  }
   renderMockQuestion({ scrollTop: false });
 }
 
@@ -1779,6 +2007,7 @@ function finishMock(options = {}) {
 
   const unansweredCount = results.filter((result) => !result.answered).length;
   state.session = null;
+  persistSession();
   state.lastSummary = {
     courseCode: session.courseCode,
     mode: 'mock',
@@ -1797,6 +2026,7 @@ function abandonMock() {
   session.mock.finished = true;
   clearMockTimer();
   state.session = null;
+  persistSession();
   renderModesScreen('MOCK ABANDONED // NO ANSWERS OR PROGRESS SAVED.');
 }
 
@@ -1882,7 +2112,6 @@ function handleKeydown(event) {
 }
 
 function init() {
-  state.progress = readProgress();
   document.addEventListener('keydown', handleKeydown);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) tickMock();
