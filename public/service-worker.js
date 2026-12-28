@@ -1,8 +1,10 @@
-const CACHE_NAME = 'v2-cbt-summer';
+const CACHE_NAME = 'v3-cbt-summer';
 const STATIC_ASSETS = [
   './',
   'index.html',
   'style.css',
+  'theme.js',
+  'offline.html',
   'app.js',
   'manifest.json'
 ];
