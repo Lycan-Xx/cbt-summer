@@ -132,5 +132,2140 @@
     "pattern": "Use periodic-table physical data for melting points, and mark facts absent from the supplied notes as unverified.",
     "source": "General periodic-table data, not covered by CHM415 C.A. Test Q&A",
     "check": true
+  },
+  {
+    "id": "CHM415-006",
+    "topic": "p-block trends",
+    "type": "mcq",
+    "question": "What is the general valence shell electronic configuration of the p-block elements across the periodic table?",
+    "options": [
+      {
+        "text": "ns2 np1-6",
+        "correct": true,
+        "why": "In p-block elements, electrons fill the p subshell from 1 to 6 after the valence s subshell is filled (ns2 np1 to ns2 np6)."
+      },
+      {
+        "text": "ns1-2 (n-1)d10",
+        "correct": false,
+        "why": "This configuration represents d-block transition metals."
+      },
+      {
+        "text": "ns2 (n-2)f1-14",
+        "correct": false,
+        "why": "This represents f-block elements (lanthanides and actinides)."
+      },
+      {
+        "text": "ns1-2",
+        "correct": false,
+        "why": "This is the s-block electronic configuration."
+      }
+    ],
+    "accept": [],
+    "pattern": "p-block valence configuration is ns2 np1-6.",
+    "source": "CHM 415 Exam 2025/2026 Q3(c)",
+    "check": false
+  },
+  {
+    "id": "CHM415-007",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "Which pair of elements demonstrates a classic diagonal relationship across the periodic table?",
+    "options": [
+      {
+        "text": "Lithium (Li) and Magnesium (Mg)",
+        "correct": true,
+        "why": "Lithium in Group 1 shares striking chemical similarities with magnesium diagonally adjacent in Group 2, including forming covalent nitrides (Li3N, Mg3N2) and thermally unstable carbonates."
+      },
+      {
+        "text": "Sodium (Na) and Potassium (K)",
+        "correct": false,
+        "why": "These are congeneric elements in the same group, not a diagonal pair."
+      },
+      {
+        "text": "Carbon (C) and Nitrogen (N)",
+        "correct": false,
+        "why": "These are adjacent elements in the same period."
+      },
+      {
+        "text": "Helium (He) and Argon (Ar)",
+        "correct": false,
+        "why": "These are noble gases in the same group."
+      }
+    ],
+    "accept": [],
+    "pattern": "Classic diagonal pairs: Li-Mg, Be-Al, B-Si.",
+    "source": "CHM 415 Exam 2025/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-008",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "Which of the following is a chemical similarity between lithium and magnesium that illustrates their diagonal relationship?",
+    "options": [
+      {
+        "text": "Both react directly with nitrogen gas when heated to form ionic nitrides (Li3N and Mg3N2)",
+        "correct": true,
+        "why": "Among Group 1 metals, only lithium forms a stable nitride, behaving like alkaline earth magnesium."
+      },
+      {
+        "text": "Both form stable alums",
+        "correct": false,
+        "why": "Lithium does not form alums."
+      },
+      {
+        "text": "Both form superoxides of formula MO2",
+        "correct": false,
+        "why": "Lithium forms only the normal monoxide (Li2O), not superoxides."
+      },
+      {
+        "text": "Both have identical atomic numbers",
+        "correct": false,
+        "why": "Li is Z=3; Mg is Z=12."
+      }
+    ],
+    "accept": [],
+    "pattern": "Li and Mg similarity: both react directly with N2 to form nitrides (Li3N, Mg3N2).",
+    "source": "CHM 415 Exam 2025/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-009",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "Why does lithium show anomalous chemical behavior compared to the other alkali metals in Group 1?",
+    "options": [
+      {
+        "text": "It has an exceptionally small ionic radius and high polarizing power, imparting high covalent character to its compounds",
+        "correct": true,
+        "why": "Li+ has the smallest radius in Group 1, producing high charge density that polarizes adjacent anions (Fajans' rules), leading to covalent character and reduced solubility."
+      },
+      {
+        "text": "It has accessible 3d orbitals in its valence shell",
+        "correct": false,
+        "why": "Lithium has no d-orbitals; its valence shell is n = 2."
+      },
+      {
+        "text": "It is a liquid transition metal at room temperature",
+        "correct": false,
+        "why": "Lithium is a solid s-block alkali metal."
+      },
+      {
+        "text": "It forms only +2 cations",
+        "correct": false,
+        "why": "Lithium forms strictly +1 ions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lithium anomalous behavior: tiny ionic size + high polarizing power = covalent character.",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": false
+  },
+  {
+    "id": "CHM415-010",
+    "topic": "coordination isomerism",
+    "type": "mcq",
+    "question": "The two complex compounds [Co(NH3)5Br]SO4 and [Co(NH3)5SO4]Br represent which type of constitutional isomerism?",
+    "options": [
+      {
+        "text": "Ionization isomerism",
+        "correct": true,
+        "why": "Ionization isomers yield different ions in solution because an anionic ligand inside the coordination sphere exchanges places with a counterion outside."
+      },
+      {
+        "text": "Linkage isomerism",
+        "correct": false,
+        "why": "Linkage isomerism involves ambidentate ligands (like NO2- vs ONO-)."
+      },
+      {
+        "text": "Coordination isomerism",
+        "correct": false,
+        "why": "Coordination isomerism involves exchange of ligands between complex cation and complex anion."
+      },
+      {
+        "text": "Optical isomerism",
+        "correct": false,
+        "why": "Optical isomerism is a form of stereoisomerism involving non-superimposable mirror images."
+      }
+    ],
+    "accept": [],
+    "pattern": "[Co(NH3)5Br]SO4 vs [Co(NH3)5SO4]Br = Ionization isomerism (different free ions in solution).",
+    "source": "CHM 415 Exam 2025/2026 Q4(c)",
+    "check": false
+  },
+  {
+    "id": "CHM415-011",
+    "topic": "coordination isomerism",
+    "type": "mcq",
+    "question": "Which of the following ambidentate ligands can give rise to linkage isomerism in coordination complexes?",
+    "options": [
+      {
+        "text": "Nitro / nitrito ligand (NO2- vs ONO-)",
+        "correct": true,
+        "why": "An ambidentate ligand possesses two different donor atoms; NO2- can coordinate through nitrogen (-NO2, nitro) or through oxygen (-ONO, nitrito)."
+      },
+      {
+        "text": "Ammonia (NH3)",
+        "correct": false,
+        "why": "Ammonia coordinates exclusively through its nitrogen lone pair."
+      },
+      {
+        "text": "Water (H2O)",
+        "correct": false,
+        "why": "Water coordinates exclusively through oxygen."
+      },
+      {
+        "text": "Chloride ion (Cl-)",
+        "correct": false,
+        "why": "Chloride is a monodentate single-atom halide donor."
+      }
+    ],
+    "accept": [],
+    "pattern": "Linkage isomerism requires ambidentate ligands like NO2- (N or O) or SCN- (S or N).",
+    "source": "CHM 415 Exam 2025/2026 Q4(c)",
+    "check": false
+  },
+  {
+    "id": "CHM415-012",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the correct IUPAC name for the coordination complex [Co(NH3)5Cl]2+?",
+    "options": [
+      {
+        "text": "Pentaamminechlorocobalt(III) ion",
+        "correct": true,
+        "why": "Ligands are listed alphabetically: pentaammine (five NH3) before chloro (one Cl); cobalt oxidation state is +3 (x + 5(0) - 1 = +2 => x = +3)."
+      },
+      {
+        "text": "Chloropentaamminecobalt(II) ion",
+        "correct": false,
+        "why": "Cobalt is in the +3 oxidation state, and ammine precedes chloro alphabetically."
+      },
+      {
+        "text": "Pentaamminechlorocobaltate(III) ion",
+        "correct": false,
+        "why": "The suffix '-ate' is reserved for complex anions; this is a complex cation."
+      },
+      {
+        "text": "Pentaamminedichlorocobalt(III) ion",
+        "correct": false,
+        "why": "There is only one chloro ligand."
+      }
+    ],
+    "accept": [],
+    "pattern": "[Co(NH3)5Cl]2+ = Pentaamminechlorocobalt(III) ion.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)(i)",
+    "check": false
+  },
+  {
+    "id": "CHM415-013",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the correct IUPAC name for the coordination compound K4[Fe(CN)6]?",
+    "options": [
+      {
+        "text": "Potassium hexacyanoferrate(II)",
+        "correct": true,
+        "why": "Cation 'potassium' is named first; the complex anion is hexacyanoferrate(II) with oxidation state Fe(II): 4(+1) + x + 6(-1) = 0 => x = +2."
+      },
+      {
+        "text": "Potassium hexacyanoiron(II)",
+        "correct": false,
+        "why": "Complex anions require the Latin metal name with '-ate' ending: ferrate."
+      },
+      {
+        "text": "Potassium hexacyanoferrate(III)",
+        "correct": false,
+        "why": "Ferrate(III) is K3[Fe(CN)6], not K4[Fe(CN)6]."
+      },
+      {
+        "text": "Tetrapotassium iron hexacyanide",
+        "correct": false,
+        "why": "Multipliers are not used for simple counterions."
+      }
+    ],
+    "accept": [],
+    "pattern": "K4[Fe(CN)6] = Potassium hexacyanoferrate(II).",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)(ii)",
+    "check": false
+  },
+  {
+    "id": "CHM415-014",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the correct IUPAC name for the complex salt [Cr(H2O)4Cl2]Cl?",
+    "options": [
+      {
+        "text": "Tetraaquadichlorochromium(III) chloride",
+        "correct": true,
+        "why": "Cationic complex: ligands in alphabetical order (tetraaqua before dichloro); chromium is Cr(III) (x + 4(0) - 2 = +1 => x = +3); chloride is the counterion."
+      },
+      {
+        "text": "Dichlorotetraaquachromate(III) chloride",
+        "correct": false,
+        "why": "Chromate is used for anions; this is a complex cation, and aqua precedes chloro."
+      },
+      {
+        "text": "Tetraaquadichlorochromium(II) chloride",
+        "correct": false,
+        "why": "Chromium is in oxidation state +3."
+      },
+      {
+        "text": "Tetrahydrodichlorochromium(III) chloride",
+        "correct": false,
+        "why": "Coordinated water is 'aqua', not 'hydro'."
+      }
+    ],
+    "accept": [],
+    "pattern": "[Cr(H2O)4Cl2]Cl = Tetraaquadichlorochromium(III) chloride.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)(iii)",
+    "check": true
+  },
+  {
+    "id": "CHM415-015",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the IUPAC name of Na2[PtCl4]?",
+    "options": [
+      {
+        "text": "Sodium tetrachloroplatinate(II)",
+        "correct": true,
+        "why": "Counterion sodium is named first; complex anion takes suffix '-ate': tetrachloroplatinate; platinum is Pt(II): 2(+1) + x + 4(-1) = 0 => x = +2."
+      },
+      {
+        "text": "Sodium tetrachloroplatinum(II)",
+        "correct": false,
+        "why": "Anionic complexes require '-ate' ending: platinate."
+      },
+      {
+        "text": "Sodium tetrachloroplatinate(IV)",
+        "correct": false,
+        "why": "Platinum is Pt(II), not Pt(IV)."
+      },
+      {
+        "text": "Disodium platinum tetrachloride",
+        "correct": false,
+        "why": "This violates IUPAC coordination nomenclature conventions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Na2[PtCl4] = Sodium tetrachloroplatinate(II).",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)(iv)",
+    "check": true
+  },
+  {
+    "id": "CHM415-016",
+    "topic": "crystal field theory",
+    "type": "mcq",
+    "question": "What is a central fundamental assumption of Crystal Field Theory (CFT)?",
+    "options": [
+      {
+        "text": "The interaction between the metal d-orbitals and ligands is treated as purely electrostatic (ionic), with ligands modeled as point negative charges or point dipoles",
+        "correct": true,
+        "why": "CFT completely neglects metal-ligand orbital overlap/covalency, attributing d-orbital energy splitting purely to electrostatic repulsion."
+      },
+      {
+        "text": "Ligands form covalent double bonds with the metal d-orbitals",
+        "correct": false,
+        "why": "CFT assumes purely ionic electrostatic interactions, with zero covalency."
+      },
+      {
+        "text": "The d-orbitals remain completely degenerate in any ligand field",
+        "correct": false,
+        "why": "CFT is founded on the lifting of d-orbital degeneracy."
+      },
+      {
+        "text": "The metal nucleus absorbs electrons from the ligands",
+        "correct": false,
+        "why": "Electrons remain in ligand/valence shells."
+      }
+    ],
+    "accept": [],
+    "pattern": "CFT fundamental assumption: purely electrostatic interaction; ligands are point charges; no covalency.",
+    "source": "CHM 415 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-017",
+    "topic": "crystal field theory",
+    "type": "mcq",
+    "question": "In an octahedral crystal field, how do the five degenerate d-orbitals split in energy?",
+    "options": [
+      {
+        "text": "Into a lower-energy triply degenerate set (t2g: dxy, dyz, dxz) and a higher-energy doubly degenerate set (eg: dx2-y2, dz2)",
+        "correct": true,
+        "why": "Ligands approach along the x, y, and z axes, repelling axial eg orbitals directly and destabilizing them, while inter-axial t2g orbitals experience less repulsion."
+      },
+      {
+        "text": "Into a lower-energy eg set and higher-energy t2g set",
+        "correct": false,
+        "why": "This splitting pattern occurs in tetrahedral fields, not octahedral fields."
+      },
+      {
+        "text": "All five orbitals shift equally with no splitting",
+        "correct": false,
+        "why": "Splitting is the defining feature of crystal field theory."
+      },
+      {
+        "text": "Into five completely different non-degenerate energy levels",
+        "correct": false,
+        "why": "In cubic/octahedral symmetry, orbitals split into groups of 3 and 2."
+      }
+    ],
+    "accept": [],
+    "pattern": "Octahedral CFT splitting: lower t2g (3 orbitals) and higher eg (2 orbitals).",
+    "source": "CHM 415 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-018",
+    "topic": "valence bond theory",
+    "type": "mcq",
+    "question": "According to Valence Bond Theory (VBT), why is [Co(NH3)6]3+ diamagnetic while [CoCl6]3- is paramagnetic with 4 unpaired electrons?",
+    "options": [
+      {
+        "text": "NH3 is a strong-field ligand that forces pairing of the 3d electrons to form a low-spin inner-orbital d2sp3 complex, while Cl- is a weak-field ligand that forms a high-spin outer-orbital sp3d2 complex",
+        "correct": true,
+        "why": "Co3+ is d6. Pairing gives (dxy)2(dyz)2(dxz)2 with zero unpaired electrons (diamagnetic, d2sp3). Unpaired d6 has 4 unpaired electrons (paramagnetic, sp3d2)."
+      },
+      {
+        "text": "Cobalt has different oxidation states in the two complexes",
+        "correct": false,
+        "why": "Cobalt is in the +3 oxidation state in both complexes."
+      },
+      {
+        "text": "Chlorine has more protons than nitrogen",
+        "correct": false,
+        "why": "Proton count of donor atom does not explain VBT spin states."
+      },
+      {
+        "text": "[Co(NH3)6]3+ is tetrahedral while [CoCl6]3- is octahedral",
+        "correct": false,
+        "why": "Both complexes are 6-coordinate octahedral."
+      }
+    ],
+    "accept": [],
+    "pattern": "[Co(NH3)6]3+ is low-spin d2sp3 (diamagnetic); [CoCl6]3- is high-spin sp3d2 (4 unpaired electrons).",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-019",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Which of the following lists the first five lanthanide elements in correct atomic number order (Z = 57 to 61)?",
+    "options": [
+      {
+        "text": "Lanthanum (La), Cerium (Ce), Praseodymium (Pr), Neodymium (Nd), Promethium (Pm)",
+        "correct": true,
+        "why": "Atomic numbers: La (57), Ce (58), Pr (59), Nd (60), Pm (61)."
+      },
+      {
+        "text": "Actinium (Ac), Thorium (Th), Protactinium (Pa), Uranium (U), Neptunium (Np)",
+        "correct": false,
+        "why": "These are the first five actinides, not lanthanides."
+      },
+      {
+        "text": "Cerium (Ce), Europium (Eu), Gadolinium (Gd), Terbium (Tb), Lutetium (Lu)",
+        "correct": false,
+        "why": "These are scattered lanthanides out of order."
+      },
+      {
+        "text": "Scandium (Sc), Yttrium (Y), Lanthanum (La), Lutetium (Lu), Actinium (Ac)",
+        "correct": false,
+        "why": "This mixes Group 3 metals with series endpoints."
+      }
+    ],
+    "accept": [],
+    "pattern": "First 5 lanthanides: La (57), Ce (58), Pr (59), Nd (60), Pm (61).",
+    "source": "CHM 415 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-020",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "What is 'lanthanide contraction'?",
+    "options": [
+      {
+        "text": "The steady, cumulative decrease in atomic and ionic (Ln3+) radii across the lanthanide series from La to Lu due to poor shielding by diffuse 4f electrons",
+        "correct": true,
+        "why": "As atomic number increases by 14 units, the 14 electrons added to inner 4f orbitals shield each other poorly, causing effective nuclear charge to rise and pull electrons closer."
+      },
+      {
+        "text": "The physical shrinkage of lanthanide metals when immersed in cold water",
+        "correct": false,
+        "why": "This is not thermal contraction."
+      },
+      {
+        "text": "The reduction in mass of radioactive lanthanides by alpha decay",
+        "correct": false,
+        "why": "Lanthanide contraction is an atomic/ionic radius trend."
+      },
+      {
+        "text": "The loss of coordination water from hydrated lanthanide salts",
+        "correct": false,
+        "why": "This describes efflorescence / dehydration."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lanthanide contraction = steady decrease in Ln3+ radii from La to Lu due to poor 4f shielding.",
+    "source": "CHM 415 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM415-021",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Which of the following pairs of transition metals have virtually IDENTICAL atomic and ionic radii as a direct consequence of lanthanide contraction?",
+    "options": [
+      {
+        "text": "Zirconium (Zr, 4d) and Hafnium (Hf, 5d)",
+        "correct": true,
+        "why": "Due to the insertion of the 14 lanthanide elements between Zr and Hf, the expected radius increase from 4d to 5d is canceled, making Zr (160 pm) and Hf (159 pm) almost identical 'chemical twins'."
+      },
+      {
+        "text": "Scandium (Sc) and Yttrium (Y)",
+        "correct": false,
+        "why": "Yttrium is significantly larger than scandium (no f-block insertion between them)."
+      },
+      {
+        "text": "Titanium (Ti) and Chromium (Cr)",
+        "correct": false,
+        "why": "These are adjacent 3d elements."
+      },
+      {
+        "text": "Iron (Fe) and Osmium (Os)",
+        "correct": false,
+        "why": "Os is significantly heavier and distinct in properties."
+      }
+    ],
+    "accept": [],
+    "pattern": "Consequence of lanthanide contraction: Zr and Hf have nearly identical radii (chemical twins).",
+    "source": "CHM 415 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM415-022",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Why do early actinide elements (such as Th, Pa, U, Np, Pu) exhibit a wide range of oxidation states (up to +7), whereas lanthanides exhibit almost exclusively the +3 oxidation state?",
+    "options": [
+      {
+        "text": "The 5f, 6d, and 7s energy levels in early actinides are very close in energy, allowing all of these valence electrons to participate in bonding",
+        "correct": true,
+        "why": "In early actinides, 5f orbitals extend further radially and have comparable energy to 6d and 7s; in lanthanides, 4f orbitals are deeply buried and held tightly, limiting chemistry to +3."
+      },
+      {
+        "text": "Actinides have no f-electrons",
+        "correct": false,
+        "why": "Actinides are the 5f series."
+      },
+      {
+        "text": "Lanthanides are all radioactive gases",
+        "correct": false,
+        "why": "Lanthanides are solid metals and non-radioactive (except Pm)."
+      },
+      {
+        "text": "Actinides are Group 1 alkali metals",
+        "correct": false,
+        "why": "Actinides are f-block elements."
+      }
+    ],
+    "accept": [],
+    "pattern": "Early actinides show variable oxidation states (up to +7) because 5f, 6d, and 7s orbitals are close in energy.",
+    "source": "CHM 415 Exam 2025/2026 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-023",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Why do the electronic absorption spectra of trivalent lanthanide ions (Ln3+) consist of remarkably sharp, line-like bands, unlike the broad bands of transition metal complexes?",
+    "options": [
+      {
+        "text": "The 4f valence electrons are deeply buried and effectively shielded from the surrounding ligand crystal field by the filled outer 5s2 and 5p6 subshells",
+        "correct": true,
+        "why": "Because the 4f electrons experience minimal perturbation from ligand vibrations, f-f electronic transitions resemble atomic spectra with narrow line widths."
+      },
+      {
+        "text": "Lanthanides emit coherent laser radiation spontaneously",
+        "correct": false,
+        "why": "Sharpness is due to electrostatic shielding, not laser action."
+      },
+      {
+        "text": "The d-orbitals are completely empty in all lanthanide complexes",
+        "correct": false,
+        "why": "Shielding of 4f by 5s/5p is the physical cause."
+      },
+      {
+        "text": "Lanthanide complexes are completely transparent to all radiation",
+        "correct": false,
+        "why": "Many Ln3+ solutions have characteristic pastel colors."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lanthanide f-f spectra are sharp and line-like because 4f electrons are shielded by outer 5s2 5p6 shells.",
+    "source": "CHM 415 Test Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM415-024",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "What are the primary commercial mineral ore sources of Thorium (Th) and Uranium (U)?",
+    "options": [
+      {
+        "text": "Thorium is obtained from Monazite sand; Uranium is obtained from Pitchblende (Uraninite, U3O8)",
+        "correct": true,
+        "why": "Monazite is a rare-earth thorium phosphate; pitchblende is the principal uranium oxide ore."
+      },
+      {
+        "text": "Thorium from Bauxite; Uranium from Hematite",
+        "correct": false,
+        "why": "Bauxite is aluminium ore; hematite is iron ore."
+      },
+      {
+        "text": "Thorium from Galena; Uranium from Sphalerite",
+        "correct": false,
+        "why": "Galena is lead ore; sphalerite is zinc ore."
+      },
+      {
+        "text": "Thorium from Cinnabar; Uranium from Dolomite",
+        "correct": false,
+        "why": "Cinnabar is mercury ore; dolomite is magnesium/calcium carbonate."
+      }
+    ],
+    "accept": [],
+    "pattern": "Thorium source = Monazite sand; Uranium source = Pitchblende (U3O8).",
+    "source": "CHM 415 Test Q5(c)(i)",
+    "check": true
+  },
+  {
+    "id": "CHM415-025",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "When lithium metal is burned in excess air, which oxide is primarily formed?",
+    "options": [
+      {
+        "text": "Lithium monoxide (Li2O)",
+        "correct": true,
+        "why": "Due to its small size and high lattice energy with the small O2- oxide ion, lithium forms exclusively the normal monoxide Li2O, whereas sodium forms peroxide (Na2O2) and potassium forms superoxide (KO2)."
+      },
+      {
+        "text": "Lithium peroxide (Li2O2)",
+        "correct": false,
+        "why": "Sodium forms peroxide; lithium forms normal monoxide."
+      },
+      {
+        "text": "Lithium superoxide (LiO2)",
+        "correct": false,
+        "why": "Superoxides are formed by larger alkali metals (K, Rb, Cs)."
+      },
+      {
+        "text": "Lithium trioxide (LiO3)",
+        "correct": false,
+        "why": "LiO3 is not an alkali metal oxide."
+      }
+    ],
+    "accept": [],
+    "pattern": "Combustion in air: Li -> Li2O (monoxide); Na -> Na2O2 (peroxide); K, Rb, Cs -> MO2 (superoxide).",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": false
+  },
+  {
+    "id": "CHM415-026",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Cerium exhibits a stable +4 oxidation state (Ce4+) in addition to +3 because:",
+    "options": [
+      {
+        "text": "Ce4+ achieves the stable, empty closed-shell noble gas electronic configuration of Xenon ([Xe] 4f0)",
+        "correct": true,
+        "why": "Ce (Z=58) is [Xe] 4f1 5d1 6s2; losing 4 electrons leaves a noble gas [Xe] core."
+      },
+      {
+        "text": "Ce4+ has a half-filled 4f7 shell",
+        "correct": false,
+        "why": "Eu2+ and Tb4+ have half-filled 4f7 shells; Ce4+ has an empty 4f0 shell."
+      },
+      {
+        "text": "Cerium is an alkali metal",
+        "correct": false,
+        "why": "Cerium is a lanthanide."
+      },
+      {
+        "text": "Ce4+ contains 14 unpaired electrons",
+        "correct": false,
+        "why": "Ce4+ is diamagnetic with zero unpaired electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ce4+ is stable because it attains the empty noble gas core [Xe] 4f0.",
+    "source": "CHM 415 Test Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-027",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Europium(II) and Terbium(IV) exhibit unusual oxidation states due to the enhanced stability of which electronic configuration?",
+    "options": [
+      {
+        "text": "Half-filled 4f7 subshell",
+        "correct": true,
+        "why": "Eu2+ ([Xe] 4f7) and Tb4+ ([Xe] 4f7) possess precisely half-filled 4f subshells, which have extra exchange energy stability."
+      },
+      {
+        "text": "Completely filled 4f14 subshell",
+        "correct": false,
+        "why": "Filled 4f14 stabilizes Yb2+ and Lu3+."
+      },
+      {
+        "text": "Empty 4f0 subshell",
+        "correct": false,
+        "why": "Empty 4f0 stabilizes La3+ and Ce4+."
+      },
+      {
+        "text": "Partially filled 4f3 subshell",
+        "correct": false,
+        "why": "Half-filled (4f7) confers special thermodynamic stability."
+      }
+    ],
+    "accept": [],
+    "pattern": "Eu2+ and Tb4+ are stabilized by the half-filled 4f7 subshell.",
+    "source": "CHM 415 Test Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-028",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "Diagonal relationships are caused by similarities in atomic size, electronegativity, and polarizing power.",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "The ratio of ionic charge to radius (polarizing power) is very similar for diagonal pairs like Li/Mg and Be/Al."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "This statement is completely accurate."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diagonal relationship is caused by similar size, electronegativity, and polarizing power.",
+    "source": "CHM 415 Exam 2025/2026 Q1(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-029",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Lanthanide contraction causes the atomic radius of hafnium (5d) to be almost identical to that of zirconium (4d).",
+    "options": [
+      {
+        "text": "True",
+        "correct": true,
+        "why": "The poor shielding of 14 intervening 4f electrons contracts hafnium's radius to match zirconium's radius."
+      },
+      {
+        "text": "False",
+        "correct": false,
+        "why": "Zr and Hf indeed have nearly identical radii due to lanthanide contraction."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lanthanide contraction makes Zr and Hf chemical twins.",
+    "source": "CHM 415 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM415-030",
+    "topic": "f-block elements",
+    "type": "fill",
+    "question": "What is the steady decrease in atomic and ionic radii from Lanthanum to Lutetium called?",
+    "options": [],
+    "accept": [
+      "lanthanide contraction",
+      "lanthanoid contraction"
+    ],
+    "why": "This fundamental periodic phenomenon is termed the lanthanide contraction.",
+    "pattern": "Decrease in radii across the lanthanide series = lanthanide contraction.",
+    "source": "CHM 415 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM415-031",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "Lithium reacts with water to produce which pair of products?",
+    "options": [
+      {
+        "text": "Lithium hydroxide and hydrogen gas",
+        "correct": true,
+        "why": "2Li + 2H2O -> 2LiOH + H2. Lithium reacts steadily, though less vigorously than sodium or potassium."
+      },
+      {
+        "text": "Lithium oxide and oxygen gas",
+        "correct": false,
+        "why": "Lithium oxide is formed by heating lithium in air, not by reaction with water."
+      },
+      {
+        "text": "Lithium hydride and oxygen gas",
+        "correct": false,
+        "why": "Lithium hydride requires direct combination with hydrogen, not water."
+      },
+      {
+        "text": "Lithium peroxide and hydrogen gas",
+        "correct": false,
+        "why": "Lithium does not form a stable peroxide in this reaction."
+      }
+    ],
+    "accept": [],
+    "pattern": "Alkali metal + water -> hydroxide + H2; lithium reacts steadily but less violently than Na or K.",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": true
+  },
+  {
+    "id": "CHM415-032",
+    "topic": "s-block chemistry",
+    "type": "fill",
+    "question": "What is the chemical formula of lithium nitride, the product formed when lithium reacts directly with nitrogen?",
+    "options": [],
+    "accept": [
+      "Li3N",
+      "lithium nitride"
+    ],
+    "why": "6Li + N2 -> 2Li3N. Lithium is the only alkali metal that readily forms a stable nitride.",
+    "pattern": "Lithium + nitrogen -> lithium nitride, Li3N.",
+    "source": "CHM 415 Exam 2025/2026 Q2(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-033",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "Which alkali metal carbonate decomposes on heating to give its oxide and carbon dioxide?",
+    "options": [
+      {
+        "text": "Li2CO3",
+        "correct": true,
+        "why": "Li2CO3 decomposes readily on heating (Li2CO3 -> Li2O + CO2) because the small Li+ ion stabilizes the oxide lattice, unlike the more thermally stable Na2CO3 and K2CO3."
+      },
+      {
+        "text": "Na2CO3",
+        "correct": false,
+        "why": "Sodium carbonate is thermally stable and does not decompose readily on heating."
+      },
+      {
+        "text": "K2CO3",
+        "correct": false,
+        "why": "Potassium carbonate is thermally stable."
+      },
+      {
+        "text": "Rb2CO3",
+        "correct": false,
+        "why": "Rubidium carbonate is thermally stable."
+      }
+    ],
+    "accept": [],
+    "pattern": "Among alkali metal carbonates, Li2CO3 is the anomalous one that decomposes on heating.",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": true
+  },
+  {
+    "id": "CHM415-034",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "Why does lithium not form alums like sodium and potassium?",
+    "options": [
+      {
+        "text": "Li+ is too small to fit into the alum lattice",
+        "correct": true,
+        "why": "Alums require a monovalent cation of suitable size; the very small Li+ ion cannot form the stable hydrated double sulfate lattice."
+      },
+      {
+        "text": "Lithium cannot lose an electron",
+        "correct": false,
+        "why": "Lithium readily forms Li+."
+      },
+      {
+        "text": "Lithium is radioactive",
+        "correct": false,
+        "why": "Lithium is not radioactive."
+      },
+      {
+        "text": "Lithium forms only +2 ions",
+        "correct": false,
+        "why": "Lithium's stable ionic state is +1."
+      }
+    ],
+    "accept": [],
+    "pattern": "Li is anomalous: its small size prevents alum formation.",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": true
+  },
+  {
+    "id": "CHM415-035",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "Which lithium halide is only sparingly soluble in water?",
+    "options": [
+      {
+        "text": "LiF",
+        "correct": true,
+        "why": "LiF has a very small anion-cation distance and high lattice energy, making it sparingly soluble compared with the other lithium halides."
+      },
+      {
+        "text": "LiCl",
+        "correct": false,
+        "why": "LiCl is readily soluble in water."
+      },
+      {
+        "text": "LiBr",
+        "correct": false,
+        "why": "LiBr is readily soluble in water."
+      },
+      {
+        "text": "LiI",
+        "correct": false,
+        "why": "LiI is readily soluble in water."
+      }
+    ],
+    "accept": [],
+    "pattern": "LiF is the sparingly soluble lithium halide.",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": true
+  },
+  {
+    "id": "CHM415-036",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "When sodium burns in excess oxygen, which product is mainly formed?",
+    "options": [
+      {
+        "text": "Sodium peroxide (Na2O2)",
+        "correct": true,
+        "why": "2Na + O2 -> Na2O2. Sodium forms the peroxide, whereas lithium forms the normal oxide and potassium forms the superoxide."
+      },
+      {
+        "text": "Sodium superoxide (NaO2)",
+        "correct": false,
+        "why": "Sodium superoxide is not the main product of combustion in excess oxygen."
+      },
+      {
+        "text": "Sodium oxide (Na2O)",
+        "correct": false,
+        "why": "Na2O is formed in limited oxygen supply; excess oxygen gives Na2O2."
+      },
+      {
+        "text": "Sodium hydroxide (NaOH)",
+        "correct": false,
+        "why": "Hydroxide requires water, not dry oxygen."
+      }
+    ],
+    "accept": [],
+    "pattern": "Li -> Li2O; Na -> Na2O2; K/Rb/Cs -> MO2.",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": true
+  },
+  {
+    "id": "CHM415-037",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "Which alkali metal forms a stable superoxide of formula MO2?",
+    "options": [
+      {
+        "text": "Potassium",
+        "correct": true,
+        "why": "Large alkali metal ions can stabilize the large superoxide ion O2-, so K, Rb and Cs form stable MO2 compounds."
+      },
+      {
+        "text": "Lithium",
+        "correct": false,
+        "why": "Lithium forms mainly the normal oxide Li2O."
+      },
+      {
+        "text": "Sodium",
+        "correct": false,
+        "why": "Sodium mainly forms the peroxide Na2O2."
+      },
+      {
+        "text": "None of the alkali metals",
+        "correct": false,
+        "why": "Potassium, rubidium and caesium readily form superoxides."
+      }
+    ],
+    "accept": [],
+    "pattern": "Large alkali metals (K, Rb, Cs) stabilize superoxides, MO2.",
+    "source": "CHM415 C.A. Test Q&A, Q5",
+    "check": true
+  },
+  {
+    "id": "CHM415-038",
+    "topic": "s-block chemistry",
+    "type": "mcq",
+    "question": "Why do Group-1 elements not commonly form +2 ions?",
+    "options": [
+      {
+        "text": "Their second ionization energy is very high",
+        "correct": true,
+        "why": "Removing a second electron from a group-1 atom requires breaking into a stable noble-gas core, so the second ionization energy is prohibitively high."
+      },
+      {
+        "text": "They have only one electron in total",
+        "correct": false,
+        "why": "Group-1 atoms contain many electrons; only their valence shell has one electron."
+      },
+      {
+        "text": "They are nonmetals",
+        "correct": false,
+        "why": "Group-1 elements are reactive metals."
+      },
+      {
+        "text": "They cannot form cations at all",
+        "correct": false,
+        "why": "They readily form +1 cations."
+      }
+    ],
+    "accept": [],
+    "pattern": "Group-1 elements form +1 ions because IE2 is very high.",
+    "source": "CHM415 C.A. Test Q&A, Q2",
+    "check": false
+  },
+  {
+    "id": "CHM415-039",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "Which diagonal pair both form amphoteric oxides and hydroxides?",
+    "options": [
+      {
+        "text": "Beryllium and aluminium",
+        "correct": true,
+        "why": "Be and Al are diagonally related and show similar chemistry, including amphoteric oxides and hydroxides (BeO, Be(OH)2, Al2O3, Al(OH)3)."
+      },
+      {
+        "text": "Lithium and magnesium",
+        "correct": false,
+        "why": "Li and Mg are diagonally related, but their oxides/hydroxides are basic rather than amphoteric."
+      },
+      {
+        "text": "Boron and silicon",
+        "correct": false,
+        "why": "B and Si are diagonally related but form acidic oxides, not amphoteric ones."
+      },
+      {
+        "text": "Sodium and calcium",
+        "correct": false,
+        "why": "These are not a diagonal pair."
+      }
+    ],
+    "accept": [],
+    "pattern": "Be and Al are diagonal partners that both form amphoteric oxides/hydroxides.",
+    "source": "CHM 415 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-040",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "Which property is shared by lithium and magnesium that illustrates their diagonal relationship?",
+    "options": [
+      {
+        "text": "Both carbonates decompose on heating to their oxides and carbon dioxide",
+        "correct": true,
+        "why": "Li2CO3 and MgCO3 both decompose on heating, unlike the more thermally stable carbonates of Na, K, and heavier alkaline-earth metals."
+      },
+      {
+        "text": "Both form stable alums",
+        "correct": false,
+        "why": "Lithium does not form alums."
+      },
+      {
+        "text": "Both form stable superoxides",
+        "correct": false,
+        "why": "Neither lithium nor magnesium forms a stable superoxide."
+      },
+      {
+        "text": "Both always show a +2 oxidation state",
+        "correct": false,
+        "why": "Lithium shows only +1."
+      }
+    ],
+    "accept": [],
+    "pattern": "Li and Mg are diagonal partners; both carbonates decompose on heating.",
+    "source": "CHM 415 Exam 2025/2026 Q2(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-041",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "Boron and silicon are diagonally related. Which property supports this relationship?",
+    "options": [
+      {
+        "text": "Both form acidic oxides (B2O3 and SiO2)",
+        "correct": true,
+        "why": "Both boron oxide and silicon dioxide are acidic oxides that react with bases to form salts."
+      },
+      {
+        "text": "Both are metals at room temperature",
+        "correct": false,
+        "why": "They are metalloids."
+      },
+      {
+        "text": "Both form ionic hydrides",
+        "correct": false,
+        "why": "Their hydrides are covalent."
+      },
+      {
+        "text": "Both have a +4 oxidation state as their only state",
+        "correct": false,
+        "why": "Boron commonly shows +3, while silicon shows +4."
+      }
+    ],
+    "accept": [],
+    "pattern": "B and Si are diagonal partners and both form acidic covalent oxides.",
+    "source": "CHM 415 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-042",
+    "topic": "periodic relationships",
+    "type": "fill",
+    "question": "Which Group-2 element is diagonally related to aluminium?",
+    "options": [],
+    "accept": [
+      "Be",
+      "beryllium"
+    ],
+    "why": "Beryllium (Group 2, Period 2) is diagonally adjacent to aluminium (Group 13, Period 3) and shows similar amphoteric chemistry.",
+    "pattern": "Diagonal partner of Al is Be.",
+    "source": "CHM 415 Exam 2025/2026 Q1(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-043",
+    "topic": "periodic relationships",
+    "type": "mcq",
+    "question": "Which of the following is NOT a diagonal pair?",
+    "options": [
+      {
+        "text": "Sodium and potassium",
+        "correct": true,
+        "why": "Na and K are in the same group directly one below the other, so their relationship is group (congeneric), not diagonal."
+      },
+      {
+        "text": "Lithium and magnesium",
+        "correct": false,
+        "why": "Li and Mg are a classic diagonal pair."
+      },
+      {
+        "text": "Beryllium and aluminium",
+        "correct": false,
+        "why": "Be and Al are a classic diagonal pair."
+      },
+      {
+        "text": "Boron and silicon",
+        "correct": false,
+        "why": "B and Si are a classic diagonal pair."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diagonal pairs: Li-Mg, Be-Al, B-Si; same-group pairs like Na-K are not diagonal.",
+    "source": "CHM 415 Exam 2025/2026 Q1(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-044",
+    "topic": "carbon allotropes",
+    "type": "mcq",
+    "question": "Why does graphite conduct electricity?",
+    "options": [
+      {
+        "text": "Delocalized pi electrons are free to move within its layered structure",
+        "correct": true,
+        "why": "Each carbon in graphite is sp2 hybridized and contributes one electron to a delocalized pi cloud, allowing electrical conduction along the layers."
+      },
+      {
+        "text": "It contains mobile ions",
+        "correct": false,
+        "why": "Graphite conducts by electron mobility, not ionic conduction."
+      },
+      {
+        "text": "All of its carbon atoms are sp3 hybridized",
+        "correct": false,
+        "why": "Graphite is predominantly sp2 hybridized; sp3 carbon occurs in diamond."
+      },
+      {
+        "text": "It has an ionic crystal lattice",
+        "correct": false,
+        "why": "Graphite is a covalent network solid with layers held by weak dispersion forces."
+      }
+    ],
+    "accept": [],
+    "pattern": "Graphite conducts electricity due to delocalized pi electrons in its sp2 layers.",
+    "source": "CHM415 C.A. Test Q&A, Q6",
+    "check": true
+  },
+  {
+    "id": "CHM415-045",
+    "topic": "carbon allotropes",
+    "type": "mcq",
+    "question": "What is the hybridization of each carbon atom in diamond?",
+    "options": [
+      {
+        "text": "sp3",
+        "correct": true,
+        "why": "Each carbon in diamond is sp3 hybridized and bonded tetrahedrally to four other carbon atoms, forming a rigid three-dimensional network."
+      },
+      {
+        "text": "sp2",
+        "correct": false,
+        "why": "sp2 carbon is found in graphite and fullerene."
+      },
+      {
+        "text": "sp",
+        "correct": false,
+        "why": "sp hybridization occurs in alkynes and linear carbon chains."
+      },
+      {
+        "text": "sp3d",
+        "correct": false,
+        "why": "Carbon is in Period 2 and has no 3d orbitals available for sp3d hybridization."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diamond = sp3 tetrahedral 3D network; graphite = sp2 layers.",
+    "source": "CHM415 C.A. Test Q&A, Q6",
+    "check": true
+  },
+  {
+    "id": "CHM415-046",
+    "topic": "p-block trends",
+    "type": "mcq",
+    "question": "Which statement best explains why Tl+ is more stable than Tl3+?",
+    "options": [
+      {
+        "text": "The inert pair effect: the 6s2 electrons are poorly shielded and reluctant to participate in bonding",
+        "correct": true,
+        "why": "After the lanthanide contraction, the 6s2 pair in thallium is strongly held and poorly shielded from the nuclear charge, so the +1 state is favored over +3."
+      },
+      {
+        "text": "Thallium has only one valence electron",
+        "correct": false,
+        "why": "Thallium's valence configuration is 6s2 6p1, so it has three valence electrons."
+      },
+      {
+        "text": "Thallium is more electronegative than boron",
+        "correct": false,
+        "why": "Electronegativity does not explain the oxidation-state trend down the group."
+      },
+      {
+        "text": "Tl3+ has a noble-gas configuration",
+        "correct": false,
+        "why": "Tl+ has [Xe]4f14 5d10; Tl3+ removes all three valence electrons, which is energetically costly."
+      }
+    ],
+    "accept": [],
+    "pattern": "Inert pair effect stabilizes +1 over +3 for heavy Group-13 elements such as Tl.",
+    "source": "CHM 415 Exam 2025/2026 Q1(b)",
+    "check": false
+  },
+  {
+    "id": "CHM415-047",
+    "topic": "p-block trends",
+    "type": "mcq",
+    "question": "For lead (Pb) in Group 14, which oxidation state is more stable due to the inert pair effect?",
+    "options": [
+      {
+        "text": "+2",
+        "correct": true,
+        "why": "In heavy Group-14 elements, the ns2 pair becomes increasingly reluctant to bond, so Pb2+ is more stable than Pb4+."
+      },
+      {
+        "text": "+4",
+        "correct": false,
+        "why": "Pb4+ is less stable and acts as an oxidizing agent, being readily reduced to Pb2+."
+      },
+      {
+        "text": "-2",
+        "correct": false,
+        "why": "Lead does not form a stable -2 ion."
+      },
+      {
+        "text": "+6",
+        "correct": false,
+        "why": "Lead does not show +6."
+      }
+    ],
+    "accept": [],
+    "pattern": "Inert pair effect: Pb2+ is more stable than Pb4+.",
+    "source": "CHM 415 Exam 2025/2026 Q1(b)",
+    "check": false
+  },
+  {
+    "id": "CHM415-048",
+    "topic": "p-block trends",
+    "type": "mcq",
+    "question": "As one moves down Group 13 from boron to thallium, what happens to the relative stabilities of the +1 and +3 oxidation states?",
+    "options": [
+      {
+        "text": "+1 becomes more stable and +3 becomes less stable",
+        "correct": true,
+        "why": "The inert pair effect makes the ns2 electrons increasingly difficult to remove down the group, so lower oxidation states become more stable and +3 less stable."
+      },
+      {
+        "text": "+3 becomes more stable and +1 becomes less stable",
+        "correct": false,
+        "why": "This is the opposite of the trend for heavier p-block elements."
+      },
+      {
+        "text": "Both +1 and +3 become equally stable",
+        "correct": false,
+        "why": "The stability changes systematically down the group."
+      },
+      {
+        "text": "Neither +1 nor +3 occurs in Group 13",
+        "correct": false,
+        "why": "Both states are observed, but their relative stability changes down the group."
+      }
+    ],
+    "accept": [],
+    "pattern": "Group 13 down the group: +1 stability increases, +3 stability decreases (inert pair effect).",
+    "source": "CHM 415 Exam 2025/2026 Q1(b)",
+    "check": false
+  },
+  {
+    "id": "CHM415-049",
+    "topic": "Group-13 elements",
+    "type": "mcq",
+    "question": "Which Group-13 oxide is amphoteric?",
+    "options": [
+      {
+        "text": "Al2O3",
+        "correct": true,
+        "why": "Aluminium oxide reacts with both acids and bases, so it is amphoteric."
+      },
+      {
+        "text": "B2O3",
+        "correct": false,
+        "why": "Boron oxide is acidic."
+      },
+      {
+        "text": "Na2O",
+        "correct": false,
+        "why": "Sodium oxide is basic and is not a Group-13 oxide."
+      },
+      {
+        "text": "P4O10",
+        "correct": false,
+        "why": "Phosphorus(V) oxide is acidic and is not a Group-13 oxide."
+      }
+    ],
+    "accept": [],
+    "pattern": "Group-13 oxides become more basic down the group; Al2O3 is amphoteric, B2O3 acidic.",
+    "source": "CHM 415 Exam 2025/2026 Q1(b)",
+    "check": true
+  },
+  {
+    "id": "CHM415-050",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the IUPAC name of [Co(NH3)6]Cl3?",
+    "options": [
+      {
+        "text": "Hexaamminecobalt(III) chloride",
+        "correct": true,
+        "why": "Six NH3 ligands are 'hexaammine'; cobalt has oxidation state +3 (x + 6(0) = +3); chloride is the counterion."
+      },
+      {
+        "text": "Hexaamminecobalt(II) chloride",
+        "correct": false,
+        "why": "Cobalt is Co(III) here, not Co(II)."
+      },
+      {
+        "text": "Hexaamminecobaltate(III) chloride",
+        "correct": false,
+        "why": "The complex is a cation, so no '-ate' suffix is used."
+      },
+      {
+        "text": "Hexamminecobalt(III) trichloride",
+        "correct": false,
+        "why": "The IUPAC spelling uses 'hexaammine' and names the outer-sphere chloride simply as chloride."
+      }
+    ],
+    "accept": [],
+    "pattern": "[Co(NH3)6]Cl3 = hexaamminecobalt(III) chloride.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-051",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the IUPAC name of [Cu(NH3)4]SO4?",
+    "options": [
+      {
+        "text": "Tetraamminecopper(II) sulfate",
+        "correct": true,
+        "why": "Four NH3 ligands give 'tetraammine'; Cu has oxidation state +2; sulfate is the counterion."
+      },
+      {
+        "text": "Tetraamminecopper(I) sulfate",
+        "correct": false,
+        "why": "Copper is in the +2 oxidation state in this complex."
+      },
+      {
+        "text": "Tetraamminecuprate(II) sulfate",
+        "correct": false,
+        "why": "The complex cation keeps the metal name 'copper', not 'cuprate'."
+      },
+      {
+        "text": "Tetraamminesulfatocopper(II)",
+        "correct": false,
+        "why": "Sulfate is outside the coordination sphere as the counterion."
+      }
+    ],
+    "accept": [],
+    "pattern": "[Cu(NH3)4]SO4 = tetraamminecopper(II) sulfate.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-052",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the IUPAC name of K3[Fe(CN)6]?",
+    "options": [
+      {
+        "text": "Potassium hexacyanoferrate(III)",
+        "correct": true,
+        "why": "Potassium is the cation; the anion is hexacyanoferrate(III), with Fe in +3: 3(+1) + x + 6(-1) = 0 gives x = +3."
+      },
+      {
+        "text": "Potassium hexacyanoferrate(II)",
+        "correct": false,
+        "why": "That is K4[Fe(CN)6], with Fe(II)."
+      },
+      {
+        "text": "Tripotassium hexacyanoiron(III)",
+        "correct": false,
+        "why": "An anionic iron complex takes the Latin stem '-ate' (ferrate)."
+      },
+      {
+        "text": "Potassium hexacyanide iron(III)",
+        "correct": false,
+        "why": "This is not the correct IUPAC coordination name."
+      }
+    ],
+    "accept": [],
+    "pattern": "K3[Fe(CN)6] = potassium hexacyanoferrate(III).",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-053",
+    "topic": "coordination nomenclature",
+    "type": "mcq",
+    "question": "What is the coordination number of cobalt in [Co(NH3)5Cl]Cl2?",
+    "options": [
+      {
+        "text": "6",
+        "correct": true,
+        "why": "There are five NH3 ligands and one Cl ligand bound directly to Co, giving 6 donor sites."
+      },
+      {
+        "text": "5",
+        "correct": false,
+        "why": "The chlorido ligand inside the brackets also coordinates, so the total is 6."
+      },
+      {
+        "text": "2",
+        "correct": false,
+        "why": "Two chlorides are outside the coordination sphere as counterions."
+      },
+      {
+        "text": "3",
+        "correct": false,
+        "why": "The coordination number counts all ligands bonded to the metal center."
+      }
+    ],
+    "accept": [],
+    "pattern": "Coordination number = number of donor atoms directly bonded to the metal; 5 NH3 + 1 Cl = 6.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-054",
+    "topic": "coordination nomenclature",
+    "type": "fill",
+    "question": "In IUPAC coordination nomenclature, what ligand name is used for H2O when it is coordinated to a metal?",
+    "options": [],
+    "accept": [
+      "aqua"
+    ],
+    "why": "Coordinated water is named 'aqua' (as in tetraaquadichlorochromium(III) chloride).",
+    "pattern": "H2O ligand = aqua.",
+    "source": "CHM 415 Exam 2025/2026 Q4(a)",
+    "check": false
+  },
+  {
+    "id": "CHM415-055",
+    "topic": "coordination isomerism",
+    "type": "mcq",
+    "question": "[Cr(H2O)6]Cl3 and [Cr(H2O)5Cl]Cl2·H2O are examples of which type of isomerism?",
+    "options": [
+      {
+        "text": "Hydrate (solvate) isomerism",
+        "correct": true,
+        "why": "The complexes differ in whether a water molecule is inside the coordination sphere or present as water of crystallization."
+      },
+      {
+        "text": "Linkage isomerism",
+        "correct": false,
+        "why": "Linkage isomerism requires an ambidentate ligand."
+      },
+      {
+        "text": "Optical isomerism",
+        "correct": false,
+        "why": "These are not mirror-image stereoisomers."
+      },
+      {
+        "text": "Coordination isomerism",
+        "correct": false,
+        "why": "Coordination isomerism involves exchange of ligands between a complex cation and a complex anion."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hydrate isomerism: H2O inside vs outside the coordination sphere.",
+    "source": "CHM 415 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-056",
+    "topic": "coordination isomerism",
+    "type": "mcq",
+    "question": "[Co(NH3)6][Cr(CN)6] and [Cr(NH3)6][Co(CN)6] are examples of which type of isomerism?",
+    "options": [
+      {
+        "text": "Coordination isomerism",
+        "correct": true,
+        "why": "The ligands are redistributed between the complex cation and complex anion, so this is coordination isomerism."
+      },
+      {
+        "text": "Ionization isomerism",
+        "correct": false,
+        "why": "Ionization isomerism involves exchange of a ligand with a counterion, not between two complex ions."
+      },
+      {
+        "text": "Geometrical isomerism",
+        "correct": false,
+        "why": "These are constitutional isomers, not cis/trans stereoisomers."
+      },
+      {
+        "text": "Linkage isomerism",
+        "correct": false,
+        "why": "No ambidentate ligand changes donor atom here."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ligands exchanged between complex cation and anion = coordination isomerism.",
+    "source": "CHM 415 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-057",
+    "topic": "coordination isomerism",
+    "type": "mcq",
+    "question": "[Co(NH3)5(NO2)]Cl2 and [Co(NH3)5(ONO)]Cl2 are examples of which type of isomerism?",
+    "options": [
+      {
+        "text": "Linkage isomerism",
+        "correct": true,
+        "why": "The ambidentate nitrite ligand binds through N in the nitro complex and through O in the nitrito complex."
+      },
+      {
+        "text": "Ionization isomerism",
+        "correct": false,
+        "why": "No counterion is exchanged with a ligand."
+      },
+      {
+        "text": "Hydrate isomerism",
+        "correct": false,
+        "why": "No water of crystallization is involved."
+      },
+      {
+        "text": "Optical isomerism",
+        "correct": false,
+        "why": "These are constitutional isomers, not enantiomers."
+      }
+    ],
+    "accept": [],
+    "pattern": "NO2- vs ONO- coordination = linkage isomerism.",
+    "source": "CHM 415 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-058",
+    "topic": "coordination isomerism",
+    "type": "mcq",
+    "question": "The cis and trans forms of [Co(NH3)4Cl2]+ are examples of which type of isomerism?",
+    "options": [
+      {
+        "text": "Geometrical isomerism",
+        "correct": true,
+        "why": "Cis and trans isomers differ in the spatial arrangement of the two Cl ligands (adjacent vs opposite) around the octahedral metal center."
+      },
+      {
+        "text": "Linkage isomerism",
+        "correct": false,
+        "why": "No ambidentate ligand is present."
+      },
+      {
+        "text": "Ionization isomerism",
+        "correct": false,
+        "why": "The same complex ion is retained; only ligand positions differ."
+      },
+      {
+        "text": "Coordination isomerism",
+        "correct": false,
+        "why": "There is only one complex ion, so ligand distribution between ions is not involved."
+      }
+    ],
+    "accept": [],
+    "pattern": "cis/trans arrangement of ligands = geometrical isomerism.",
+    "source": "CHM 415 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-059",
+    "topic": "coordination isomerism",
+    "type": "mcq",
+    "question": "Which of the following octahedral complexes can exist as a pair of optical isomers (enantiomers)?",
+    "options": [
+      {
+        "text": "[Co(en)3]3+",
+        "correct": true,
+        "why": "Three bidentate ethylenediamine ligands give the complex a chiral propeller-like structure with non-superimposable mirror images."
+      },
+      {
+        "text": "[Co(NH3)6]3+",
+        "correct": false,
+        "why": "This complex has high symmetry and is superimposable on its mirror image."
+      },
+      {
+        "text": "[Co(NH3)5Cl]2+",
+        "correct": false,
+        "why": "It possesses symmetry planes and is achiral."
+      },
+      {
+        "text": "[CoCl4]2-",
+        "correct": false,
+        "why": "This tetrahedral complex has symmetry planes and is achiral."
+      }
+    ],
+    "accept": [],
+    "pattern": "Optical isomerism occurs in chiral complexes such as [M(en)3]3+.",
+    "source": "CHM 415 Exam 2025/2026 Q4(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-060",
+    "topic": "crystal field theory",
+    "type": "mcq",
+    "question": "In an octahedral crystal field, why are the eg orbitals higher in energy than the t2g orbitals?",
+    "options": [
+      {
+        "text": "The eg orbitals point directly toward the ligands along the axes and experience greater electrostatic repulsion",
+        "correct": true,
+        "why": "The dx2-y2 and dz2 orbitals lie along the approach directions of the six ligands, so their electrons are repelled more strongly."
+      },
+      {
+        "text": "The t2g orbitals are closer to the metal nucleus",
+        "correct": false,
+        "why": "All five d orbitals belong to the same subshell; splitting arises from orientation relative to ligands."
+      },
+      {
+        "text": "The eg orbitals contain more electrons",
+        "correct": false,
+        "why": "Orbital energy is determined by electrostatic environment, not occupation."
+      },
+      {
+        "text": "The t2g orbitals point directly at the ligands",
+        "correct": false,
+        "why": "The t2g orbitals point between the axes and experience less repulsion."
+      }
+    ],
+    "accept": [],
+    "pattern": "Octahedral CFT: eg orbitals point at ligands (higher energy); t2g point between them (lower energy).",
+    "source": "CHM 415 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-061",
+    "topic": "crystal field theory",
+    "type": "mcq",
+    "question": "Which of the following ligands produces the largest crystal-field splitting (is strongest-field) in an octahedral complex?",
+    "options": [
+      {
+        "text": "CN-",
+        "correct": true,
+        "why": "Cyanide lies near the strong-field end of the spectrochemical series, producing a very large delta-o."
+      },
+      {
+        "text": "I-",
+        "correct": false,
+        "why": "Iodide is a weak-field ligand producing a small splitting."
+      },
+      {
+        "text": "Cl-",
+        "correct": false,
+        "why": "Chloride is weaker-field than cyanide."
+      },
+      {
+        "text": "H2O",
+        "correct": false,
+        "why": "Water is intermediate, weaker than CN-."
+      }
+    ],
+    "accept": [],
+    "pattern": "Spectrochemical series: strong-field ligands like CN- and CO give large splitting.",
+    "source": "CHM 415 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-062",
+    "topic": "crystal field theory",
+    "type": "mcq",
+    "question": "In an octahedral complex, if delta-o is smaller than the electron pairing energy P, which configuration is favored?",
+    "options": [
+      {
+        "text": "High-spin with maximum unpaired electrons",
+        "correct": true,
+        "why": "When the energy cost of pairing exceeds the cost of promoting an electron to eg, electrons occupy higher orbitals singly before pairing."
+      },
+      {
+        "text": "Low-spin with minimum unpaired electrons",
+        "correct": false,
+        "why": "Low-spin occurs when delta-o is larger than the pairing energy."
+      },
+      {
+        "text": "No electrons occupy the d orbitals",
+        "correct": false,
+        "why": "d electrons must occupy the split d orbitals."
+      },
+      {
+        "text": "The complex becomes tetrahedral",
+        "correct": false,
+        "why": "Geometry is determined by coordination number and ligand arrangement, not by spin state."
+      }
+    ],
+    "accept": [],
+    "pattern": "delta-o < P -> high spin; delta-o > P -> low spin.",
+    "source": "CHM 415 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-063",
+    "topic": "crystal field theory",
+    "type": "mcq",
+    "question": "How many unpaired electrons are present in a high-spin d4 octahedral complex?",
+    "options": [
+      {
+        "text": "4",
+        "correct": true,
+        "why": "High-spin d4 has configuration t2g3 eg1: three unpaired electrons in t2g plus one in eg, giving four unpaired electrons."
+      },
+      {
+        "text": "2",
+        "correct": false,
+        "why": "That is the low-spin d4 case (t2g4)."
+      },
+      {
+        "text": "0",
+        "correct": false,
+        "why": "d4 cannot be fully paired with only three t2g orbitals."
+      },
+      {
+        "text": "5",
+        "correct": false,
+        "why": "Only four d electrons are present."
+      }
+    ],
+    "accept": [],
+    "pattern": "High-spin d4 octahedral: t2g3 eg1 -> 4 unpaired electrons.",
+    "source": "CHM 415 Exam 2025/2026 Q1(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-064",
+    "topic": "crystal field theory",
+    "type": "mcq",
+    "question": "How many unpaired electrons are present in a low-spin d6 octahedral complex?",
+    "options": [
+      {
+        "text": "0",
+        "correct": true,
+        "why": "Low-spin d6 gives t2g6 eg0, with all electrons paired in the t2g set, so the complex is diamagnetic."
+      },
+      {
+        "text": "2",
+        "correct": false,
+        "why": "2 unpaired corresponds to a different configuration."
+      },
+      {
+        "text": "4",
+        "correct": false,
+        "why": "That is high-spin d6 (t2g4 eg2)."
+      },
+      {
+        "text": "6",
+        "correct": false,
+        "why": "Six electrons fill the three t2g orbitals in pairs when low-spin."
+      }
+    ],
+    "accept": [],
+    "pattern": "Low-spin d6 = t2g6 eg0 -> 0 unpaired electrons.",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-065",
+    "topic": "valence bond theory",
+    "type": "mcq",
+    "question": "According to Valence Bond Theory, what hybridization is associated with an inner-orbital octahedral complex?",
+    "options": [
+      {
+        "text": "d2sp3",
+        "correct": true,
+        "why": "Inner-orbital octahedral complexes use two (n-1)d orbitals together with one s and three p orbitals, giving d2sp3 hybridization."
+      },
+      {
+        "text": "sp3d2",
+        "correct": false,
+        "why": "sp3d2 is the outer-orbital octahedral hybridization using nd orbitals."
+      },
+      {
+        "text": "sp3",
+        "correct": false,
+        "why": "sp3 gives tetrahedral geometry."
+      },
+      {
+        "text": "dsp2",
+        "correct": false,
+        "why": "dsp2 gives square-planar geometry."
+      }
+    ],
+    "accept": [],
+    "pattern": "Inner-orbital octahedral = d2sp3; outer-orbital octahedral = sp3d2.",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-066",
+    "topic": "valence bond theory",
+    "type": "mcq",
+    "question": "An outer-orbital octahedral complex uses which hybridization?",
+    "options": [
+      {
+        "text": "sp3d2",
+        "correct": true,
+        "why": "Outer-orbital octahedral complexes use the outer nd orbitals along with ns and np, giving sp3d2 hybridization."
+      },
+      {
+        "text": "d2sp3",
+        "correct": false,
+        "why": "d2sp3 describes inner-orbital octahedral complexes."
+      },
+      {
+        "text": "dsp2",
+        "correct": false,
+        "why": "dsp2 describes square-planar complexes."
+      },
+      {
+        "text": "sp2",
+        "correct": false,
+        "why": "sp2 gives trigonal planar geometry."
+      }
+    ],
+    "accept": [],
+    "pattern": "Outer-orbital octahedral = sp3d2.",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-067",
+    "topic": "valence bond theory",
+    "type": "mcq",
+    "question": "According to Valence Bond Theory, what hybridization is used by [Ni(CN)4]2-, which is square planar and diamagnetic?",
+    "options": [
+      {
+        "text": "dsp2",
+        "correct": true,
+        "why": "Ni2+ is d8; in a strong field such as CN-, the two unpaired electrons pair up, emptying one 3d orbital and giving dsp2 square-planar hybridization."
+      },
+      {
+        "text": "sp3",
+        "correct": false,
+        "why": "sp3 would give tetrahedral geometry and remain paramagnetic for Ni2+."
+      },
+      {
+        "text": "d2sp3",
+        "correct": false,
+        "why": "d2sp3 gives octahedral six-coordinate geometry."
+      },
+      {
+        "text": "sp3d2",
+        "correct": false,
+        "why": "sp3d2 gives octahedral geometry."
+      }
+    ],
+    "accept": [],
+    "pattern": "Strong-field d8 square-planar [Ni(CN)4]2- = dsp2, diamagnetic.",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-068",
+    "topic": "valence bond theory",
+    "type": "mcq",
+    "question": "Which of the following is a major limitation of Valence Bond Theory in coordination chemistry?",
+    "options": [
+      {
+        "text": "It does not adequately explain the electronic spectra (colors) of transition-metal complexes",
+        "correct": true,
+        "why": "VBT is mainly a bonding/geometry model; it does not provide a quantitative explanation of d-d absorption bands."
+      },
+      {
+        "text": "It cannot predict the shape of any molecule",
+        "correct": false,
+        "why": "VBT successfully predicts geometries through hybridization."
+      },
+      {
+        "text": "It applies only to ionic compounds",
+        "correct": false,
+        "why": "VBT applies to covalent and coordination compounds."
+      },
+      {
+        "text": "It requires knowledge of only the ligands, not the metal",
+        "correct": false,
+        "why": "VBT considers metal orbitals and ligand donation."
+      }
+    ],
+    "accept": [],
+    "pattern": "VBT limitation: weak explanation of spectra/color and some magnetic details.",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-069",
+    "topic": "complex magnetism",
+    "type": "mcq",
+    "question": "The spin-only magnetic moment is given by mu = sqrt(n(n + 2)) BM, where n is the number of unpaired electrons. What is mu for n = 4?",
+    "options": [
+      {
+        "text": "4.90 BM",
+        "correct": true,
+        "why": "sqrt(4 x 6) = sqrt(24) = 4.90 BM."
+      },
+      {
+        "text": "2.83 BM",
+        "correct": false,
+        "why": "2.83 BM corresponds to n = 2."
+      },
+      {
+        "text": "3.87 BM",
+        "correct": false,
+        "why": "3.87 BM corresponds to n = 3."
+      },
+      {
+        "text": "5.92 BM",
+        "correct": false,
+        "why": "5.92 BM corresponds to n = 5."
+      }
+    ],
+    "accept": [],
+    "pattern": "mu = sqrt(n(n+2)) BM; for n = 4, mu = 4.90 BM.",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-070",
+    "topic": "complex magnetism",
+    "type": "mcq",
+    "question": "The high-spin d5 ion Mn2+ has 5 unpaired electrons. What is its spin-only magnetic moment?",
+    "options": [
+      {
+        "text": "5.92 BM",
+        "correct": true,
+        "why": "sqrt(5 x 7) = sqrt(35) = 5.92 BM."
+      },
+      {
+        "text": "4.90 BM",
+        "correct": false,
+        "why": "4.90 BM corresponds to 4 unpaired electrons."
+      },
+      {
+        "text": "3.87 BM",
+        "correct": false,
+        "why": "3.87 BM corresponds to 3 unpaired electrons."
+      },
+      {
+        "text": "1.73 BM",
+        "correct": false,
+        "why": "1.73 BM corresponds to 1 unpaired electron."
+      }
+    ],
+    "accept": [],
+    "pattern": "Mn2+ high-spin d5: n = 5, mu = 5.92 BM.",
+    "source": "CHM 415 Exam 2025/2026 Q3(a)",
+    "check": true
+  },
+  {
+    "id": "CHM415-071",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "What is the most common oxidation state shown by lanthanide elements?",
+    "options": [
+      {
+        "text": "+3",
+        "correct": true,
+        "why": "Lanthanides predominantly form Ln3+ ions, losing the two 6s electrons and one 4f or 5d electron."
+      },
+      {
+        "text": "+2",
+        "correct": false,
+        "why": "+2 occurs for some lanthanides (e.g., Eu2+) but is not the most common state."
+      },
+      {
+        "text": "+4",
+        "correct": false,
+        "why": "+4 occurs for some lanthanides (e.g., Ce4+) but is not the most common state."
+      },
+      {
+        "text": "+6",
+        "correct": false,
+        "why": "Lanthanides do not commonly reach +6."
+      }
+    ],
+    "accept": [],
+    "pattern": "Most lanthanides have a dominant +3 oxidation state.",
+    "source": "CHM 415 Test Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-072",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Which trivalent lanthanide ion has a half-filled 4f7 electronic configuration?",
+    "options": [
+      {
+        "text": "Gd3+",
+        "correct": true,
+        "why": "Gadolinium is [Xe]4f7 5d1 6s2; losing three electrons gives Gd3+ with a stable half-filled 4f7 subshell."
+      },
+      {
+        "text": "La3+",
+        "correct": false,
+        "why": "La3+ has 4f0."
+      },
+      {
+        "text": "Ce3+",
+        "correct": false,
+        "why": "Ce3+ has 4f1."
+      },
+      {
+        "text": "Lu3+",
+        "correct": false,
+        "why": "Lu3+ has 4f14."
+      }
+    ],
+    "accept": [],
+    "pattern": "Gd3+ = 4f7 (half-filled). Eu2+ and Tb4+ also have 4f7.",
+    "source": "CHM 415 Test Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-073",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Why are lanthanides difficult to separate from one another?",
+    "options": [
+      {
+        "text": "They have very similar ionic radii and predominantly the same +3 oxidation state, giving similar chemical properties",
+        "correct": true,
+        "why": "The gradual decrease in Ln3+ radius across the series is small, so adjacent lanthanides have closely similar chemistry and solubility behavior."
+      },
+      {
+        "text": "They are all gases at room temperature",
+        "correct": false,
+        "why": "Lanthanides are metals."
+      },
+      {
+        "text": "They have wildly different oxidation states",
+        "correct": false,
+        "why": "Most lanthanides are predominantly +3."
+      },
+      {
+        "text": "They do not form compounds",
+        "correct": false,
+        "why": "Lanthanides form many stable compounds."
+      }
+    ],
+    "accept": [],
+    "pattern": "Lanthanides are hard to separate because their +3 ions have similar radii and chemistry.",
+    "source": "CHM 415 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM415-074",
+    "topic": "f-block elements",
+    "type": "mcq",
+    "question": "Which element is the first member of the actinide series?",
+    "options": [
+      {
+        "text": "Actinium (Ac)",
+        "correct": true,
+        "why": "The actinide series begins with actinium (Z = 89)."
+      },
+      {
+        "text": "Thorium (Th)",
+        "correct": false,
+        "why": "Thorium (Z = 90) is the second member of the actinide series."
+      },
+      {
+        "text": "Uranium (U)",
+        "correct": false,
+        "why": "Uranium (Z = 92) is the fourth actinide."
+      },
+      {
+        "text": "Lanthanum (La)",
+        "correct": false,
+        "why": "Lanthanum is the first lanthanide, not an actinide."
+      }
+    ],
+    "accept": [],
+    "pattern": "Actinide series starts at actinium (Z = 89).",
+    "source": "CHM 415 Exam 2025/2026 Q5(c)",
+    "check": true
+  },
+  {
+    "id": "CHM415-075",
+    "topic": "f-block elements",
+    "type": "fill",
+    "question": "What are the inner transition elements in which the 4f orbitals are progressively filled called?",
+    "options": [],
+    "accept": [
+      "lanthanides",
+      "lanthanide series",
+      "lanthanoids"
+    ],
+    "why": "The 4f inner-transition series from La to Lu is known as the lanthanides (or lanthanoids).",
+    "pattern": "4f series = lanthanides; 5f series = actinides.",
+    "source": "CHM 415 Exam 2025/2026 Q5(a)",
+    "check": true
   }
 ]
