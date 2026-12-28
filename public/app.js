@@ -911,7 +911,7 @@ function hasMockAnswer(answer) {
 }
 
 function setChrome(meta) {
-  if (meta.title) document.title = `${meta.title} | CHEM CBT`;
+  if (meta.title) document.title = `${meta.title} | Pattern CBT`;
   const statusEl = document.getElementById('top-status');
   if (statusEl && meta.status) statusEl.textContent = meta.status;
   const footerEl = document.getElementById('footer-affirmation');
@@ -946,7 +946,7 @@ function handlePopState() {
     return;
   }
   if (!state.session) return;
-  const leave = window.confirm('Leave CHEM CBT? Your progress is saved and you can continue later.');
+  const leave = window.confirm('Leave Pattern-Driven CBT Practice? Your progress is saved and you can continue later.');
   if (!leave) {
     try {
       window.history.pushState({ cbtGuard: true }, '');
@@ -1160,7 +1160,7 @@ function renderNameScreen(options = {}) {
   const panel = h('section', { class: 'screen-panel' },
     buildScreenHead({
       index: 'WELCOME',
-      title: 'CHEM CBT',
+      title: 'Pattern-Driven CBT Practice',
       subtitle: 'INDEPENDENT STUDENT PROJECT // CHEMISTRY & INDUSTRIAL CHEMISTRY',
       glyph: 'target'
     }),

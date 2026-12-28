@@ -1,14 +1,14 @@
-# CHEM CBT
+# Pattern-Driven CBT Practice
 
-A small, personal, offline-friendly web app for practising multiple-choice CBT exams using question banks generated from past question papers.
+Turn theory past papers into mastery-focused CBT practice — AI generates the questions once, and the lean app drills them with pattern notes and spaced repetition (no AI at runtime).
 
-Live: https://cbt-summer.pages.dev
+[Live prototype](https://cbt-summer.pages.dev) · [GitHub](https://github.com/Lycan-Xx/cbt-summer)
 
 ---
 
 ## What this project is
 
-CHEM CBT is a lightweight study tool for a chemistry student preparing for computer-based tests (CBTs). It turns past theory papers and course materials into a bank of objective questions, then drills those questions using immediate feedback, pattern-recognition notes and a simple spaced-repetition system.
+Pattern-Driven CBT Practice is a lightweight study tool for a chemistry student preparing for computer-based tests (CBTs). It turns past theory papers and course materials into a bank of objective questions, then drills those questions using immediate feedback, pattern-recognition notes and a simple spaced-repetition system.
 
 The project has two halves:
 
@@ -35,7 +35,7 @@ So instead of reading notes passively, the plan is to:
 3. practise them repeatedly until the patterns are recognised instantly;
 4. track failures and resurface them using spaced repetition.
 
-CHEM CBT is the app side of that plan. The question-generation side lives in [`PROMPT.md`](PROMPT.md) and is run once per course with an AI agent such as OpenCode.
+Pattern-Driven CBT Practice is the app side of that plan. The question-generation side lives in [`PROMPT.md`](PROMPT.md) and is run once per course with an AI agent such as OpenCode.
 
 ---
 
@@ -476,4 +476,4 @@ cbt-summer/
 
 ## Disclaimer
 
-CHEM CBT is an unofficial, independent student study project. It is not affiliated with, endorsed by or connected to Modibbo Adama University Yola or any examiner. Questions are AI-generated from past papers and study materials and do not predict, leak or represent actual examination content. Use the app as a practice aid, verify uncertain answers against your source materials, and rely on your official course materials and exam instructions above everything here.
+Pattern-Driven CBT Practice is an unofficial, independent student study project. It is not affiliated with, endorsed by or connected to Modibbo Adama University Yola or any examiner. Questions are AI-generated from past papers and study materials and do not predict, leak or represent actual examination content. Use the app as a practice aid, verify uncertain answers against your source materials, and rely on your official course materials and exam instructions above everything here.
