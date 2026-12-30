@@ -1,29 +1,65 @@
-const CACHE_NAME = 'v13-cbt-summer';
+const CACHE_NAME = 'v15-cbt-summer';
 const STATIC_ASSETS = [
   './',
   'index.html',
-  'style.css',
-  'theme.js',
+  'style.css?v=13',
+  'theme.js?v=12',
+  'pages/practice-page.js?v=12',
+  'pages/mock-page.js?v=12',
+  'app.js?v=16',
+  'manifest.json',
   'offline.html',
-  'app.js',
-  'manifest.json'
+  'icon-192.png',
+  'icon-512.png',
+  'apple-icon-180.png'
 ];
 
-// Install event: cache app shell
+async function cacheStaticAssets(cache) {
+  await Promise.all(STATIC_ASSETS.map(async (url) => {
+    try {
+      const response = await fetch(url, { cache: 'no-store' });
+      if (response && response.ok) await cache.put(url, response);
+    } catch (error) {
+      console.warn('Failed to precache', url, error);
+    }
+  }));
+}
+
+async function cacheQuestionBanks(cache) {
+  try {
+    const indexResponse = await fetch('data/index.json', { cache: 'no-store' });
+    if (!indexResponse || !indexResponse.ok) return;
+    const indexCopy = indexResponse.clone();
+    await cache.put('data/index.json', indexResponse);
+    const entries = await indexCopy.json();
+    if (!Array.isArray(entries)) return;
+    await Promise.all(entries.map(async (entry) => {
+      if (!entry || typeof entry.file !== 'string' || !entry.file.trim()) return;
+      const url = `data/${encodeURIComponent(entry.file.trim())}`;
+      try {
+        const response = await fetch(url, { cache: 'no-store' });
+        if (response && response.ok) await cache.put(url, response);
+      } catch (error) {
+        console.warn('Failed to precache', url, error);
+      }
+    }));
+  } catch (error) {
+    console.warn('Failed to precache question banks.', error);
+  }
+}
+
+// Install event: cache the app shell and every question bank for offline use.
 self.addEventListener('install', (event) => {
   event.waitUntil(
-    caches.open(CACHE_NAME).then((cache) => {
-      return cache.addAll(STATIC_ASSETS).catch((error) => {
-        console.error('Cache addAll error during install:', error);
-        // Continue despite errors adding individual assets
-        return Promise.resolve();
-      });
+    caches.open(CACHE_NAME).then(async (cache) => {
+      await cacheStaticAssets(cache);
+      await cacheQuestionBanks(cache);
     })
   );
   self.skipWaiting();
 });
 
-// Activate event: clean old caches
+// Activate event: clean old caches.
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((cacheNames) => {
@@ -39,7 +75,51 @@ self.addEventListener('activate', (event) => {
   self.clients.claim();
 });
 
-// Fetch event: implement cache-first and network-first strategies
+function matchCached(request) {
+  return caches.match(request, { ignoreSearch: true });
+}
+
+async function networkFirst(request, options = {}) {
+  try {
+    const response = await fetch(request);
+    if (response && response.ok) {
+      const copy = response.clone();
+      caches.open(CACHE_NAME)
+        .then((cache) => cache.put(request, copy))
+        .catch(() => {});
+    }
+    return response;
+  } catch (error) {
+    const cached = await matchCached(request);
+    if (cached) return cached;
+
+    if (options.navigate) {
+      const shell = (await caches.match('index.html', { ignoreSearch: true }))
+        || (await caches.match('./', { ignoreSearch: true }))
+        || (await caches.match('offline.html', { ignoreSearch: true }));
+      if (shell) return shell;
+      return new Response('You are offline.', {
+        status: 503,
+        headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+      });
+    }
+
+    if (options.data) {
+      return new Response(JSON.stringify({ error: 'offline' }), {
+        status: 503,
+        headers: { 'Content-Type': 'application/json' }
+      });
+    }
+
+    return new Response('Offline', {
+      status: 504,
+      headers: { 'Content-Type': 'text/plain; charset=utf-8' }
+    });
+  }
+}
+
+// Fetch event: network-first with cache fallback, so deployments are picked up
+// when online while cached shell, scripts and question banks still load offline.
 self.addEventListener('fetch', (event) => {
   const { request } = event;
   const url = new URL(request.url);
@@ -49,75 +129,23 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Skip non-GET requests
+  // Skip non-GET requests.
   if (request.method !== 'GET') {
     return;
   }
 
-  // Network-first for JSON data files (API responses)
+  // Question bank JSON: fall back to the cached copy, never to offline.html.
   if (url.pathname.includes('/data/') && url.pathname.endsWith('.json')) {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          // Clone and cache successful responses
-          if (response && response.status === 200) {
-            const cache = caches.open(CACHE_NAME);
-            cache.then((c) => c.put(request, response.clone()));
-          }
-          return response;
-        })
-        .catch(() => {
-          // Fall back to cache on network error
-          return caches.match(request).then((cached) => {
-            return cached || caches.match('offline.html');
-          });
-        })
-    );
+    event.respondWith(networkFirst(request, { data: true }));
     return;
   }
 
-  // Network-first for app shell assets so deployments replace stale code quickly.
-  if (
-    url.pathname.endsWith('.css') ||
-    url.pathname.endsWith('.js') ||
-    url.pathname.endsWith('.png') ||
-    url.pathname.endsWith('.jpg') ||
-    url.pathname.endsWith('.jpeg') ||
-    url.pathname.endsWith('.webp') ||
-    url.pathname.endsWith('.woff2')
-  ) {
-    event.respondWith(
-      fetch(request)
-        .then((response) => {
-          if (response && response.status === 200) {
-            const cache = caches.open(CACHE_NAME);
-            cache.then((c) => c.put(request, response.clone()));
-          }
-          return response;
-        })
-        .catch(() => {
-          return caches.match(request).then((cached) => {
-            return cached || caches.match('offline.html');
-          });
-        })
-    );
+  // Page navigations: fall back to the cached shell, then offline.html.
+  if (request.mode === 'navigate') {
+    event.respondWith(networkFirst(request, { navigate: true }));
     return;
   }
 
-  // Default: network-first with cache fallback
-  event.respondWith(
-    fetch(request)
-      .then((response) => {
-        if (response && response.status === 200) {
-          const cache = caches.open(CACHE_NAME);
-          cache.then((c) => c.put(request, response.clone()));
-        }
-        return response;
-      })
-      .catch(() => {
-        return caches.match(request).then((cached) => {
-          return cached || caches.match('offline.html');
-        });
-      })
-  );
+  // Everything else (CSS, JS, icons, manifest, fonts).
+  event.respondWith(networkFirst(request));
 });

@@ -12,6 +12,7 @@ const SESSION_KEY = 'cbt.session.v1';
 const VIEW_KEY = 'cbt.view.v1';
 const IDENTITY_KEY = 'cbt.identity.v1';
 const OUTBOX_KEY = 'cbt.outbox.v1';
+const SUMMARY_KEY = 'cbt.summary.v1';
 const SYNC_BATCH_SIZE = 200;
 const OUTBOX_MAX = 2000;
 const SYNC_DELAY_MS = 1200;
@@ -67,9 +68,8 @@ let mockTimerId = null;
 let persistReady = false;
 let syncTimerId = null;
 let syncInFlight = false;
-let sessionGuardPushed = false;
-let suppressGuardPop = false;
-let allowSessionExit = false;
+let exitGuardInstalled = false;
+let allowExit = false;
 
 function icon(name) {
   const template = document.createElement('template');
@@ -184,6 +184,49 @@ function saveProgress() {
     state.storageError = true;
     return false;
   }
+}
+
+function saveSummary() {
+  if (!persistReady) return;
+  try {
+    if (state.lastSummary) {
+      window.localStorage.setItem(SUMMARY_KEY, JSON.stringify(state.lastSummary));
+    } else {
+      window.localStorage.removeItem(SUMMARY_KEY);
+    }
+  } catch (err) {
+    console.warn('Could not save last results.', err);
+  }
+}
+
+function setLastSummary(summary) {
+  state.lastSummary = summary;
+  saveSummary();
+}
+
+function readSummary() {
+  const raw = readStoredJson(SUMMARY_KEY);
+  if (!isPlainObject(raw)) return null;
+  if (typeof raw.courseCode !== 'string') return null;
+  if (raw.mode !== 'practice' && raw.mode !== 'missed' && raw.mode !== 'mock') return null;
+  if (!Array.isArray(raw.results) || raw.results.length === 0) return null;
+  for (const result of raw.results) {
+    if (!isPlainObject(result) || !isPlainObject(result.q) || typeof result.q.id !== 'string') {
+      return null;
+    }
+  }
+  return raw;
+}
+
+function restoreSummary() {
+  const summary = readSummary();
+  if (!summary) return false;
+  const course = state.catalog.find((item) => item.code === summary.courseCode);
+  if (!course) return false;
+  state.currentCourseCode = course.code;
+  state.lastSummary = summary;
+  renderResultScreen();
+  return true;
 }
 
 function normalizeName(value) {
@@ -918,52 +961,46 @@ function setChrome(meta) {
   if (footerEl && meta.footer) footerEl.textContent = meta.footer;
 }
 
-function syncExitGuard() {
-  const active = Boolean(state.session);
-  if (active && !sessionGuardPushed) {
-    try {
-      window.history.pushState({ cbtGuard: true }, '');
-      sessionGuardPushed = true;
-    } catch (err) {
-      sessionGuardPushed = false;
-    }
-  } else if (!active && sessionGuardPushed) {
-    sessionGuardPushed = false;
-    if (window.history.state && window.history.state.cbtGuard) {
-      suppressGuardPop = true;
-      try {
-        window.history.back();
-      } catch (err) {
-        suppressGuardPop = false;
-      }
-    }
+function installExitGuard() {
+  if (exitGuardInstalled) return;
+  try {
+    window.history.pushState({ cbtGuard: true }, '');
+    exitGuardInstalled = true;
+  } catch (err) {
+    exitGuardInstalled = false;
   }
 }
 
+function syncExitGuard() {
+  installExitGuard();
+}
+
 function handlePopState() {
-  if (suppressGuardPop) {
-    suppressGuardPop = false;
+  if (allowExit) {
+    allowExit = false;
     return;
   }
-  if (!state.session) return;
   const leave = window.confirm('Leave Pattern-Driven CBT Practice? Your progress is saved and you can continue later.');
   if (!leave) {
     try {
       window.history.pushState({ cbtGuard: true }, '');
-      sessionGuardPushed = true;
+      exitGuardInstalled = true;
     } catch (err) {
-      sessionGuardPushed = false;
+      exitGuardInstalled = false;
     }
     return;
   }
-  allowSessionExit = true;
-  sessionGuardPushed = false;
+  allowExit = true;
+  exitGuardInstalled = false;
   try {
     window.history.back();
   } catch (err) {
-    allowSessionExit = false;
+    allowExit = false;
   }
-  window.setTimeout(() => { allowSessionExit = false; }, 800);
+  window.setTimeout(() => {
+    allowExit = false;
+    if (!exitGuardInstalled && document.visibilityState !== 'hidden') installExitGuard();
+  }, 1000);
 }
 
 function renderPanel(panel, meta, options = {}) {
@@ -1079,7 +1116,7 @@ function goToCourses() {
   clearMockTimer();
   state.session = null;
   persistSession();
-  state.lastSummary = null;
+  setLastSummary(null);
   state.currentCourseCode = null;
   persistView();
   renderCoursesScreen();
@@ -1106,6 +1143,7 @@ function renderCoursesLoadingScreen() {
 
 function continueBoot() {
   if (restoreSession()) return;
+  if (restoreSummary()) return;
   renderCoursesScreen();
 }
 
@@ -1192,7 +1230,7 @@ async function switchStudent() {
     clearTimeout(syncTimerId);
     syncTimerId = null;
   }
-  for (const key of [STORAGE_KEY, SESSION_KEY, VIEW_KEY, OUTBOX_KEY, IDENTITY_KEY]) {
+  for (const key of [STORAGE_KEY, SESSION_KEY, VIEW_KEY, OUTBOX_KEY, SUMMARY_KEY, IDENTITY_KEY]) {
     try {
       window.localStorage.removeItem(key);
     } catch (err) {
@@ -1203,7 +1241,7 @@ async function switchStudent() {
   state.identity = null;
   state.progress = Object.create(null);
   state.session = null;
-  state.lastSummary = null;
+  setLastSummary(null);
   state.currentCourseCode = null;
   state.recentCourses = [];
   renderNameScreen();
@@ -1283,7 +1321,7 @@ function buildCourseCard(course, index, options = {}) {
       'aria-label': ariaLabel,
       onclick: hasError ? null : () => {
         state.currentCourseCode = course.code;
-        state.lastSummary = null;
+        setLastSummary(null);
         touchRecentCourse(course.code);
         renderModesScreen();
       }
@@ -1543,7 +1581,7 @@ function startPracticeSession(mode) {
       : 'NO QUESTIONS AVAILABLE.');
     return;
   }
-  state.lastSummary = null;
+  setLastSummary(null);
   state.session = {
     mode,
     courseCode: course.code,
@@ -1575,13 +1613,13 @@ function finishPracticeSession(early) {
   }
   state.session = null;
   persistSession();
-  state.lastSummary = {
+  setLastSummary({
     courseCode: session.courseCode,
     mode: session.mode,
     results,
     early: Boolean(early),
     timedOut: false
-  };
+  });
   renderResultScreen();
 }
 
@@ -2144,7 +2182,7 @@ function renderResultScreen() {
       type: 'button',
       class: 'btn btn--secondary cut-xs',
       onclick: () => {
-        state.lastSummary = null;
+        setLastSummary(null);
         renderModesScreen();
       }
     }, icon('sliders'), 'MODES'),
@@ -2249,7 +2287,7 @@ function startMockSession() {
   clearMockTimer();
   const count = Math.min(MOCK_QUESTION_COUNT, course.questions.length);
   const attempts = shuffle(course.questions).slice(0, count).map(prepareAttempt);
-  state.lastSummary = null;
+  setLastSummary(null);
   state.session = {
     mode: 'mock',
     courseCode: course.code,
@@ -2560,11 +2598,6 @@ function requestMockSubmit() {
   const session = state.session;
   if (!session || session.mode !== 'mock' || !session.mock || session.mock.finished) return;
   session.mock.confirmSubmit = true;
-  try {
-    window.localStorage.removeItem(SESSION_KEY);
-  } catch (err) {
-    console.warn('Could not update the saved mock.', err);
-  }
   renderMockQuestion({ scrollTop: false });
 }
 
@@ -2593,14 +2626,14 @@ function finishMock(options = {}) {
   const unansweredCount = results.filter((result) => !result.answered).length;
   state.session = null;
   persistSession();
-  state.lastSummary = {
+  setLastSummary({
     courseCode: session.courseCode,
     mode: 'mock',
     results,
     early: false,
     timedOut: Boolean(options.timedOut),
     unansweredCount
-  };
+  });
   renderResultScreen();
 }
 
@@ -2697,6 +2730,7 @@ function handleKeydown(event) {
 }
 
 function init() {
+  installExitGuard();
   document.addEventListener('keydown', handleKeydown);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden) {
@@ -2710,7 +2744,7 @@ function init() {
   window.addEventListener('pagehide', () => { flushOutbox(true); });
   window.addEventListener('popstate', handlePopState);
   window.addEventListener('beforeunload', (event) => {
-    if (!state.session || allowSessionExit) return undefined;
+    if (allowExit) return undefined;
     event.preventDefault();
     event.returnValue = '';
     return '';
