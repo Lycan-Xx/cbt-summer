@@ -337,7 +337,7 @@ At the time of writing, `public/data/index.json` contains eight courses. Counts 
 | Code | Title | Questions |
 | --- | --- | --- |
 | CHM415 | Inorganic Chemistry — Test Drill | 84 |
-| CHM421 | Heterocyclic Chemistry — Test Drill | 107 |
+| CHM421 | Heterocyclic Chemistry — Test Drill | 90 |
 | CHM423 | Organometallic Chemistry — Test Drill | 72 |
 | PHY202 | Electric Circuit and Electronics — Test Drill | 70 |
 | CHM422 | Physical Organic Chemistry — Test Drill | 60 |
