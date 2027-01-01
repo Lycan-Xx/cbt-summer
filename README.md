@@ -340,7 +340,7 @@ At the time of writing, `public/data/index.json` contains eight courses. Counts 
 | CHM421 | Heterocyclic Chemistry — Test Drill | 90 |
 | CHM423 | Organometallic Chemistry — Test Drill | 72 |
 | PHY202 | Electric Circuit and Electronics — Test Drill | 70 |
-| CHM422 | Physical Organic Chemistry — Test Drill | 60 |
+| CHM422 | Physical Organic Chemistry — Test Drill | 91 |
 | CHM406 | Reaction Kinetics — Test Drill | 50 |
 | CHM214 | Structure and Bonding — Test Drill | 45 |
 | CHM419 | Organic Synthesis — Test Drill | 94 |

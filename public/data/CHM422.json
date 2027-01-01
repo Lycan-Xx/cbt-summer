@@ -1,6 +1,1958 @@
 [
   {
     "id": "CHM422-001",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "OH- and RO- are poor leaving groups because they are",
+    "options": [
+      {
+        "text": "Strong bases.",
+        "correct": true,
+        "why": "Poor leaving groups are strong bases; the conjugate base left behind is too unstable to depart readily."
+      },
+      {
+        "text": "Weak bases.",
+        "correct": false,
+        "why": "Weak bases are good leaving groups; OH- and RO- are strong bases."
+      },
+      {
+        "text": "Too large.",
+        "correct": false,
+        "why": "Size is not the reason; small, strongly basic ions leave poorly."
+      },
+      {
+        "text": "Neutral.",
+        "correct": false,
+        "why": "OH- and RO- are negatively charged, not neutral."
+      }
+    ],
+    "accept": [],
+    "pattern": "Poor leaving groups = strong bases (OH-, RO-).",
+    "source": "CHM 422 Question Bank Q14",
+    "check": false
+  },
+  {
+    "id": "CHM422-002",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Which is a polar aprotic solvent?",
+    "options": [
+      {
+        "text": "DMSO.",
+        "correct": true,
+        "why": "DMSO is a polar aprotic solvent with no O-H or N-H bond to hydrogen-bond with anions."
+      },
+      {
+        "text": "Water.",
+        "correct": false,
+        "why": "Water is a polar protic solvent with O-H bonds that hydrogen-bond to anions."
+      },
+      {
+        "text": "Methanol.",
+        "correct": false,
+        "why": "Methanol is polar protic because of its O-H bond."
+      },
+      {
+        "text": "Ethanol.",
+        "correct": false,
+        "why": "Ethanol is polar protic because of its O-H bond."
+      }
+    ],
+    "accept": [],
+    "pattern": "Polar aprotic solvent example: DMSO.",
+    "source": "CHM 422 Question Bank Q15",
+    "check": false
+  },
+  {
+    "id": "CHM422-003",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Another polar aprotic solvent is",
+    "options": [
+      {
+        "text": "Acetone.",
+        "correct": true,
+        "why": "Acetone is polar and aprotic (no O-H or N-H bond)."
+      },
+      {
+        "text": "Water.",
+        "correct": false,
+        "why": "Water is polar protic due to its O-H bonds."
+      },
+      {
+        "text": "Ethanol.",
+        "correct": false,
+        "why": "Ethanol is polar protic due to its O-H bond."
+      },
+      {
+        "text": "Acetic acid.",
+        "correct": false,
+        "why": "Acetic acid is polar protic because it has an O-H bond."
+      }
+    ],
+    "accept": [],
+    "pattern": "Polar aprotic solvent example: acetone.",
+    "source": "CHM 422 Question Bank Q16",
+    "check": false
+  },
+  {
+    "id": "CHM422-004",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Which is NOT a polar aprotic solvent?",
+    "options": [
+      {
+        "text": "Methanol.",
+        "correct": true,
+        "why": "Methanol has an O-H bond, so it is a polar protic solvent, not aprotic."
+      },
+      {
+        "text": "DMF.",
+        "correct": false,
+        "why": "DMF (N,N-dimethylformamide) is a polar aprotic solvent."
+      },
+      {
+        "text": "DMSO.",
+        "correct": false,
+        "why": "DMSO is a polar aprotic solvent."
+      },
+      {
+        "text": "Acetonitrile.",
+        "correct": false,
+        "why": "Acetonitrile is a polar aprotic solvent."
+      }
+    ],
+    "accept": [],
+    "pattern": "Methanol is polar protic; DMF, DMSO and acetonitrile are polar aprotic.",
+    "source": "CHM 422 Question Bank Q17",
+    "check": false
+  },
+  {
+    "id": "CHM422-005",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Polar protic solvents are those that",
+    "options": [
+      {
+        "text": "Have H bonded to O or N.",
+        "correct": true,
+        "why": "Polar protic solvents contain an O-H or N-H bond that can donate a hydrogen bond."
+      },
+      {
+        "text": "Have no O-H bond.",
+        "correct": false,
+        "why": "Lacking an O-H/N-H bond is characteristic of aprotic solvents."
+      },
+      {
+        "text": "Are nonpolar.",
+        "correct": false,
+        "why": "Polar protic solvents have a substantial dipole moment."
+      },
+      {
+        "text": "Have no dipole.",
+        "correct": false,
+        "why": "Polar solvents by definition have a dipole moment."
+      }
+    ],
+    "accept": [],
+    "pattern": "Polar protic solvent = H bonded to O or N (e.g. H2O, ROH).",
+    "source": "CHM 422 Question Bank Q18",
+    "check": false
+  },
+  {
+    "id": "CHM422-006",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Polar aprotic solvents favour SN2 reactions because they",
+    "options": [
+      {
+        "text": "Do not strongly solvate anions.",
+        "correct": true,
+        "why": "Polar aprotic solvents leave anions relatively unsolvated (\"naked\"), making them more nucleophilic."
+      },
+      {
+        "text": "Strongly solvate the nucleophile.",
+        "correct": false,
+        "why": "Strong anion solvation by polar protic solvents lowers SN2 reactivity."
+      },
+      {
+        "text": "Destroy the substrate.",
+        "correct": false,
+        "why": "Polar aprotic solvents are stable reaction media and do not destroy the substrate."
+      },
+      {
+        "text": "Protonate the nucleophile.",
+        "correct": false,
+        "why": "Aprotic solvents have no acidic protons to protonate the nucleophile."
+      }
+    ],
+    "accept": [],
+    "pattern": "Polar aprotic solvents do not strongly solvate anions -> faster SN2.",
+    "source": "CHM 422 Question Bank Q19",
+    "check": false
+  },
+  {
+    "id": "CHM422-007",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "The stereochemistry of the SN2 mechanism is",
+    "options": [
+      {
+        "text": "Inversion of configuration.",
+        "correct": true,
+        "why": "Backside attack in SN2 gives inversion of configuration at the reacting carbon."
+      },
+      {
+        "text": "Retention.",
+        "correct": false,
+        "why": "Retention is characteristic of certain SNi reactions, not SN2."
+      },
+      {
+        "text": "Racemization.",
+        "correct": false,
+        "why": "Racemization is typical of SN1 via a planar carbocation."
+      },
+      {
+        "text": "No change.",
+        "correct": false,
+        "why": "SN2 at a stereocenter changes the configuration, not leaves it unchanged."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN2 stereochemistry = inversion of configuration.",
+    "source": "CHM 422 Question Bank Q20",
+    "check": false
+  },
+  {
+    "id": "CHM422-008",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "In SN2, the nucleophile attacks the carbon from the",
+    "options": [
+      {
+        "text": "Backside.",
+        "correct": true,
+        "why": "The nucleophile attacks opposite the leaving group (180 degrees), giving backside displacement."
+      },
+      {
+        "text": "Front side.",
+        "correct": false,
+        "why": "Frontside attack is not the SN2 pathway."
+      },
+      {
+        "text": "Either side equally.",
+        "correct": false,
+        "why": "SN2 requires backside attack for orbital overlap with the C-LG sigma* orbital."
+      },
+      {
+        "text": "Top only.",
+        "correct": false,
+        "why": "The attack trajectory is along the C-LG bond axis, not from the top."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN2 nucleophile attacks from the backside (opposite the leaving group).",
+    "source": "CHM 422 Question Bank Q21",
+    "check": false
+  },
+  {
+    "id": "CHM422-009",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "The SN2 transition state is",
+    "options": [
+      {
+        "text": "Trigonal bipyramidal.",
+        "correct": true,
+        "why": "The central carbon has five groups arranged in a trigonal bipyramidal transition state."
+      },
+      {
+        "text": "Tetrahedral.",
+        "correct": false,
+        "why": "Tetrahedral geometry is the reactant/product carbon, not the five-coordinate SN2 TS."
+      },
+      {
+        "text": "Octahedral.",
+        "correct": false,
+        "why": "Octahedral geometry requires six groups, not the five of the SN2 TS."
+      },
+      {
+        "text": "Planar.",
+        "correct": false,
+        "why": "In the SN2 TS the three non-reacting groups lie in a plane, but the overall arrangement of all five groups is trigonal bipyramidal."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN2 transition state = trigonal bipyramidal (5-coordinate carbon).",
+    "source": "CHM 422 Question Bank Q22",
+    "check": false
+  },
+  {
+    "id": "CHM422-010",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "The overall kinetic order of an SN2 reaction is",
+    "options": [
+      {
+        "text": "Second.",
+        "correct": true,
+        "why": "SN2 is bimolecular: Rate = k[substrate][nucleophile], so overall order is second."
+      },
+      {
+        "text": "First.",
+        "correct": false,
+        "why": "First-order kinetics describes SN1, which depends only on substrate."
+      },
+      {
+        "text": "Zero.",
+        "correct": false,
+        "why": "Zero order would mean rate is independent of both reactants."
+      },
+      {
+        "text": "Third.",
+        "correct": false,
+        "why": "SN2 involves two species in the rate-determining step, so it is second order."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN2 kinetics = second order overall (Rate = k[RX][Nu]).",
+    "source": "CHM 422 Question Bank Q23",
+    "check": false
+  },
+  {
+    "id": "CHM422-011",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "The usual stereochemical outcome of SN1 is",
+    "options": [
+      {
+        "text": "Racemization.",
+        "correct": true,
+        "why": "A planar carbocation intermediate can be attacked from either face, giving racemization (often with slight net inversion)."
+      },
+      {
+        "text": "Inversion only.",
+        "correct": false,
+        "why": "Complete inversion is typical of SN2, not SN1."
+      },
+      {
+        "text": "Retention only.",
+        "correct": false,
+        "why": "SN1 does not give complete retention because the carbocation is planar."
+      },
+      {
+        "text": "No reaction.",
+        "correct": false,
+        "why": "SN1 proceeds through a carbocation and gives substitution products."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN1 stereochemistry = racemization (planar carbocation).",
+    "source": "CHM 422 Question Bank Q24",
+    "check": false
+  },
+  {
+    "id": "CHM422-012",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Polarizability is the",
+    "options": [
+      {
+        "text": "Ease of distortion of an electron cloud.",
+        "correct": true,
+        "why": "Polarizability measures how readily an electron cloud is deformed by an approaching field."
+      },
+      {
+        "text": "Ability to donate protons.",
+        "correct": false,
+        "why": "That is acidity/basicity behaviour, not polarizability."
+      },
+      {
+        "text": "Boiling point of a species.",
+        "correct": false,
+        "why": "Boiling point is a bulk physical property, not polarizability."
+      },
+      {
+        "text": "Charge on an ion.",
+        "correct": false,
+        "why": "Charge is separate from how easily the electron cloud distorts."
+      }
+    ],
+    "accept": [],
+    "pattern": "Polarizability = ease of distortion of an electron cloud.",
+    "source": "CHM 422 Question Bank Q25",
+    "check": false
+  },
+  {
+    "id": "CHM422-013",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Which is the most polarizable?",
+    "options": [
+      {
+        "text": "I-.",
+        "correct": true,
+        "why": "Iodide is the largest halide, so its valence electron cloud is the most diffuse and polarizable."
+      },
+      {
+        "text": "F-.",
+        "correct": false,
+        "why": "Fluoride is the smallest and least polarizable halide."
+      },
+      {
+        "text": "Cl-.",
+        "correct": false,
+        "why": "Chloride is smaller and less polarizable than iodide."
+      },
+      {
+        "text": "Br-.",
+        "correct": false,
+        "why": "Bromide is more polarizable than chloride but less than iodide."
+      }
+    ],
+    "accept": [],
+    "pattern": "Most polarizable halide = I- (largest).",
+    "source": "CHM 422 Question Bank Q26",
+    "check": false
+  },
+  {
+    "id": "CHM422-014",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "The correct order of increasing polarizability is",
+    "options": [
+      {
+        "text": "F- < Cl- < Br- < I-.",
+        "correct": true,
+        "why": "Polarizability increases down the halogen group as atomic size and electron cloud size increase."
+      },
+      {
+        "text": "I- < Br- < Cl- < F-.",
+        "correct": false,
+        "why": "This is decreasing, not increasing, polarizability."
+      },
+      {
+        "text": "Cl- < F- < I- < Br-.",
+        "correct": false,
+        "why": "Fluoride is least polarizable, so it should come first, and iodide last."
+      },
+      {
+        "text": "Br- < I- < F- < Cl-.",
+        "correct": false,
+        "why": "Fluoride and chloride are less polarizable than bromide and iodide."
+      }
+    ],
+    "accept": [],
+    "pattern": "Increasing polarizability: F- < Cl- < Br- < I-.",
+    "source": "CHM 422 Question Bank Q27",
+    "check": false
+  },
+  {
+    "id": "CHM422-015",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Larger atoms are more polarizable because their valence electrons are",
+    "options": [
+      {
+        "text": "Farther from the nucleus.",
+        "correct": true,
+        "why": "Valence electrons in larger atoms are farther from the nucleus and less tightly held, so the cloud distorts easily."
+      },
+      {
+        "text": "Closer to the nucleus.",
+        "correct": false,
+        "why": "Electrons closer to the nucleus are held tightly and are less polarizable."
+      },
+      {
+        "text": "Held more tightly.",
+        "correct": false,
+        "why": "Tightly held electrons resist distortion, lowering polarizability."
+      },
+      {
+        "text": "Fewer in number.",
+        "correct": false,
+        "why": "Polarizability depends on distance from the nucleus and cloud size, not simply fewer electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Large atom -> valence electrons far from nucleus -> more polarizable.",
+    "source": "CHM 422 Question Bank Q28",
+    "check": false
+  },
+  {
+    "id": "CHM422-016",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "The Hammett equation is",
+    "options": [
+      {
+        "text": "log(K/K0) = rho sigma.",
+        "correct": true,
+        "why": "The Hammett equation relates the equilibrium or rate ratio to the product of reaction constant rho and substituent constant sigma."
+      },
+      {
+        "text": "log(K/K0) = sigma/rho.",
+        "correct": false,
+        "why": "Dividing by rho is incorrect; the equation is log(K/K0) = rho sigma."
+      },
+      {
+        "text": "log K = rho/sigma.",
+        "correct": false,
+        "why": "This is not the Hammett equation and omits the reference constant K0."
+      },
+      {
+        "text": "K = rho sigma.",
+        "correct": false,
+        "why": "The relationship is logarithmic, not direct proportionality of K to rho sigma."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammett equation: log(K/K0) = rho sigma.",
+    "source": "CHM 422 Question Bank Q29",
+    "check": false
+  },
+  {
+    "id": "CHM422-017",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "In the Hammett equation, sigma is the",
+    "options": [
+      {
+        "text": "Substituent constant.",
+        "correct": true,
+        "why": "sigma measures the electronic effect of a substituent and is determined from substituted benzoic acid ionisation."
+      },
+      {
+        "text": "Reaction constant.",
+        "correct": false,
+        "why": "rho is the reaction constant."
+      },
+      {
+        "text": "Rate constant.",
+        "correct": false,
+        "why": "k is the rate constant; sigma is not a rate constant."
+      },
+      {
+        "text": "Gas constant.",
+        "correct": false,
+        "why": "R is the gas constant."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammett: sigma = substituent constant, rho = reaction constant.",
+    "source": "CHM 422 Question Bank Q30",
+    "check": false
+  },
+  {
+    "id": "CHM422-018",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "In the Hammett equation, rho is the",
+    "options": [
+      {
+        "text": "Reaction constant.",
+        "correct": true,
+        "why": "rho describes the sensitivity of a reaction to substituent effects and the charge development in the transition state."
+      },
+      {
+        "text": "Substituent constant.",
+        "correct": false,
+        "why": "sigma is the substituent constant."
+      },
+      {
+        "text": "Equilibrium constant.",
+        "correct": false,
+        "why": "K is the equilibrium constant; rho is a reaction parameter."
+      },
+      {
+        "text": "Planck's constant.",
+        "correct": false,
+        "why": "h is Planck's constant, not rho."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammett: rho = reaction constant, sigma = substituent constant.",
+    "source": "CHM 422 Question Bank Q31",
+    "check": false
+  },
+  {
+    "id": "CHM422-019",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "Thermal ring closure of (2E,4Z,6E)-octatriene gives",
+    "options": [
+      {
+        "text": "cis-5,6-dimethylcyclohexa-1,3-diene.",
+        "correct": true,
+        "why": "A 6-pi-electron thermal electrocyclic closure is disrotatory, giving cis-5,6-dimethylcyclohexa-1,3-diene from this triene geometry."
+      },
+      {
+        "text": "trans-5,6-dimethylcyclohexa-1,3-diene.",
+        "correct": false,
+        "why": "The trans product would correspond to conrotatory closure, not thermal 6-pi closure."
+      },
+      {
+        "text": "Benzene.",
+        "correct": false,
+        "why": "Ring closure of the octatriene gives a cyclohexadiene, not benzene."
+      },
+      {
+        "text": "Cyclohexane.",
+        "correct": false,
+        "why": "Cyclohexane is saturated and would require hydrogenation of the cyclohexadiene."
+      }
+    ],
+    "accept": [],
+    "pattern": "6-pi thermal closure is disrotatory -> cis-5,6-dimethylcyclohexa-1,3-diene.",
+    "source": "CHM 422 Question Bank Q46",
+    "check": false
+  },
+  {
+    "id": "CHM422-020",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "The number of pi electrons in 1,3,5-hexatriene is",
+    "options": [
+      {
+        "text": "6.",
+        "correct": true,
+        "why": "1,3,5-Hexatriene has three C=C double bonds, each contributing two pi-electrons: 6 total."
+      },
+      {
+        "text": "2.",
+        "correct": false,
+        "why": "One double bond contributes two pi-electrons; hexatriene has three double bonds."
+      },
+      {
+        "text": "4.",
+        "correct": false,
+        "why": "Two double bonds would give four pi-electrons; hexatriene has three."
+      },
+      {
+        "text": "8.",
+        "correct": false,
+        "why": "Hexatriene has three double bonds, giving six pi-electrons, not eight."
+      }
+    ],
+    "accept": [],
+    "pattern": "1,3,5-Hexatriene = 3 C=C = 6 pi-electrons.",
+    "source": "CHM 422 Question Bank Q47",
+    "check": false
+  },
+  {
+    "id": "CHM422-021",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "The Cope rearrangement is an example of a",
+    "options": [
+      {
+        "text": "Sigmatropic rearrangement.",
+        "correct": true,
+        "why": "The Cope rearrangement is a [3,3]-sigmatropic rearrangement of a 1,5-diene."
+      },
+      {
+        "text": "Free radical substitution.",
+        "correct": false,
+        "why": "The Cope rearrangement is a concerted pericyclic process, not a radical chain."
+      },
+      {
+        "text": "SN1 reaction.",
+        "correct": false,
+        "why": "Cope rearrangement does not involve carbocations or substitution."
+      },
+      {
+        "text": "Addition reaction.",
+        "correct": false,
+        "why": "Cope rearrangement is a rearrangement, not an addition across a double bond."
+      }
+    ],
+    "accept": [],
+    "pattern": "Cope rearrangement = [3,3] sigmatropic rearrangement.",
+    "source": "CHM 422 Question Bank Q48",
+    "check": false
+  },
+  {
+    "id": "CHM422-022",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "The Hammett equation works best for",
+    "options": [
+      {
+        "text": "Meta- and para-substituted benzenes.",
+        "correct": true,
+        "why": "Hammett sigma constants are defined for meta and para substituents where steric and field effects are minimal."
+      },
+      {
+        "text": "Ortho-substituted benzenes.",
+        "correct": false,
+        "why": "Ortho substituents introduce steric and proximity effects that break the simple Hammett relationship."
+      },
+      {
+        "text": "Aliphatic compounds only.",
+        "correct": false,
+        "why": "The standard Hammett equation is based on substituted benzenes, not aliphatic systems."
+      },
+      {
+        "text": "Alkenes only.",
+        "correct": false,
+        "why": "Hammett constants refer to meta/para benzene substituents, not alkenes generally."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammett equation applies best to meta- and para-substituted benzenes.",
+    "source": "CHM 422 Question Bank Q49",
+    "check": false
+  },
+  {
+    "id": "CHM422-023",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Across a period from left to right, nucleophilicity generally",
+    "options": [
+      {
+        "text": "Decreases.",
+        "correct": true,
+        "why": "Across a period atoms become more electronegative and smaller, holding lone pairs more tightly and reducing nucleophilicity."
+      },
+      {
+        "text": "Increases.",
+        "correct": false,
+        "why": "Basicity may increase in some series, but nucleophilicity generally decreases across a period."
+      },
+      {
+        "text": "Stays the same.",
+        "correct": false,
+        "why": "Electronegativity and size change across the period, so nucleophilicity changes too."
+      },
+      {
+        "text": "Doubles.",
+        "correct": false,
+        "why": "Nucleophilicity does not double systematically across a period."
+      }
+    ],
+    "accept": [],
+    "pattern": "Across a period: nucleophilicity generally decreases (more electronegative, tighter lone pair).",
+    "source": "CHM 422 Question Bank Q50",
+    "check": false
+  },
+  {
+    "id": "CHM422-024",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Which is the strongest nucleophile?",
+    "options": [
+      {
+        "text": "R3C-.",
+        "correct": true,
+        "why": "The carbanion R3C- is a very strong nucleophile because carbon is electropositive relative to O/N and the negative charge is highly reactive."
+      },
+      {
+        "text": "H2O.",
+        "correct": false,
+        "why": "Water is a weak, neutral nucleophile."
+      },
+      {
+        "text": "RCOO-.",
+        "correct": false,
+        "why": "Carboxylate is a much weaker nucleophile than a carbanion."
+      },
+      {
+        "text": "OH-.",
+        "correct": false,
+        "why": "Hydroxide is a strong nucleophile but less nucleophilic than the carbanion R3C-."
+      }
+    ],
+    "accept": [],
+    "pattern": "Strongest nucleophile among these = R3C- (carbanion).",
+    "source": "CHM 422 Question Bank Q51",
+    "check": false
+  },
+  {
+    "id": "CHM422-025",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "A negatively charged nucleophile is generally _____ than its neutral conjugate acid",
+    "options": [
+      {
+        "text": "Stronger.",
+        "correct": true,
+        "why": "The conjugate base carries a negative charge and is generally a stronger nucleophile than its neutral acid."
+      },
+      {
+        "text": "Weaker.",
+        "correct": false,
+        "why": "Neutral species are generally weaker nucleophiles than the corresponding anions."
+      },
+      {
+        "text": "Equal.",
+        "correct": false,
+        "why": "Charge strongly increases electron donation, so they are not equal."
+      },
+      {
+        "text": "Less basic.",
+        "correct": false,
+        "why": "The anion is both more basic and more nucleophilic than its neutral conjugate acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Negatively charged nucleophile > neutral conjugate acid in nucleophilicity.",
+    "source": "CHM 422 Question Bank Q52",
+    "check": false
+  },
+  {
+    "id": "CHM422-026",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "In polar protic solvents, the order of halide nucleophilicity is",
+    "options": [
+      {
+        "text": "I- > Br- > Cl- > F-.",
+        "correct": true,
+        "why": "In protic solvents the larger, more polarizable halides are less strongly solvated and more nucleophilic, so I- > Br- > Cl- > F-."
+      },
+      {
+        "text": "F- > Cl- > Br- > I-.",
+        "correct": false,
+        "why": "This order is expected in polar aprotic solvents, where F- is least solvated; in protic solvents it is reversed."
+      },
+      {
+        "text": "Cl- > F- > I- > Br-.",
+        "correct": false,
+        "why": "Polarizability and solvation give I- > Br- > Cl- > F-."
+      },
+      {
+        "text": "Br- > F- > I- > Cl-.",
+        "correct": false,
+        "why": "This is not the correct order; iodide is most nucleophilic in protic solvents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Protic solvent halide nucleophilicity: I- > Br- > Cl- > F-.",
+    "source": "CHM 422 Question Bank Q53",
+    "check": false
+  },
+  {
+    "id": "CHM422-027",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "Which substrate reacts fastest by SN2?",
+    "options": [
+      {
+        "text": "Methyl halide.",
+        "correct": true,
+        "why": "SN2 is fastest at methyl halides because there is least steric hindrance at the carbon."
+      },
+      {
+        "text": "Tertiary alkyl halide.",
+        "correct": false,
+        "why": "Tertiary halides are too hindered for SN2 and prefer elimination/SN1."
+      },
+      {
+        "text": "Secondary alkyl halide.",
+        "correct": false,
+        "why": "Secondary halides are slower than methyl and primary halides in SN2."
+      },
+      {
+        "text": "Primary alkyl halide.",
+        "correct": false,
+        "why": "Primary halides react faster than secondary but slower than methyl halide."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN2 fastest substrate: methyl > primary > secondary > tertiary.",
+    "source": "CHM 422 Question Bank Q54",
+    "check": false
+  },
+  {
+    "id": "CHM422-028",
+    "topic": "nucleophilicity and solvent effects",
+    "type": "mcq",
+    "question": "Good leaving groups are generally",
+    "options": [
+      {
+        "text": "Weak bases.",
+        "correct": true,
+        "why": "Good leaving groups are weak bases (e.g. I-, Cl-, H2O) because the anion left behind is stable."
+      },
+      {
+        "text": "Strong bases.",
+        "correct": false,
+        "why": "Strong bases are poor leaving groups (e.g. OH-, RO-)."
+      },
+      {
+        "text": "Strong nucleophiles.",
+        "correct": false,
+        "why": "Nucleophilicity and leaving-group ability are distinct; good leaving groups are weak bases."
+      },
+      {
+        "text": "Insoluble.",
+        "correct": false,
+        "why": "Solubility is irrelevant to leaving-group ability."
+      }
+    ],
+    "accept": [],
+    "pattern": "Good leaving group = weak base.",
+    "source": "CHM 422 Question Bank Q55",
+    "check": false
+  },
+  {
+    "id": "CHM422-029",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "The rate law of an SN1 reaction is",
+    "options": [
+      {
+        "text": "Rate = k[substrate].",
+        "correct": true,
+        "why": "SN1 is unimolecular: the rate-determining step is substrate ionisation, so rate depends only on substrate concentration."
+      },
+      {
+        "text": "Rate = k[substrate][nucleophile].",
+        "correct": false,
+        "why": "That is the second-order SN2 rate law."
+      },
+      {
+        "text": "Rate = k[nucleophile].",
+        "correct": false,
+        "why": "SN1 does not depend on nucleophile concentration in the rate law."
+      },
+      {
+        "text": "Rate = k.",
+        "correct": false,
+        "why": "The reaction is first order in substrate, not zero order."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN1 rate law: Rate = k[substrate].",
+    "source": "CHM 422 Question Bank Q56",
+    "check": false
+  },
+  {
+    "id": "CHM422-030",
+    "topic": "substitution mechanisms and stereochemistry",
+    "type": "mcq",
+    "question": "The intermediate in an SN1 reaction is a",
+    "options": [
+      {
+        "text": "Carbocation.",
+        "correct": true,
+        "why": "The leaving group departs first to form a carbocation intermediate, which is then attacked by the nucleophile."
+      },
+      {
+        "text": "Carbanion.",
+        "correct": false,
+        "why": "SN1 proceeds through a positively charged carbon, not a carbanion."
+      },
+      {
+        "text": "Free radical.",
+        "correct": false,
+        "why": "SN1 is a heterolytic ionic process and does not form radicals."
+      },
+      {
+        "text": "Carbene.",
+        "correct": false,
+        "why": "Carbenes are neutral divalent carbon species, not the SN1 intermediate."
+      }
+    ],
+    "accept": [],
+    "pattern": "SN1 intermediate = carbocation.",
+    "source": "CHM 422 Question Bank Q57",
+    "check": false
+  },
+  {
+    "id": "CHM422-031",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "A Hammett plot is a graph of",
+    "options": [
+      {
+        "text": "log(k/k0) against sigma.",
+        "correct": true,
+        "why": "A Hammett plot puts log(k/k0) (or log(K/K0)) on the vertical axis and substituent constant sigma on the horizontal axis."
+      },
+      {
+        "text": "sigma against time.",
+        "correct": false,
+        "why": "Sigma is a substituent constant and does not represent time."
+      },
+      {
+        "text": "k against pH.",
+        "correct": false,
+        "why": "A Hammett plot uses sigma, not pH."
+      },
+      {
+        "text": "rho against temperature.",
+        "correct": false,
+        "why": "Rho is the slope, not an axis plotted against temperature."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammett plot: log(k/k0) vs sigma (slope = rho).",
+    "source": "CHM 422 Question Bank Q58",
+    "check": false
+  },
+  {
+    "id": "CHM422-032",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "Hammett defined sigma using the ionization of substituted benzoic acids in",
+    "options": [
+      {
+        "text": "Water at 25 degrees C.",
+        "correct": true,
+        "why": "The reference reaction is the aqueous ionisation of substituted benzoic acids at 25 degrees C, with sigma(H) = 0."
+      },
+      {
+        "text": "Ethanol.",
+        "correct": false,
+        "why": "The standard sigma scale is defined in water at 25 degrees C, not ethanol."
+      },
+      {
+        "text": "Benzene.",
+        "correct": false,
+        "why": "Benzoic acid ionization is measured in water, not benzene."
+      },
+      {
+        "text": "Ether.",
+        "correct": false,
+        "why": "Ether is not the reference solvent for sigma constants."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammett sigma reference: benzoic acid ionization in water at 25 degrees C.",
+    "source": "CHM 422 Question Bank Q59",
+    "check": false
+  },
+  {
+    "id": "CHM422-033",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "A negative rho value means the reaction is",
+    "options": [
+      {
+        "text": "Accelerated by electron donating groups.",
+        "correct": true,
+        "why": "rho < 0 indicates positive charge develops at the reaction centre, so electron-donating groups accelerate the reaction."
+      },
+      {
+        "text": "Accelerated by electron withdrawing groups.",
+        "correct": false,
+        "why": "That corresponds to a positive rho value."
+      },
+      {
+        "text": "Unaffected by substituents.",
+        "correct": false,
+        "why": "A large negative rho means the reaction is strongly affected by substituents."
+      },
+      {
+        "text": "Not affected by solvent.",
+        "correct": false,
+        "why": "The sign of rho concerns substituent effects, not solvent effects."
+      }
+    ],
+    "accept": [],
+    "pattern": "rho < 0: positive charge develops; EDG accelerate.",
+    "source": "CHM 422 Question Bank Q60",
+    "check": false
+  },
+  {
+    "id": "CHM422-034",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "The Diels-Alder reaction is classified as a",
+    "options": [
+      {
+        "text": "[4+2] cycloaddition.",
+        "correct": true,
+        "why": "Diels-Alder is a concerted [4+2] cycloaddition between a 4-pi diene and a 2-pi dienophile."
+      },
+      {
+        "text": "[2+2] cycloaddition.",
+        "correct": false,
+        "why": "That is a different cycloaddition, e.g. ketene addition or photochemical alkene dimerisation."
+      },
+      {
+        "text": "[3,3] sigmatropic shift.",
+        "correct": false,
+        "why": "That describes Cope and Claisen rearrangements, not Diels-Alder."
+      },
+      {
+        "text": "6-pi electrocyclization.",
+        "correct": false,
+        "why": "Electrocyclization closes a single conjugated chain; Diels-Alder joins two separate components."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diels-Alder = [4+2] cycloaddition.",
+    "source": "CHM 422 Question Bank Q61",
+    "check": false
+  },
+  {
+    "id": "CHM422-035",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "In a Diels-Alder reaction, the diene must adopt the _____ conformation",
+    "options": [
+      {
+        "text": "s-cis.",
+        "correct": true,
+        "why": "The diene must be in the s-cis conformation so that the terminal p orbitals can overlap with the dienophile in the cyclic transition state."
+      },
+      {
+        "text": "s-trans.",
+        "correct": false,
+        "why": "The s-trans diene has terminal lobes too far apart for the concerted [4+2] cycloaddition."
+      },
+      {
+        "text": "Chair.",
+        "correct": false,
+        "why": "A chair conformation is not the required diene geometry for Diels-Alder."
+      },
+      {
+        "text": "Eclipsed alkane.",
+        "correct": false,
+        "why": "Alkane conformation terminology does not describe the diene geometry."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diels-Alder requires the diene in the s-cis conformation.",
+    "source": "CHM 422 Question Bank Q62",
+    "check": false
+  },
+  {
+    "id": "CHM422-036",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "FMO theory focuses on the interaction between the",
+    "options": [
+      {
+        "text": "HOMO and LUMO.",
+        "correct": true,
+        "why": "Frontier molecular orbital theory explains reactivity through the interaction of the highest occupied and lowest unoccupied molecular orbitals."
+      },
+      {
+        "text": "Core 1s orbitals.",
+        "correct": false,
+        "why": "Core orbitals are not involved in frontier orbital interactions of conjugated systems."
+      },
+      {
+        "text": "Nuclear spins.",
+        "correct": false,
+        "why": "Nuclear spins are relevant to NMR, not FMO theory."
+      },
+      {
+        "text": "Vibrational levels.",
+        "correct": false,
+        "why": "Vibrational levels describe molecular motion, not frontier orbital interactions."
+      }
+    ],
+    "accept": [],
+    "pattern": "FMO theory: HOMO-LUMO interaction.",
+    "source": "CHM 422 Question Bank Q68",
+    "check": false
+  },
+  {
+    "id": "CHM422-037",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "Thermal ring closure of (2E,4E)-hexa-2,4-diene gives",
+    "options": [
+      {
+        "text": "trans-3,4-dimethylcyclobutene.",
+        "correct": true,
+        "why": "A 4-pi-electron thermal closure is conrotatory, giving trans-3,4-dimethylcyclobutene from (2E,4E)-hexadiene."
+      },
+      {
+        "text": "cis-3,4-dimethylcyclobutene.",
+        "correct": false,
+        "why": "The cis product arises from disrotatory closure, which is the photochemical pathway."
+      },
+      {
+        "text": "1,2-dimethylcyclobutene.",
+        "correct": false,
+        "why": "The methyl groups are on C-3 and C-4 of the cyclobutene product, not C-1 and C-2."
+      },
+      {
+        "text": "Cyclohexene.",
+        "correct": false,
+        "why": "Cyclohexene would be a six-membered ring, not the four-membered cyclobutene product."
+      }
+    ],
+    "accept": [],
+    "pattern": "4-pi thermal closure = conrotatory -> trans-3,4-dimethylcyclobutene.",
+    "source": "CHM 422 Question Bank Q75",
+    "check": false
+  },
+  {
+    "id": "CHM422-038",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "Photochemical ring closure of (2E,4E)-hexa-2,4-diene gives",
+    "options": [
+      {
+        "text": "cis-3,4-dimethylcyclobutene.",
+        "correct": true,
+        "why": "A 4-pi-electron photochemical closure is disrotatory, giving cis-3,4-dimethylcyclobutene."
+      },
+      {
+        "text": "trans-3,4-dimethylcyclobutene.",
+        "correct": false,
+        "why": "The trans product is the thermal (conrotatory) product."
+      },
+      {
+        "text": "1,3-dimethylcyclobutene.",
+        "correct": false,
+        "why": "The methyl groups are on adjacent saturated carbons C-3 and C-4, not C-1 and C-3."
+      },
+      {
+        "text": "Benzene.",
+        "correct": false,
+        "why": "Photochemical electrocyclization of hexadiene gives a cyclobutene, not benzene."
+      }
+    ],
+    "accept": [],
+    "pattern": "4-pi photochemical closure = disrotatory -> cis-3,4-dimethylcyclobutene.",
+    "source": "CHM 422 Question Bank Q76",
+    "check": false
+  },
+  {
+    "id": "CHM422-039",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "In a sigmatropic rearrangement, a sigma bond",
+    "options": [
+      {
+        "text": "Migrates across a pi system.",
+        "correct": true,
+        "why": "A sigmatropic rearrangement shifts a sigma bond to a new position across a conjugated pi system."
+      },
+      {
+        "text": "Is added to two molecules.",
+        "correct": false,
+        "why": "That describes addition/cycloaddition, not sigmatropic shift."
+      },
+      {
+        "text": "Is converted into an ionic bond.",
+        "correct": false,
+        "why": "Sigmatropic rearrangements are concerted and do not form ionic bonds."
+      },
+      {
+        "text": "Disappears with no new bond.",
+        "correct": false,
+        "why": "A new sigma bond is formed at the new position in a sigmatropic rearrangement."
+      }
+    ],
+    "accept": [],
+    "pattern": "Sigmatropic rearrangement: sigma bond migrates across a pi system.",
+    "source": "CHM 422 Question Bank Q77",
+    "check": false
+  },
+  {
+    "id": "CHM422-040",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "The Claisen rearrangement of allyl vinyl ether gives a",
+    "options": [
+      {
+        "text": "gamma,delta-Unsaturated carbonyl compound.",
+        "correct": true,
+        "why": "The [3,3]-sigmatropic Claisen rearrangement of allyl vinyl ether gives a gamma,delta-unsaturated carbonyl compound."
+      },
+      {
+        "text": "Carboxylic acid.",
+        "correct": false,
+        "why": "Claisen rearrangement does not oxidise the ether to a carboxylic acid."
+      },
+      {
+        "text": "Cyclobutene.",
+        "correct": false,
+        "why": "Cyclobutene would be a ring product, whereas Claisen gives an open-chain unsaturated carbonyl."
+      },
+      {
+        "text": "Diol.",
+        "correct": false,
+        "why": "The Claisen product is a carbonyl compound, not a diol."
+      }
+    ],
+    "accept": [],
+    "pattern": "Claisen rearrangement: allyl vinyl ether -> gamma,delta-unsaturated carbonyl.",
+    "source": "CHM 422 Question Bank Q78",
+    "check": false
+  },
+  {
+    "id": "CHM422-041",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "The Claisen and Cope rearrangements are both",
+    "options": [
+      {
+        "text": "[3,3] sigmatropic shifts.",
+        "correct": true,
+        "why": "Both are concerted [3,3]-sigmatropic rearrangements."
+      },
+      {
+        "text": "[1,3] sigmatropic shifts.",
+        "correct": false,
+        "why": "They are [3,3] shifts, not [1,3] shifts."
+      },
+      {
+        "text": "[4+2] cycloadditions.",
+        "correct": false,
+        "why": "Cycloadditions join two components into a ring; these are intramolecular shifts."
+      },
+      {
+        "text": "Electrocyclic reactions.",
+        "correct": false,
+        "why": "Electrocyclic reactions form/break a sigma bond at the ends of a conjugated chain; these are sigmatropic shifts."
+      }
+    ],
+    "accept": [],
+    "pattern": "Claisen and Cope = [3,3] sigmatropic rearrangements.",
+    "source": "CHM 422 Question Bank Q79",
+    "check": false
+  },
+  {
+    "id": "CHM422-042",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "A thermal [1,5] hydrogen shift occurs",
+    "options": [
+      {
+        "text": "Suprafacially.",
+        "correct": true,
+        "why": "A thermal [1,5] H shift is suprafacial, with the hydrogen migrating on the same face of the pi system."
+      },
+      {
+        "text": "Antarafacially only.",
+        "correct": false,
+        "why": "Antarafacial [1,5] H shifts are not the thermally allowed pathway."
+      },
+      {
+        "text": "Through a free proton.",
+        "correct": false,
+        "why": "The shift is concerted and does not release a free proton."
+      },
+      {
+        "text": "Through a carbanion only.",
+        "correct": false,
+        "why": "A [1,5] sigmatropic shift does not require a carbanion intermediate."
+      }
+    ],
+    "accept": [],
+    "pattern": "Thermal [1,5] H shift = suprafacial.",
+    "source": "CHM 422 Question Bank Q81",
+    "check": false
+  },
+  {
+    "id": "CHM422-043",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "Pericyclic reactions usually show",
+    "options": [
+      {
+        "text": "Little dependence on solvent polarity.",
+        "correct": true,
+        "why": "Because pericyclic reactions are concerted and do not form ionic intermediates, solvent polarity has little effect on their rate."
+      },
+      {
+        "text": "Very large solvent effects.",
+        "correct": false,
+        "why": "Large solvent effects are typical of reactions that generate charged intermediates."
+      },
+      {
+        "text": "A need for strong acid.",
+        "correct": false,
+        "why": "Pericyclic reactions generally do not require strong acid catalysis."
+      },
+      {
+        "text": "Free carbocation intermediates.",
+        "correct": false,
+        "why": "Pericyclic reactions are concerted and avoid ionic/radical intermediates."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pericyclic reactions show little solvent polarity dependence.",
+    "source": "CHM 422 Question Bank Q82",
+    "check": false
+  },
+  {
+    "id": "CHM422-044",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "Pericyclic reactions are typically",
+    "options": [
+      {
+        "text": "Highly stereospecific.",
+        "correct": true,
+        "why": "Orbital symmetry conservation makes pericyclic reactions highly stereospecific."
+      },
+      {
+        "text": "Non-stereospecific.",
+        "correct": false,
+        "why": "Orbital symmetry constraints give specific stereochemical outcomes."
+      },
+      {
+        "text": "Always racemising.",
+        "correct": false,
+        "why": "Pericyclic reactions need not racemise; they are stereospecific."
+      },
+      {
+        "text": "Independent of orbital phase.",
+        "correct": false,
+        "why": "Orbital phase matching is the basis of pericyclic stereospecificity."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pericyclic reactions are highly stereospecific (orbital symmetry).",
+    "source": "CHM 422 Question Bank Q83",
+    "check": false
+  },
+  {
+    "id": "CHM422-045",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "A symmetry-allowed reaction is one in which the interacting orbital lobes",
+    "options": [
+      {
+        "text": "Overlap in matching phase.",
+        "correct": true,
+        "why": "Symmetry-allowed reactions have orbital lobes overlap with the same phase (constructive overlap)."
+      },
+      {
+        "text": "Overlap in opposite phase.",
+        "correct": false,
+        "why": "Opposite-phase overlap is symmetry-forbidden/antibonding."
+      },
+      {
+        "text": "Never overlap.",
+        "correct": false,
+        "why": "Reaction requires orbital overlap; no overlap means no allowed interaction."
+      },
+      {
+        "text": "Contain no electrons.",
+        "correct": false,
+        "why": "Orbital lobes can contain electrons; the empty/filled character matters for matching."
+      }
+    ],
+    "accept": [],
+    "pattern": "Symmetry-allowed: orbital lobes overlap in matching phase.",
+    "source": "CHM 422 Question Bank Q84",
+    "check": false
+  },
+  {
+    "id": "CHM422-046",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "The Hammond postulate says the transition state of an exothermic step resembles the",
+    "options": [
+      {
+        "text": "Reactants.",
+        "correct": true,
+        "why": "For an exothermic step the transition state is early and resembles the reactants."
+      },
+      {
+        "text": "Products.",
+        "correct": false,
+        "why": "The transition state resembles products for an endothermic step, not an exothermic one."
+      },
+      {
+        "text": "Solvent.",
+        "correct": false,
+        "why": "The Hammond postulate compares the TS to reactants or products, not the solvent."
+      },
+      {
+        "text": "Catalyst.",
+        "correct": false,
+        "why": "The postulate does not say the TS resembles the catalyst."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammond: exothermic step -> early TS resembling reactants.",
+    "source": "CHM 422 Question Bank Q85",
+    "check": false
+  },
+  {
+    "id": "CHM422-047",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "According to Hammond's postulate, the transition state for forming a carbocation resembles the",
+    "options": [
+      {
+        "text": "Carbocation.",
+        "correct": true,
+        "why": "Carbocation formation is endothermic, so its late transition state resembles the carbocation product."
+      },
+      {
+        "text": "Starting alkyl halide exactly.",
+        "correct": false,
+        "why": "An endothermic step has a late TS closer to the carbocation than to the starting halide."
+      },
+      {
+        "text": "Final alcohol.",
+        "correct": false,
+        "why": "The carbocation forms before nucleophile attack; the TS is not alcohol-like."
+      },
+      {
+        "text": "Leaving solvent.",
+        "correct": false,
+        "why": "The TS resembles the carbocation intermediate, not the solvent."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammond: endothermic carbocation formation -> late TS resembling carbocation.",
+    "source": "CHM 422 Question Bank Q86",
+    "check": false
+  },
+  {
+    "id": "CHM422-048",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "A primary kinetic isotope effect indicates that the bond to hydrogen is",
+    "options": [
+      {
+        "text": "Broken in the rate determining step.",
+        "correct": true,
+        "why": "A primary KIE (kH/kD of about 2-7) shows that C-H(D) bond cleavage occurs in the rate-determining step."
+      },
+      {
+        "text": "Never broken.",
+        "correct": false,
+        "why": "If the bond were never broken, no primary KIE would be observed."
+      },
+      {
+        "text": "Broken only after the slow step.",
+        "correct": false,
+        "why": "Bond cleavage after the RDS would not produce a primary KIE."
+      },
+      {
+        "text": "Unaffected by the reaction.",
+        "correct": false,
+        "why": "The KIE is direct evidence that the bond is involved in the rate-determining step."
+      }
+    ],
+    "accept": [],
+    "pattern": "Primary KIE -> C-H bond broken in the rate-determining step.",
+    "source": "CHM 422 Question Bank Q87",
+    "check": false
+  },
+  {
+    "id": "CHM422-049",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "A kinetic isotope effect is studied commonly by replacing hydrogen with",
+    "options": [
+      {
+        "text": "Deuterium.",
+        "correct": true,
+        "why": "Deuterium (D or 2H) is the standard isotope used in kinetic isotope effect studies."
+      },
+      {
+        "text": "Helium.",
+        "correct": false,
+        "why": "Helium is not a hydrogen isotope and does not replace H in organic bonds."
+      },
+      {
+        "text": "Lithium.",
+        "correct": false,
+        "why": "Lithium is a metal, not a hydrogen isotope."
+      },
+      {
+        "text": "Chlorine.",
+        "correct": false,
+        "why": "Chlorine is not substituted for hydrogen to study a KIE."
+      }
+    ],
+    "accept": [],
+    "pattern": "KIE studies replace H with deuterium (D).",
+    "source": "CHM 422 Question Bank Q88",
+    "check": false
+  },
+  {
+    "id": "CHM422-050",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "The entropy of activation for a Diels-Alder reaction is typically",
+    "options": [
+      {
+        "text": "Large and negative.",
+        "correct": true,
+        "why": "A Diels-Alder reaction combines two molecules into one ordered transition state, so Delta S double-dagger is large and negative."
+      },
+      {
+        "text": "Large and positive.",
+        "correct": false,
+        "why": "Positive Delta S double-dagger indicates a dissociative TS, unlike the associative Diels-Alder reaction."
+      },
+      {
+        "text": "Exactly zero.",
+        "correct": false,
+        "why": "Bimolecular association produces a significant negative activation entropy, not zero."
+      },
+      {
+        "text": "Undefined.",
+        "correct": false,
+        "why": "Delta S double-dagger is a defined activation parameter."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diels-Alder (associative) -> Delta S double-dagger large and negative.",
+    "source": "CHM 422 Question Bank Q89",
+    "check": false
+  },
+  {
+    "id": "CHM422-051",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "A reaction has a large negative rho value. The transition state most likely has",
+    "options": [
+      {
+        "text": "Developing positive charge.",
+        "correct": true,
+        "why": "rho < 0 means electron-donating groups accelerate the reaction, indicating developing positive charge in the transition state."
+      },
+      {
+        "text": "Developing negative charge.",
+        "correct": false,
+        "why": "That corresponds to a positive rho value."
+      },
+      {
+        "text": "No charge change.",
+        "correct": false,
+        "why": "A large negative rho indicates significant charge development, not zero."
+      },
+      {
+        "text": "Only radicals.",
+        "correct": false,
+        "why": "Radical reactions usually have rho near zero, not a large negative value."
+      }
+    ],
+    "accept": [],
+    "pattern": "Large negative rho -> developing positive charge at the reaction centre.",
+    "source": "CHM 422 Question Bank Q90",
+    "check": false
+  },
+  {
+    "id": "CHM422-052",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "The substituent constant of hydrogen in the Hammett equation is",
+    "options": [
+      {
+        "text": "0.",
+        "correct": true,
+        "why": "By definition sigma(H) = 0 because hydrogen is the reference substituent."
+      },
+      {
+        "text": "1.",
+        "correct": false,
+        "why": "sigma(H) is defined as zero, not one."
+      },
+      {
+        "text": "-1.",
+        "correct": false,
+        "why": "sigma(H) is zero by definition."
+      },
+      {
+        "text": "10.",
+        "correct": false,
+        "why": "sigma(H) is zero, not 10."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hammett reference: sigma(H) = 0.",
+    "source": "CHM 422 Question Bank Q91",
+    "check": false
+  },
+  {
+    "id": "CHM422-053",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "The rho value for the ionisation of benzoic acid in water at 25 degrees C is",
+    "options": [
+      {
+        "text": "1.00.",
+        "correct": true,
+        "why": "The reference reaction (benzoic acid ionisation in water at 25 degrees C) defines rho = 1.00 by convention."
+      },
+      {
+        "text": "0.",
+        "correct": false,
+        "why": "The benzoic acid ionisation reference has rho = 1.00, not 0."
+      },
+      {
+        "text": "-1.00.",
+        "correct": false,
+        "why": "The reference rho is positive 1.00."
+      },
+      {
+        "text": "5.00.",
+        "correct": false,
+        "why": "Rho for the reference benzoic acid ionisation is 1.00."
+      }
+    ],
+    "accept": [],
+    "pattern": "Reference Hammett reaction: benzoic acid ionisation, rho = +1.00.",
+    "source": "CHM 422 Question Bank Q92",
+    "check": false
+  },
+  {
+    "id": "CHM422-054",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "Which substituent has a negative sigma_para value?",
+    "options": [
+      {
+        "text": "-OCH3.",
+        "correct": true,
+        "why": "Methoxy is electron-donating by resonance and has a negative sigma_para value."
+      },
+      {
+        "text": "-NO2.",
+        "correct": false,
+        "why": "Nitro is strongly electron-withdrawing and has a positive sigma_para value."
+      },
+      {
+        "text": "-CN.",
+        "correct": false,
+        "why": "Cyano is electron-withdrawing and has a positive sigma_para value."
+      },
+      {
+        "text": "-CF3.",
+        "correct": false,
+        "why": "Trifluoromethyl is strongly electron-withdrawing and has a positive sigma_para value."
+      }
+    ],
+    "accept": [],
+    "pattern": "EDG substituents (e.g. -OCH3) have negative sigma_para.",
+    "source": "CHM 422 Question Bank Q93",
+    "check": false
+  },
+  {
+    "id": "CHM422-055",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "The most electron-withdrawing of these para substituents is",
+    "options": [
+      {
+        "text": "-NO2.",
+        "correct": true,
+        "why": "Nitro is strongly electron-withdrawing by both induction and resonance, making it the most electron-withdrawing of these."
+      },
+      {
+        "text": "-CH3.",
+        "correct": false,
+        "why": "Methyl is weakly electron-donating, not withdrawing."
+      },
+      {
+        "text": "-OCH3.",
+        "correct": false,
+        "why": "Methoxy is electron-donating by resonance."
+      },
+      {
+        "text": "-NH2.",
+        "correct": false,
+        "why": "Amino is strongly electron-donating by resonance."
+      }
+    ],
+    "accept": [],
+    "pattern": "Most electron-withdrawing para substituent: -NO2.",
+    "source": "CHM 422 Question Bank Q94",
+    "check": false
+  },
+  {
+    "id": "CHM422-056",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "The sigma+ constants are used when a reaction develops",
+    "options": [
+      {
+        "text": "Positive charge conjugated with the substituent.",
+        "correct": true,
+        "why": "sigma+ constants apply when a positive charge (e.g. benzylic carbocation) is delocalised into the substituent."
+      },
+      {
+        "text": "Negative charge on a distant solvent.",
+        "correct": false,
+        "why": "That is not the basis for sigma+ constants."
+      },
+      {
+        "text": "No charge at all.",
+        "correct": false,
+        "why": "If no charge develops, ordinary sigma constants suffice and rho is near zero."
+      },
+      {
+        "text": "A radical on the catalyst.",
+        "correct": false,
+        "why": "sigma+ constants are defined for positive charge development conjugated with substituents."
+      }
+    ],
+    "accept": [],
+    "pattern": "sigma+: reaction develops positive charge conjugated with the substituent.",
+    "source": "CHM 422 Question Bank Q95",
+    "check": false
+  },
+  {
+    "id": "CHM422-057",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "A catalyst speeds up a reaction by",
+    "options": [
+      {
+        "text": "Providing a pathway of lower activation energy.",
+        "correct": true,
+        "why": "A catalyst offers an alternative mechanism with lower activation energy, speeding up both forward and reverse rates without changing equilibrium."
+      },
+      {
+        "text": "Increasing Delta G of reaction.",
+        "correct": false,
+        "why": "A catalyst does not change the overall thermodynamics (Delta G) of the reaction."
+      },
+      {
+        "text": "Changing the equilibrium position.",
+        "correct": false,
+        "why": "A catalyst does not shift the equilibrium position; it speeds attainment of equilibrium."
+      },
+      {
+        "text": "Making the products less stable.",
+        "correct": false,
+        "why": "A catalyst does not destabilise products; it lowers the activation barrier."
+      }
+    ],
+    "accept": [],
+    "pattern": "Catalyst lowers activation energy via an alternative pathway.",
+    "source": "CHM 422 Question Bank Q96",
+    "check": false
+  },
+  {
+    "id": "CHM422-058",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "Kinetic control gives the product that",
+    "options": [
+      {
+        "text": "Forms fastest.",
+        "correct": true,
+        "why": "Under kinetic control the fastest-forming product (lowest activation energy) predominates."
+      },
+      {
+        "text": "Is always most stable.",
+        "correct": false,
+        "why": "The most stable product dominates under thermodynamic control, not kinetic control."
+      },
+      {
+        "text": "Forms only at equilibrium.",
+        "correct": false,
+        "why": "Equilibrium product distribution is thermodynamic, not kinetic control."
+      },
+      {
+        "text": "Has the highest activation energy.",
+        "correct": false,
+        "why": "The kinetically favoured product has the lowest activation energy, forming fastest."
+      }
+    ],
+    "accept": [],
+    "pattern": "Kinetic control = fastest-formed product (lowest Ea).",
+    "source": "CHM 422 Question Bank Q97",
+    "check": false
+  },
+  {
+    "id": "CHM422-059",
+    "topic": "reaction profiles and kinetics",
+    "type": "mcq",
+    "question": "Thermodynamic control gives the product that is",
+    "options": [
+      {
+        "text": "Most stable.",
+        "correct": true,
+        "why": "Under thermodynamic control the most stable product (lowest free energy) predominates at equilibrium."
+      },
+      {
+        "text": "Formed fastest in every case.",
+        "correct": false,
+        "why": "The fastest-formed product is the kinetic product, not necessarily the thermodynamic one."
+      },
+      {
+        "text": "Least stable.",
+        "correct": false,
+        "why": "Thermodynamic control favours the most stable product."
+      },
+      {
+        "text": "A transition state.",
+        "correct": false,
+        "why": "Products are stable species, not transition states."
+      }
+    ],
+    "accept": [],
+    "pattern": "Thermodynamic control = most stable product.",
+    "source": "CHM 422 Question Bank Q98",
+    "check": false
+  },
+  {
+    "id": "CHM422-060",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "A crossover experiment helps to show whether a rearrangement is",
+    "options": [
+      {
+        "text": "Intramolecular or intermolecular.",
+        "correct": true,
+        "why": "Mixing two substrates and testing for crossed products distinguishes an intramolecular rearrangement from an intermolecular one."
+      },
+      {
+        "text": "Acidic or basic.",
+        "correct": false,
+        "why": "Acid/base character is tested by pH indicators or acid/base conditions, not crossover experiments."
+      },
+      {
+        "text": "Endothermic or exothermic.",
+        "correct": false,
+        "why": "Reaction enthalpy is measured calorimetrically or from temperature effects."
+      },
+      {
+        "text": "Polar or coloured.",
+        "correct": false,
+        "why": "Polarity/colour are not determined by crossover experiments."
+      }
+    ],
+    "accept": [],
+    "pattern": "Crossover experiment distinguishes intramolecular vs intermolecular rearrangement.",
+    "source": "CHM 422 Question Bank Q99",
+    "check": false
+  },
+  {
+    "id": "CHM422-061",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "The number of steps in a concerted pericyclic reaction is",
+    "options": [
+      {
+        "text": "One.",
+        "correct": true,
+        "why": "A concerted reaction occurs in a single step through one cyclic transition state."
+      },
+      {
+        "text": "Two.",
+        "correct": false,
+        "why": "Two or more steps would mean a stepwise mechanism with intermediates."
+      },
+      {
+        "text": "Three.",
+        "correct": false,
+        "why": "Pericyclic reactions are single-step concerted processes."
+      },
+      {
+        "text": "Four.",
+        "correct": false,
+        "why": "Concerted pericyclic reactions have one elementary step, not four."
+      }
+    ],
+    "accept": [],
+    "pattern": "Concerted pericyclic reaction = one step.",
+    "source": "CHM 422 Question Bank Q100",
+    "check": false
+  },
+  {
+    "id": "CHM422-062",
     "topic": "reaction profiles and kinetics",
     "type": "mcq",
     "question": "What is the defining characteristic of a concerted chemical reaction?",
@@ -32,7 +1984,7 @@
     "check": false
   },
   {
-    "id": "CHM422-002",
+    "id": "CHM422-063",
     "topic": "reaction profiles and kinetics",
     "type": "mcq",
     "question": "How does the potential energy profile diagram of a stepwise reaction (such as an SN1 reaction) differ from that of a concerted reaction?",
@@ -64,7 +2016,7 @@
     "check": false
   },
   {
-    "id": "CHM422-003",
+    "id": "CHM422-064",
     "topic": "reaction profiles and kinetics",
     "type": "mcq",
     "question": "According to Transition State Theory (Eyring equation), what controls the rate of an elementary chemical reaction?",
@@ -96,7 +2048,7 @@
     "check": false
   },
   {
-    "id": "CHM422-004",
+    "id": "CHM422-065",
     "topic": "reaction profiles and kinetics",
     "type": "mcq",
     "question": "In Transition State Theory, what is the mathematical expression for the rate constant k in terms of activation enthalpy and entropy?",
@@ -128,39 +2080,7 @@
     "check": false
   },
   {
-    "id": "CHM422-005",
-    "topic": "reaction profiles and kinetics",
-    "type": "mcq",
-    "question": "A large, negative entropy of activation (Delta S double-dagger < 0) for an organic reaction typically indicates that the transition state:",
-    "options": [
-      {
-        "text": "Is highly ordered and associative, involving two or more molecules coming together (e.g. SN2 or cycloaddition)",
-        "correct": true,
-        "why": "Bringing two independent molecules together into one compact transition state causes significant loss of translational and rotational degrees of freedom, producing a negative Delta S#."
-      },
-      {
-        "text": "Involves unimolecular bond cleavage with increased disorder (e.g. SN1)",
-        "correct": false,
-        "why": "Dissociative transition states typically feature positive or near-zero activation entropy."
-      },
-      {
-        "text": "Is completely independent of solvent polarity",
-        "correct": false,
-        "why": "Solvent reorganization also contributes significantly to Delta S#."
-      },
-      {
-        "text": "Has zero enthalpy of activation",
-        "correct": false,
-        "why": "Entropy and enthalpy are separate thermodynamic parameters."
-      }
-    ],
-    "accept": [],
-    "pattern": "Negative Delta S# = associative, highly ordered transition state (SN2); positive Delta S# = dissociative (SN1).",
-    "source": "CHM 422 Exam 2024/2025 Q1(b)",
-    "check": true
-  },
-  {
-    "id": "CHM422-006",
+    "id": "CHM422-066",
     "topic": "reaction profiles and kinetics",
     "type": "mcq",
     "question": "Which of the following is recognized as a 'non-classical' kinetic phenomenon in physical organic chemistry?",
@@ -192,54 +2112,7 @@
     "check": false
   },
   {
-    "id": "CHM422-007",
-    "topic": "reaction profiles and kinetics",
-    "type": "mcq",
-    "question": "When a primary kinetic isotope effect (kH / kD) with a value between 2 and 7 is observed, what mechanistic conclusion can be drawn?",
-    "options": [
-      {
-        "text": "A bond to hydrogen (or deuterium) is being broken in the rate-determining step",
-        "correct": true,
-        "why": "Because the C-H bond has a higher zero-point vibrational energy than C-D, breaking a C-H bond in the rate-limiting step has a lower activation energy, giving a primary KIE of ~2-7 at 25 °C."
-      },
-      {
-        "text": "Hydrogen is completely uninvolved in any step of the mechanism",
-        "correct": false,
-        "why": "If no C-H bond is broken or perturbed, kH / kD equals approximately 1.0."
-      },
-      {
-        "text": "The reaction is instantaneous and diffusion-controlled",
-        "correct": false,
-        "why": "KIE values of 2-7 reflect significant chemical activation barriers for C-H/D cleavage."
-      },
-      {
-        "text": "The reaction mechanism is strictly unimolecular gas-phase decomposition",
-        "correct": false,
-        "why": "Primary KIE occurs in both bimolecular and unimolecular steps."
-      }
-    ],
-    "accept": [],
-    "pattern": "Primary KIE (kH/kD = 2 to 7) proves that the C-H bond is cleaved in the rate-determining step.",
-    "source": "CHM 422 Exam 2024/2025 Q1(c)",
-    "check": true
-  },
-  {
-    "id": "CHM422-008",
-    "topic": "reaction profiles and kinetics",
-    "type": "fill",
-    "question": "What term describes the kinetic phenomenon where the reaction rate levels off to a maximum constant value at high substrate concentrations?",
-    "options": [],
-    "accept": [
-      "saturation kinetics",
-      "saturation"
-    ],
-    "why": "Saturation kinetics occurs when all catalyst or enzyme binding sites are fully occupied, causing the rate to become independent of substrate concentration.",
-    "pattern": "Rate leveling off at high concentration = saturation kinetics.",
-    "source": "CHM 422 Exam 2024/2025 Q1(c)",
-    "check": false
-  },
-  {
-    "id": "CHM422-009",
+    "id": "CHM422-067",
     "topic": "nucleophilicity and solvent effects",
     "type": "mcq",
     "question": "Which option orders the species from least to most nucleophilic in a protic solvent, as in the departmental exam key?",
@@ -271,39 +2144,7 @@
     "check": false
   },
   {
-    "id": "CHM422-010",
-    "topic": "nucleophilicity and solvent effects",
-    "type": "mcq",
-    "question": "Why are hydroxide (OH-) and alkoxide (RO-) ions poor leaving groups in nucleophilic substitution reactions?",
-    "options": [
-      {
-        "text": "They are strong bases and therefore thermodynamically unstable as unprotonated leaving anions",
-        "correct": true,
-        "why": "Leaving group ability is inversely proportional to basicity: weaker bases (conjugate bases of strong acids like I-, Br-, Cl-) are good leaving groups, whereas strong bases (OH-, RO-) depart with great difficulty."
-      },
-      {
-        "text": "They are too small to fit through the solvent molecules",
-        "correct": false,
-        "why": "Ionic radius does not prevent displacement; thermodynamic stability of the leaving anion is key."
-      },
-      {
-        "text": "They are insoluble in water",
-        "correct": false,
-        "why": "Hydroxide and alkoxides are soluble in polar protic solvents."
-      },
-      {
-        "text": "They carry a positive charge",
-        "correct": false,
-        "why": "They are negatively charged anions."
-      }
-    ],
-    "accept": [],
-    "pattern": "Good leaving groups are weak bases; OH- and RO- are strong bases, so they are poor leaving groups.",
-    "source": "CHM 422 Exam 2024/2025 Q2(b)",
-    "check": false
-  },
-  {
-    "id": "CHM422-011",
+    "id": "CHM422-068",
     "topic": "nucleophilicity and solvent effects",
     "type": "mcq",
     "question": "How can the poor leaving group -OH in an alcohol (R-OH) be converted into an excellent leaving group under acidic conditions?",
@@ -335,167 +2176,7 @@
     "check": false
   },
   {
-    "id": "CHM422-012",
-    "topic": "nucleophilicity and solvent effects",
-    "type": "mcq",
-    "question": "Which of the following lists consists entirely of polar aprotic solvents?",
-    "options": [
-      {
-        "text": "Dimethyl sulfoxide (DMSO), N,N-dimethylformamide (DMF), acetone, and acetonitrile",
-        "correct": true,
-        "why": "All have high dielectric constants (polar) but lack O-H or N-H bonds capable of hydrogen bonding (aprotic)."
-      },
-      {
-        "text": "Water, methanol, ethanol, and acetic acid",
-        "correct": false,
-        "why": "These are polar protic solvents possessing acidic O-H protons."
-      },
-      {
-        "text": "Hexane, benzene, toluene, and carbon tetrachloride",
-        "correct": false,
-        "why": "These are non-polar aprotic solvents."
-      },
-      {
-        "text": "Liquid ammonia, water, and formic acid",
-        "correct": false,
-        "why": "These are protic solvents capable of hydrogen bonding."
-      }
-    ],
-    "accept": [],
-    "pattern": "Polar aprotic solvents: DMSO, DMF, acetone, acetonitrile (no O-H or N-H).",
-    "source": "CHM 422 Exam 2024/2025 Q2(c)",
-    "check": false
-  },
-  {
-    "id": "CHM422-013",
-    "topic": "nucleophilicity and solvent effects",
-    "type": "mcq",
-    "question": "Why do bimolecular nucleophilic substitution (SN2) reactions proceed dramatically faster in polar aprotic solvents compared to polar protic solvents?",
-    "options": [
-      {
-        "text": "Polar aprotic solvents solvate cations effectively but cannot hydrogen-bond to nucleophilic anions, leaving the anions 'naked', unshielded, and highly reactive",
-        "correct": true,
-        "why": "In protic solvents, hydrogen bonds form a tight solvent cage around anions, blunting their nucleophilicity; aprotic solvents leave anions unencumbered for rapid backside attack."
-      },
-      {
-        "text": "Polar aprotic solvents lower the boiling point of the reaction",
-        "correct": false,
-        "why": "Boiling point does not dictate the bimolecular activation free energy."
-      },
-      {
-        "text": "Polar aprotic solvents decompose the alkyl halide into a free radical",
-        "correct": false,
-        "why": "SN2 is an ionic nucleophilic substitution, not a radical process."
-      },
-      {
-        "text": "Polar aprotic solvents convert the mechanism into SN1",
-        "correct": false,
-        "why": "Protic solvents favor carbocation ionization (SN1), whereas aprotic solvents accelerate SN2."
-      }
-    ],
-    "accept": [],
-    "pattern": "Polar aprotic solvents do not hydrogen-bond with anions, leaving them 'naked' and accelerating SN2.",
-    "source": "CHM 422 Exam 2024/2025 Q2(c)",
-    "check": true
-  },
-  {
-    "id": "CHM422-014",
-    "topic": "nucleophilicity and solvent effects",
-    "type": "mcq",
-    "question": "What is meant by the 'polarizability' of a nucleophile?",
-    "options": [
-      {
-        "text": "The ease with which the electron cloud of the nucleophile is distorted by an approaching electric field or electrophilic center",
-        "correct": true,
-        "why": "Larger atoms with diffuse valence shells deform easily, initiating covalent bonding with the electrophile at longer internuclear distances."
-      },
-      {
-        "text": "The permanent dipole moment of the nucleophile divided by its mass",
-        "correct": false,
-        "why": "Polarizability is induced dipole per unit electric field, not permanent dipole."
-      },
-      {
-        "text": "The speed at which the nucleophile rotates in solution",
-        "correct": false,
-        "why": "Rotational velocity is not polarizability."
-      },
-      {
-        "text": "The solubility of the nucleophile in liquid nitrogen",
-        "correct": false,
-        "why": "Solubility is a physical phase property."
-      }
-    ],
-    "accept": [],
-    "pattern": "Polarizability = ease of distortion of the nucleophile's electron cloud.",
-    "source": "CHM 422 Exam 2024/2025 Q3(b)",
-    "check": false
-  },
-  {
-    "id": "CHM422-015",
-    "topic": "nucleophilicity and solvent effects",
-    "type": "mcq",
-    "question": "Which of the following correctly arranges the halide ions in order of INCREASING polarizability?",
-    "options": [
-      {
-        "text": "F- < Cl- < Br- < I-",
-        "correct": true,
-        "why": "Iodide has the largest atomic radius and the most diffuse valence electron cloud, making it the most easily distorted; fluoride is the smallest and least polarizable."
-      },
-      {
-        "text": "I- < Br- < Cl- < F-",
-        "correct": false,
-        "why": "This is the reverse order (decreasing polarizability)."
-      },
-      {
-        "text": "Cl- < F- < Br- < I-",
-        "correct": false,
-        "why": "Fluoride is less polarizable than chloride."
-      },
-      {
-        "text": "F- < I- < Cl- < Br-",
-        "correct": false,
-        "why": "Halide polarizability increases monotonically down Group 17."
-      }
-    ],
-    "accept": [],
-    "pattern": "Polarizability increases with atomic radius down the group: F- < Cl- < Br- < I-.",
-    "source": "CHM 422 Exam 2024/2025 Q3(c)",
-    "check": false
-  },
-  {
-    "id": "CHM422-016",
-    "topic": "substitution mechanisms and stereochemistry",
-    "type": "mcq",
-    "question": "What is the stereochemical outcome of an SN2 reaction at a chiral sp3 carbon center?",
-    "options": [
-      {
-        "text": "100% inversion of stereochemical configuration (Walden inversion)",
-        "correct": true,
-        "why": "The nucleophile attacks directly from the backside (at 180° to the leaving group), flipping the tetrahedral umbrella geometry."
-      },
-      {
-        "text": "Complete retention of configuration",
-        "correct": false,
-        "why": "Retention requires double inversion or an SNi mechanism."
-      },
-      {
-        "text": "Complete racemization (50% retention and 50% inversion)",
-        "correct": false,
-        "why": "Racemization occurs via a planar carbocation in SN1, not concerted SN2."
-      },
-      {
-        "text": "Loss of optical activity through ring cleavage",
-        "correct": false,
-        "why": "SN2 does not cleave carbon chains into achiral fragments."
-      }
-    ],
-    "accept": [],
-    "pattern": "SN2 mechanism produces 100% Walden inversion (backside attack at 180°).",
-    "source": "CHM 422 Exam 2024/2025 Q3(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-017",
+    "id": "CHM422-069",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
     "question": "What is the kinetic rate law for an SN2 nucleophilic substitution reaction?",
@@ -527,39 +2208,7 @@
     "check": false
   },
   {
-    "id": "CHM422-018",
-    "topic": "substitution mechanisms and stereochemistry",
-    "type": "mcq",
-    "question": "What is the stereochemical outcome typically observed in an SN1 reaction occurring at an optically active stereocenter?",
-    "options": [
-      {
-        "text": "Racemization, often accompanied by a slight excess of net inversion due to intimate ion-pair shielding by the departing leaving group",
-        "correct": true,
-        "why": "The intermediate carbocation is planar (sp2), allowing attack from both faces; shielding of the front face by the departing anion often results in partial excess inversion."
-      },
-      {
-        "text": "Strict 100% retention of configuration with no racemization",
-        "correct": false,
-        "why": "Planar carbocations have no intrinsic face preference."
-      },
-      {
-        "text": "Strict 100% inversion with zero retention",
-        "correct": false,
-        "why": "100% inversion is the hallmark of SN2, not SN1."
-      },
-      {
-        "text": "Elimination exclusively with no substitution products",
-        "correct": false,
-        "why": "Substitution occurs alongside elimination."
-      }
-    ],
-    "accept": [],
-    "pattern": "SN1 stereochemistry: planar carbocation intermediate yields racemization (often with slight net inversion).",
-    "source": "CHM 422 Tutorial Q9",
-    "check": true
-  },
-  {
-    "id": "CHM422-019",
+    "id": "CHM422-070",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
     "question": "When a chiral alcohol reacts with SOCl2 in a non-polar ether solvent, what SNi mechanism occurs and what stereochemical result does it produce?",
@@ -591,7 +2240,7 @@
     "check": true
   },
   {
-    "id": "CHM422-020",
+    "id": "CHM422-071",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
     "question": "Why are vinyl halides (CH2=CH-X) and aryl halides (Ar-X) very unreactive in both SN1 and SN2 reactions?",
@@ -623,7 +2272,7 @@
     "check": true
   },
   {
-    "id": "CHM422-021",
+    "id": "CHM422-072",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
     "question": "Why do allyl halides (CH2=CH-CH2-X) and benzyl halides (C6H5-CH2-X) react rapidly under both SN1 and SN2 conditions?",
@@ -655,680 +2304,7 @@
     "check": true
   },
   {
-    "id": "CHM422-022",
-    "topic": "substitution mechanisms and stereochemistry",
-    "type": "fill",
-    "question": "What is the historical name given to the complete inversion of configuration that occurs during an SN2 reaction?",
-    "options": [],
-    "accept": [
-      "Walden inversion",
-      "Walden"
-    ],
-    "why": "Paul Walden discovered this phenomenon in 1896, and it is universally termed the Walden inversion.",
-    "pattern": "SN2 stereochemical inversion is the Walden inversion.",
-    "source": "CHM 422 Exam 2024/2025 Q3(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-023",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "What is the Hammett equation, which establishes a linear free energy relationship (LFER) for meta- and para-substituted benzene derivatives?",
-    "options": [
-      {
-        "text": "log(K_X / K_H) = rho * sigma_X  (or log(k_X / k_H) = rho * sigma_X)",
-        "correct": true,
-        "why": "The Hammett equation correlates equilibrium constants (K) or rate constants (k) with the substituent constant (sigma) and reaction constant (rho)."
-      },
-      {
-        "text": "k = A * exp(-Ea / RT)",
-        "correct": false,
-        "why": "This is the Arrhenius equation."
-      },
-      {
-        "text": "Delta G = Delta H - T * Delta S",
-        "correct": false,
-        "why": "This is the Gibbs free energy definition."
-      },
-      {
-        "text": "pH = pKa + log([A-] / [HA])",
-        "correct": false,
-        "why": "This is the Henderson-Hasselbalch equation."
-      }
-    ],
-    "accept": [],
-    "pattern": "Hammett equation: log(K_X / K_H) = rho * sigma_X.",
-    "source": "CHM 422 Exam 2024/2025 Q4(b)",
-    "check": false
-  },
-  {
-    "id": "CHM422-024",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "How is the Hammett substituent constant (sigma_X) fundamentally defined?",
-    "options": [
-      {
-        "text": "sigma_X = log(K_X / K_H) = pKa(H) - pKa(X) for the aqueous ionization of substituted benzoic acids at 25 °C",
-        "correct": true,
-        "why": "Benzoic acid ionization is the reference standard, where rho is defined as exactly 1.00; thus sigma measures the electron-donating or withdrawing capability of substituent X relative to H."
-      },
-      {
-        "text": "sigma_X is the molecular weight of substituent X divided by 100",
-        "correct": false,
-        "why": "Sigma reflects electronic effects, not atomic mass."
-      },
-      {
-        "text": "sigma_X is the dipole moment of pure substituent X in gas phase",
-        "correct": false,
-        "why": "Sigma is derived from ionization equilibrium constants."
-      },
-      {
-        "text": "sigma_X is the rate of nitration of substituent X",
-        "correct": false,
-        "why": "It is defined using benzoic acid ionization."
-      }
-    ],
-    "accept": [],
-    "pattern": "Substituent constant definition: sigma_X = log(K_X / K_H) for benzoic acid ionization in water at 25 °C.",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-025",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "What does the sign of the Hammett substituent constant (sigma) tell us about a substituent's electronic property?",
-    "options": [
-      {
-        "text": "Positive sigma (sigma > 0) indicates an electron-withdrawing group (EWG); negative sigma (sigma < 0) indicates an electron-donating group (EDG)",
-        "correct": true,
-        "why": "EWGs (like -NO2, -CN) increase benzoic acid acidity (K_X > K_H, so log > 0); EDGs (like -OCH3, -CH3) decrease acidity (K_X < K_H, so log < 0)."
-      },
-      {
-        "text": "Positive sigma indicates an electron-donating group",
-        "correct": false,
-        "why": "Electron donors decrease ionization, giving negative sigma."
-      },
-      {
-        "text": "All substituents have positive sigma values",
-        "correct": false,
-        "why": "Electron-donating groups have negative sigma values."
-      },
-      {
-        "text": "Sigma is zero for all meta substituents",
-        "correct": false,
-        "why": "Meta substituents have non-zero inductive sigma_m values."
-      }
-    ],
-    "accept": [],
-    "pattern": "sigma > 0: electron-withdrawing (EWG); sigma < 0: electron-donating (EDG); sigma = 0 for H.",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-026",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "What is the physical meaning of a POSITIVE Hammett reaction constant (rho > 0) for a given reaction?",
-    "options": [
-      {
-        "text": "Negative charge develops at the reaction center in the transition state (or product), so the reaction is accelerated by electron-withdrawing substituents",
-        "correct": true,
-        "why": "A positive rho indicates that the reaction center becomes more electron-rich in the transition state than in the ground state; electron-withdrawing groups stabilize this buildup of negative charge."
-      },
-      {
-        "text": "Positive charge develops at the reaction center, favored by electron-donating groups",
-        "correct": false,
-        "why": "Positive charge buildup corresponds to a negative reaction constant (rho < 0)."
-      },
-      {
-        "text": "The reaction rate is completely independent of substituent electronic effects",
-        "correct": false,
-        "why": "Independence corresponds to rho = 0."
-      },
-      {
-        "text": "The reaction must be a free-radical chain explosion",
-        "correct": false,
-        "why": "The sign of rho reflects polar charge development in the transition state."
-      }
-    ],
-    "accept": [],
-    "pattern": "rho > 0: negative charge develops in TS (accelerated by EWG); rho < 0: positive charge develops in TS (accelerated by EDG).",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-027",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "Why did Hammett select benzoic acid as the universal reference compound for defining substituent constants?",
-    "options": [
-      {
-        "text": "The benzene ring is rigid, and meta or para substituents are far from the carboxyl group, limiting direct steric interactions.",
-        "correct": true,
-        "why": "Meta and para substituents exert purely electronic (inductive and resonance) effects on the -COOH group without steric hindrance, providing reproducible and systematic electronic parameters."
-      },
-      {
-        "text": "Benzoic acid is the only organic compound soluble in pure water",
-        "correct": false,
-        "why": "Countless organic compounds dissolve in water."
-      },
-      {
-        "text": "Benzoic acid decomposes instantly at room temperature",
-        "correct": false,
-        "why": "Benzoic acid is a stable crystalline reference standard."
-      },
-      {
-        "text": "Benzoic acid has no aromatic ring",
-        "correct": false,
-        "why": "Benzoic acid is the quintessential aromatic carboxylic acid."
-      }
-    ],
-    "accept": [],
-    "pattern": "Benzoic acid reference: rigid benzene ring, meta/para positions avoid steric hindrance, purely electronic transmission.",
-    "source": "CHM 422 Exam 2024/2025 Q4(c)",
-    "check": false
-  },
-  {
-    "id": "CHM422-028",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "Why are ortho-substituted benzoic acids excluded from the standard Hammett equation?",
-    "options": [
-      {
-        "text": "Substituents in the ortho position exert strong steric hindrance, field effects, and direct proximity interactions that disrupt linear electronic free energy relationships",
-        "correct": true,
-        "why": "Ortho groups interact sterically with the reaction center, twisting the carboxyl group out of coplanarity and violating purely electronic linear free energy scaling."
-      },
-      {
-        "text": "Ortho substituents fall off the ring in water",
-        "correct": false,
-        "why": "Ortho substituents remain covalently bound."
-      },
-      {
-        "text": "Ortho-substituted benzoic acids cannot be synthesized",
-        "correct": false,
-        "why": "They are readily prepared and studied."
-      },
-      {
-        "text": "The ortho position contains no electrons",
-        "correct": false,
-        "why": "All ring positions have comparable electron densities."
-      }
-    ],
-    "accept": [],
-    "pattern": "Ortho substituents are excluded from standard Hammett plots due to steric hindrance and proximity effects.",
-    "source": "CHM 422 Exam 2024/2025 Q4(c)",
-    "check": true
-  },
-  {
-    "id": "CHM422-029",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "For rho = +2.5, how does para-nitro (sigma_p = +0.78) affect the rate compared with hydrogen (sigma = 0)?",
-    "options": [
-      {
-        "text": "It increases the rate by a factor of nearly 100 (log(k_X/k_H) = 1.95 => rate increases ~89 times)",
-        "correct": true,
-        "why": "log(k_X / k_H) = rho * sigma = 2.5 * 0.78 = 1.95. Therefore k_X / k_H = 10^1.95 = 89.1, accelerating the reaction ~89-fold."
-      },
-      {
-        "text": "It decreases the rate by a factor of 100",
-        "correct": false,
-        "why": "Since rho > 0 and sigma > 0, the rate increases."
-      },
-      {
-        "text": "It has no effect on the reaction rate",
-        "correct": false,
-        "why": "A substantial rho and sigma produce a major rate change."
-      },
-      {
-        "text": "It causes the rate constant to become negative",
-        "correct": false,
-        "why": "Rate constants are always strictly positive numbers."
-      }
-    ],
-    "accept": [],
-    "pattern": "log(k/k0) = rho * sigma = 2.5 * 0.78 = 1.95 => k/k0 = 10^1.95 = 89.1.",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": true
-  },
-  {
-    "id": "CHM422-030",
-    "topic": "hammett equation and lfer",
-    "type": "fill",
-    "question": "By definition, what is the value of the Hammett reaction constant (rho) for the aqueous ionization of benzoic acids at 25 °C?",
-    "options": [],
-    "accept": [
-      "1",
-      "1.0",
-      "1.00",
-      "+1",
-      "+1.00"
-    ],
-    "why": "Benzoic acid ionization is the defining reference reaction, arbitrarily defined to have rho = 1.00.",
-    "pattern": "Reference reaction constant: rho = 1.00 for benzoic acid ionization at 25 °C.",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-031",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "What is a 'pericyclic reaction' in physical organic chemistry?",
-    "options": [
-      {
-        "text": "A concerted reaction that proceeds via a cyclic, continuous redistribution of electrons in a closed transition state without any ionic or radical intermediates",
-        "correct": true,
-        "why": "Pericyclic reactions (electrocyclic, cycloadditions, sigmatropic shifts) are governed by orbital symmetry conservation and occur in a single step with cyclic orbital overlap."
-      },
-      {
-        "text": "A reaction catalyzed exclusively by transition metal nanoparticles",
-        "correct": false,
-        "why": "Pericyclic reactions occur thermally or photochemically without catalysts."
-      },
-      {
-        "text": "A reaction involving free carbocations in liquid sulfur dioxide",
-        "correct": false,
-        "why": "Pericyclic reactions are concerted and form no ionic intermediates."
-      },
-      {
-        "text": "A rapid acid-base neutralization producing a salt and water",
-        "correct": false,
-        "why": "This is inorganic neutralization."
-      }
-    ],
-    "accept": [],
-    "pattern": "Pericyclic reaction: concerted, cyclic transition state, no intermediates, orbital symmetry conserved.",
-    "source": "CHM 422 Exam 2024/2025 Q5(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-032",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "Which of the following is an example of a [4+2] cycloaddition pericyclic reaction?",
-    "options": [
-      {
-        "text": "Diels-Alder reaction between 1,3-butadiene and ethylene to yield cyclohexene",
-        "correct": true,
-        "why": "A conjugated diene (4 pi electrons) reacts in a concerted [4+2] cycloaddition with a dienophile (2 pi electrons) to form a six-membered ring."
-      },
-      {
-        "text": "SN2 reaction of chloromethane with hydroxide",
-        "correct": false,
-        "why": "SN2 is an aliphatic nucleophilic substitution."
-      },
-      {
-        "text": "Markovnikov addition of HBr to propene",
-        "correct": false,
-        "why": "This is an electrophilic addition via carbocation intermediate."
-      },
-      {
-        "text": "Baeyer-Villiger oxidation of a ketone",
-        "correct": false,
-        "why": "This is a peroxyacid oxidation rearrangement."
-      }
-    ],
-    "accept": [],
-    "pattern": "Diels-Alder reaction is the classic [4+2] cycloaddition pericyclic reaction.",
-    "source": "CHM 422 Exam 2024/2025 Q5(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-033",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "In ground-state 1,3,5-hexatriene (6 pi electrons; orbitals psi1 to psi6), which orbital is the HOMO?",
-    "options": [
-      {
-        "text": "psi3",
-        "correct": true,
-        "why": "Six pi electrons pair up in the lowest three bonding orbitals: two in psi1, two in psi2, and two in psi3. Therefore psi3 is the HOMO."
-      },
-      {
-        "text": "psi1",
-        "correct": false,
-        "why": "psi1 is the lowest energy orbital."
-      },
-      {
-        "text": "psi2",
-        "correct": false,
-        "why": "psi2 is the second lowest orbital."
-      },
-      {
-        "text": "psi4",
-        "correct": false,
-        "why": "psi4 is the Lowest Unoccupied Molecular Orbital (LUMO) in the ground state."
-      }
-    ],
-    "accept": [],
-    "pattern": "1,3,5-hexatriene has 6 pi electrons: filling psi1(2e), psi2(2e), psi3(2e) -> HOMO is psi3.",
-    "source": "CHM 422 Exam 2024/2025 Q5(b)",
-    "check": false
-  },
-  {
-    "id": "CHM422-034",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "For a 6-pi-electron system, which rotation occurs during electrocyclic ring closure with heat, and which with light?",
-    "options": [
-      {
-        "text": "Thermal is DISROTATORY; Photochemical is CONROTATORY",
-        "correct": true,
-        "why": "For (4n+2) pi-electron systems (n=1, 6 pi-electrons), thermal ring closure proceeds via disrotatory motion (HOMO psi3 has symmetric terminal lobes); photochemical excitation populates psi4 (antisymmetric), switching the allowed mode to conrotatory."
-      },
-      {
-        "text": "Thermal is conrotatory; Photochemical is disrotatory",
-        "correct": false,
-        "why": "This applies to 4n pi-electron systems (like cyclobutene/butadiene), not 6 pi systems."
-      },
-      {
-        "text": "Both thermal and photochemical are strictly conrotatory",
-        "correct": false,
-        "why": "Orbital symmetry reverses between ground and excited states."
-      },
-      {
-        "text": "Both thermal and photochemical are non-stereospecific",
-        "correct": false,
-        "why": "Pericyclic reactions are strictly stereospecific."
-      }
-    ],
-    "accept": [],
-    "pattern": "Woodward-Hoffmann for 6 pi systems: Thermal = DISROTATORY; Photochemical = CONROTATORY.",
-    "source": "CHM 422 Exam 2024/2025 Q5(c)",
-    "check": false
-  },
-  {
-    "id": "CHM422-035",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "What is the fundamental distinction between homolytic and heterolytic bond fission?",
-    "options": [
-      {
-        "text": "Homolytic fission splits the bond electrons evenly, forming two radicals. Heterolytic fission gives both electrons to one atom, forming a cation and an anion.",
-        "correct": true,
-        "why": "Homolysis: A-B -> A· + B· (radicals, symmetrical cleavage). Heterolysis: A-B -> A+ + :B- (ions, unsymmetrical cleavage)."
-      },
-      {
-        "text": "Homolytic fission produces only stable noble gases",
-        "correct": false,
-        "why": "Homolysis produces reactive free radicals with unpaired electrons."
-      },
-      {
-        "text": "Heterolytic fission requires UV light while homolytic fission requires aqueous acid",
-        "correct": false,
-        "why": "UV light typically induces homolytic cleavage, while polar solvents favor heterolytic cleavage."
-      },
-      {
-        "text": "They are completely identical processes",
-        "correct": false,
-        "why": "They produce radically different electronic products (radicals vs ions)."
-      }
-    ],
-    "accept": [],
-    "pattern": "Homolytic fission = symmetrical split into radicals; Heterolytic fission = unsymmetrical split into ions.",
-    "source": "CHM 422 Exam 2025/2026 Q3(c)",
-    "check": true
-  },
-  {
-    "id": "CHM422-036",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "What are the three fundamental stages of a free-radical chain reaction in sequential order?",
-    "options": [
-      {
-        "text": "Initiation -> Propagation -> Termination",
-        "correct": true,
-        "why": "1. Initiation generates free radicals from non-radicals; 2. Propagation consumes radicals while generating new ones, driving the reaction forward; 3. Termination destroys radicals by coupling them together."
-      },
-      {
-        "text": "Propagation -> Initiation -> Termination",
-        "correct": false,
-        "why": "Radicals must be initiated before propagation can occur."
-      },
-      {
-        "text": "Termination -> Propagation -> Initiation",
-        "correct": false,
-        "why": "Termination is the final stage that halts the chain."
-      },
-      {
-        "text": "Oxidation -> Reduction -> Substitution",
-        "correct": false,
-        "why": "These are chemical reaction types, not radical chain stages."
-      }
-    ],
-    "accept": [],
-    "pattern": "Radical chain stages: Initiation -> Propagation -> Termination.",
-    "source": "CHM 422 Exam 2025/2026 Q5(a)",
-    "check": true
-  },
-  {
-    "id": "CHM422-037",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "In the photochemical chlorination of butane in the presence of UV light (Cl2 + C4H10 -> C4H9Cl + HCl), what is the initiation step?",
-    "options": [
-      {
-        "text": "Homolytic cleavage of the chlorine molecule by a photon of UV light: Cl2 + hnu -> 2 Cl·",
-        "correct": true,
-        "why": "The Cl-Cl bond absorbs UV light and cleaves homolytically to yield two chlorine radicals."
-      },
-      {
-        "text": "Heterolytic ionization of butane to butyl cation and hydride",
-        "correct": false,
-        "why": "Butane does not spontaneously ionize into ions under UV light."
-      },
-      {
-        "text": "Coupling of two butyl radicals to form octane",
-        "correct": false,
-        "why": "Radical coupling is a termination step, not initiation."
-      },
-      {
-        "text": "Reaction of chlorine radical with butane to form butyl radical and HCl",
-        "correct": false,
-        "why": "This is the first propagation step."
-      }
-    ],
-    "accept": [],
-    "pattern": "Chlorination initiation: Cl2 + hnu -> 2 Cl· (homolysis).",
-    "source": "CHM 422 Exam 2025/2026 Q5(b)",
-    "check": true
-  },
-  {
-    "id": "CHM422-038",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "Which of the following represents a valid termination step in the photochemical free-radical chlorination of butane?",
-    "options": [
-      {
-        "text": "Combination of two radicals to form a stable non-radical molecule, such as 2 Cl· -> Cl2 or CH3CH2CH2CH2· + Cl· -> CH3CH2CH2CH2Cl",
-        "correct": true,
-        "why": "Termination steps consume two radical intermediates without generating any new radicals, halting the chain cycle."
-      },
-      {
-        "text": "Reaction of Cl· with butane to form butyl radical and HCl",
-        "correct": false,
-        "why": "This generates another radical (butyl radical), so it is a propagation step."
-      },
-      {
-        "text": "Photolysis of Cl2 into two chlorine radicals",
-        "correct": false,
-        "why": "This creates radicals, so it is an initiation step."
-      },
-      {
-        "text": "Evaporation of the solvent",
-        "correct": false,
-        "why": "Evaporation is a physical process, not a chemical elementary step."
-      }
-    ],
-    "accept": [],
-    "pattern": "Termination step: Radical + Radical -> Neutral non-radical molecule.",
-    "source": "CHM 422 Exam 2025/2026 Q5(b)",
-    "check": true
-  },
-  {
-    "id": "CHM422-039",
-    "topic": "pericyclic and radical reactions",
-    "type": "fill",
-    "question": "What is the name of the concerted [4+2] cycloaddition reaction between a conjugated diene and a dienophile?",
-    "options": [],
-    "accept": [
-      "Diels-Alder",
-      "Diels Alder",
-      "Diels-Alder reaction"
-    ],
-    "why": "Otto Diels and Kurt Alder won the 1950 Nobel Prize for discovering this premier pericyclic reaction.",
-    "pattern": "[4+2] cycloaddition of diene + dienophile = Diels-Alder reaction.",
-    "source": "CHM 422 Exam 2024/2025 Q5(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-040",
-    "topic": "pericyclic and radical reactions",
-    "type": "fill",
-    "question": "In the photochemical initiation of alkane halogenation, what type of bond cleavage occurs in the halogen molecule: homolytic or heterolytic?",
-    "options": [],
-    "accept": [
-      "homolytic",
-      "homolytic cleavage",
-      "homolysis"
-    ],
-    "why": "Absorption of UV light causes homolytic fission of the halogen-halogen bond, producing two neutral halogen radicals.",
-    "pattern": "Photochemical halogen cleavage is homolytic.",
-    "source": "CHM 422 Exam 2025/2026 Q5(b)",
-    "check": true
-  },
-  {
-    "id": "CHM422-041",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "Calculate Kx for para-nitrobenzoic acid using K0 = 0.010, rho = +1.00, and sigma_p = +0.78.",
-    "options": [
-      {
-        "text": "0.0603",
-        "correct": true,
-        "why": "log(K_X / K0) = rho * sigma = 1.00 * 0.78 = 0.78 => K_X / 0.010 = 10^0.78 = 6.026 => K_X = 0.010 * 6.026 = 0.06026."
-      },
-      {
-        "text": "0.0017",
-        "correct": false,
-        "why": "This erroneously divides by 10^0.78."
-      },
-      {
-        "text": "0.7800",
-        "correct": false,
-        "why": "This confuses sigma with equilibrium constant."
-      },
-      {
-        "text": "0.0178",
-        "correct": false,
-        "why": "This mistakenly adds sigma to K0."
-      }
-    ],
-    "accept": [],
-    "pattern": "K_X = K0 * 10^(rho * sigma) = 0.010 * 10^0.78 = 0.0603.",
-    "source": "CHM 422 Tutorial Q19",
-    "check": true
-  },
-  {
-    "id": "CHM422-042",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "Calculate Kx for para-methoxybenzoic acid using K0 = 0.010, rho = +1.00, and sigma_p = -0.27.",
-    "options": [
-      {
-        "text": "0.00537",
-        "correct": true,
-        "why": "log(K_X / 0.010) = 1.00 * (-0.27) = -0.27 => K_X = 0.010 * 10^-0.27 = 0.010 * 0.5370 = 0.00537."
-      },
-      {
-        "text": "0.0186",
-        "correct": false,
-        "why": "Calculation error."
-      },
-      {
-        "text": "0.0270",
-        "correct": false,
-        "why": "Calculation error."
-      },
-      {
-        "text": "0.0001",
-        "correct": false,
-        "why": "Underestimate."
-      }
-    ],
-    "accept": [],
-    "pattern": "K_X = 0.010 * 10^-0.27 = 0.00537.",
-    "source": "CHM 422 Tutorial Q19",
-    "check": true
-  },
-  {
-    "id": "CHM422-043",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "What does a negative Hammett reaction constant (rho < 0) indicate about a reaction mechanism?",
-    "options": [
-      {
-        "text": "Positive charge develops at the reaction center in the transition state, so the reaction is accelerated by electron-donating groups",
-        "correct": true,
-        "why": "When the reaction center becomes more positively charged (e.g. carbocation formation in SN1 solvolysis), electron-donating groups stabilize the carbocationic transition state, yielding a negative rho."
-      },
-      {
-        "text": "Negative charge develops at the reaction center in the transition state",
-        "correct": false,
-        "why": "Negative charge development gives a positive rho."
-      },
-      {
-        "text": "The reaction does not proceed at all",
-        "correct": false,
-        "why": "A negative rho simply indicates sensitivity to electron donation."
-      },
-      {
-        "text": "The reaction is catalyzed by light",
-        "correct": false,
-        "why": "The sign of rho reflects transition state charge distribution."
-      }
-    ],
-    "accept": [],
-    "pattern": "rho < 0 = positive charge builds up in transition state (accelerated by electron-donating groups).",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-044",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "A Hammett reaction constant close to zero (rho ≈ 0) indicates that:",
-    "options": [
-      {
-        "text": "There is little to no buildup of positive or negative charge at the reaction center in the transition state (e.g. in free-radical or concerted homolytic steps)",
-        "correct": true,
-        "why": "When the transition state has minimal charge separation compared to the ground state, substituents exert negligible influence, giving rho near zero."
-      },
-      {
-        "text": "The reaction is extremely sensitive to ionic solvents",
-        "correct": false,
-        "why": "Ionic sensitivity produces large rho values."
-      },
-      {
-        "text": "All substituents double the rate of the reaction",
-        "correct": false,
-        "why": "rho ≈ 0 means substituents have virtually no effect on rate."
-      },
-      {
-        "text": "The reaction is completely endothermic",
-        "correct": false,
-        "why": "Thermodynamic enthalpy is unrelated to rho."
-      }
-    ],
-    "accept": [],
-    "pattern": "rho ≈ 0 indicates negligible charge development at the reaction center in the transition state.",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": true
-  },
-  {
-    "id": "CHM422-045",
+    "id": "CHM422-073",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
     "question": "Why do carbocation rearrangements (such as 1,2-hydride and 1,2-alkyl shifts) readily take place during SN1 reactions, but NOT during SN2 reactions?",
@@ -1360,7 +2336,7 @@
     "check": true
   },
   {
-    "id": "CHM422-046",
+    "id": "CHM422-074",
     "topic": "substitution mechanisms and stereochemistry",
     "type": "mcq",
     "question": "What happens to the rate of an SN1 reaction when the concentration of the nucleophile is doubled while keeping substrate concentration constant?",
@@ -1392,71 +2368,487 @@
     "check": true
   },
   {
-    "id": "CHM422-047",
-    "topic": "substitution mechanisms and stereochemistry",
+    "id": "CHM422-075",
+    "topic": "hammett equation and lfer",
     "type": "mcq",
-    "question": "In Friedel-Crafts alkylation, R+ forms quickly from R-Cl and AlCl3, then reacts slowly with benzene. If the first step is a fast pre-equilibrium, what rate law follows?",
+    "question": "How is the Hammett substituent constant (sigma_X) fundamentally defined?",
     "options": [
       {
-        "text": "Rate = k * [R+] * [C6H6] = k' * [R-Cl] * [AlCl3] * [C6H6]",
+        "text": "sigma_X = log(K_X / K_H) = pKa(H) - pKa(X) for the aqueous ionization of substituted benzoic acids at 25 °C",
         "correct": true,
-        "why": "The slow rate-determining step is Step II (attack of carbocation R+ on benzene); substituting [R+] from the pre-equilibrium of Step I gives Rate = k' * [R-Cl] * [AlCl3] * [C6H6]."
+        "why": "Benzoic acid ionization is the reference standard, where rho is defined as exactly 1.00; thus sigma measures the electron-donating or withdrawing capability of substituent X relative to H."
       },
       {
-        "text": "Rate = k * [R-Cl]^2",
+        "text": "sigma_X is the molecular weight of substituent X divided by 100",
         "correct": false,
-        "why": "Benzene is involved in the slow step."
+        "why": "Sigma reflects electronic effects, not atomic mass."
       },
       {
-        "text": "Rate = k * [AlCl3]",
+        "text": "sigma_X is the dipole moment of pure substituent X in gas phase",
         "correct": false,
-        "why": "Rate depends on both reactants and catalyst."
+        "why": "Sigma is derived from ionization equilibrium constants."
       },
       {
-        "text": "Rate = k * [C6H5R] * [HCl]",
+        "text": "sigma_X is the rate of nitration of substituent X",
         "correct": false,
-        "why": "Products do not appear in the forward rate law."
+        "why": "It is defined using benzoic acid ionization."
       }
     ],
     "accept": [],
-    "pattern": "Rate law corresponds to the slow elementary step: attack of R+ on benzene.",
-    "source": "CHM 422 Assignment Q2",
-    "check": true
+    "pattern": "Substituent constant definition: sigma_X = log(K_X / K_H) for benzoic acid ionization in water at 25 °C.",
+    "source": "CHM 422 Exam 2024/2025 Q4(a)",
+    "check": false
   },
   {
-    "id": "CHM422-048",
-    "topic": "substitution mechanisms and stereochemistry",
+    "id": "CHM422-076",
+    "topic": "hammett equation and lfer",
     "type": "mcq",
-    "question": "What are the reactive intermediates in the three-step mechanism of Friedel-Crafts alkylation of benzene?",
+    "question": "What does the sign of the Hammett substituent constant (sigma) tell us about a substituent's electronic property?",
     "options": [
       {
-        "text": "Carbocation (R+), tetrachloroaluminate anion (AlCl4-), and the arenium ion (Wheland intermediate, C6H5(R)H+)",
+        "text": "Positive sigma (sigma > 0) indicates an electron-withdrawing group (EWG); negative sigma (sigma < 0) indicates an electron-donating group (EDG)",
         "correct": true,
-        "why": "Intermediates are species formed in one step and consumed in a subsequent step: R+, AlCl4-, and C6H5(R)H+ are the three intermediates."
+        "why": "EWGs (like -NO2, -CN) increase benzoic acid acidity (K_X > K_H, so log > 0); EDGs (like -OCH3, -CH3) decrease acidity (K_X < K_H, so log < 0)."
       },
       {
-        "text": "Benzene and alkyl chloride",
+        "text": "Positive sigma indicates an electron-donating group",
         "correct": false,
-        "why": "These are starting reactants."
+        "why": "Electron donors decrease ionization, giving negative sigma."
       },
       {
-        "text": "Alkylbenzene and hydrochloric acid",
+        "text": "All substituents have positive sigma values",
         "correct": false,
-        "why": "These are final products."
+        "why": "Electron-donating groups have negative sigma values."
       },
       {
-        "text": "Aluminium metal and chlorine gas",
+        "text": "Sigma is zero for all meta substituents",
         "correct": false,
-        "why": "No elemental metal or chlorine gas is formed."
+        "why": "Meta substituents have non-zero inductive sigma_m values."
       }
     ],
     "accept": [],
-    "pattern": "Friedel-Crafts intermediates: R+ (carbocation), AlCl4-, and the arenium/Wheland cation.",
-    "source": "CHM 422 Assignment Q2",
+    "pattern": "sigma > 0: electron-withdrawing (EWG); sigma < 0: electron-donating (EDG); sigma = 0 for H.",
+    "source": "CHM 422 Exam 2024/2025 Q4(a)",
+    "check": false
+  },
+  {
+    "id": "CHM422-077",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "What is the physical meaning of a POSITIVE Hammett reaction constant (rho > 0) for a given reaction?",
+    "options": [
+      {
+        "text": "Negative charge develops at the reaction center in the transition state (or product), so the reaction is accelerated by electron-withdrawing substituents",
+        "correct": true,
+        "why": "A positive rho indicates that the reaction center becomes more electron-rich in the transition state than in the ground state; electron-withdrawing groups stabilize this buildup of negative charge."
+      },
+      {
+        "text": "Positive charge develops at the reaction center, favored by electron-donating groups",
+        "correct": false,
+        "why": "Positive charge buildup corresponds to a negative reaction constant (rho < 0)."
+      },
+      {
+        "text": "The reaction rate is completely independent of substituent electronic effects",
+        "correct": false,
+        "why": "Independence corresponds to rho = 0."
+      },
+      {
+        "text": "The reaction must be a free-radical chain explosion",
+        "correct": false,
+        "why": "The sign of rho reflects polar charge development in the transition state."
+      }
+    ],
+    "accept": [],
+    "pattern": "rho > 0: negative charge develops in TS (accelerated by EWG); rho < 0: positive charge develops in TS (accelerated by EDG).",
+    "source": "CHM 422 Exam 2024/2025 Q4(a)",
+    "check": false
+  },
+  {
+    "id": "CHM422-078",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "Why did Hammett select benzoic acid as the universal reference compound for defining substituent constants?",
+    "options": [
+      {
+        "text": "The benzene ring is rigid, and meta or para substituents are far from the carboxyl group, limiting direct steric interactions.",
+        "correct": true,
+        "why": "Meta and para substituents exert purely electronic (inductive and resonance) effects on the -COOH group without steric hindrance, providing reproducible and systematic electronic parameters."
+      },
+      {
+        "text": "Benzoic acid is the only organic compound soluble in pure water",
+        "correct": false,
+        "why": "Countless organic compounds dissolve in water."
+      },
+      {
+        "text": "Benzoic acid decomposes instantly at room temperature",
+        "correct": false,
+        "why": "Benzoic acid is a stable crystalline reference standard."
+      },
+      {
+        "text": "Benzoic acid has no aromatic ring",
+        "correct": false,
+        "why": "Benzoic acid is the quintessential aromatic carboxylic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Benzoic acid reference: rigid benzene ring, meta/para positions avoid steric hindrance, purely electronic transmission.",
+    "source": "CHM 422 Exam 2024/2025 Q4(c)",
+    "check": false
+  },
+  {
+    "id": "CHM422-079",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "Why are ortho-substituted benzoic acids excluded from the standard Hammett equation?",
+    "options": [
+      {
+        "text": "Substituents in the ortho position exert strong steric hindrance, field effects, and direct proximity interactions that disrupt linear electronic free energy relationships",
+        "correct": true,
+        "why": "Ortho groups interact sterically with the reaction center, twisting the carboxyl group out of coplanarity and violating purely electronic linear free energy scaling."
+      },
+      {
+        "text": "Ortho substituents fall off the ring in water",
+        "correct": false,
+        "why": "Ortho substituents remain covalently bound."
+      },
+      {
+        "text": "Ortho-substituted benzoic acids cannot be synthesized",
+        "correct": false,
+        "why": "They are readily prepared and studied."
+      },
+      {
+        "text": "The ortho position contains no electrons",
+        "correct": false,
+        "why": "All ring positions have comparable electron densities."
+      }
+    ],
+    "accept": [],
+    "pattern": "Ortho substituents are excluded from standard Hammett plots due to steric hindrance and proximity effects.",
+    "source": "CHM 422 Exam 2024/2025 Q4(c)",
     "check": true
   },
   {
-    "id": "CHM422-049",
+    "id": "CHM422-080",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "For rho = +2.5, how does para-nitro (sigma_p = +0.78) affect the rate compared with hydrogen (sigma = 0)?",
+    "options": [
+      {
+        "text": "It increases the rate by a factor of nearly 100 (log(k_X/k_H) = 1.95 => rate increases ~89 times)",
+        "correct": true,
+        "why": "log(k_X / k_H) = rho * sigma = 2.5 * 0.78 = 1.95. Therefore k_X / k_H = 10^1.95 = 89.1, accelerating the reaction ~89-fold."
+      },
+      {
+        "text": "It decreases the rate by a factor of 100",
+        "correct": false,
+        "why": "Since rho > 0 and sigma > 0, the rate increases."
+      },
+      {
+        "text": "It has no effect on the reaction rate",
+        "correct": false,
+        "why": "A substantial rho and sigma produce a major rate change."
+      },
+      {
+        "text": "It causes the rate constant to become negative",
+        "correct": false,
+        "why": "Rate constants are always strictly positive numbers."
+      }
+    ],
+    "accept": [],
+    "pattern": "log(k/k0) = rho * sigma = 2.5 * 0.78 = 1.95 => k/k0 = 10^1.95 = 89.1.",
+    "source": "CHM 422 Exam 2024/2025 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM422-081",
+    "topic": "hammett equation and lfer",
+    "type": "mcq",
+    "question": "A Hammett reaction constant close to zero (rho ≈ 0) indicates that:",
+    "options": [
+      {
+        "text": "There is little to no buildup of positive or negative charge at the reaction center in the transition state (e.g. in free-radical or concerted homolytic steps)",
+        "correct": true,
+        "why": "When the transition state has minimal charge separation compared to the ground state, substituents exert negligible influence, giving rho near zero."
+      },
+      {
+        "text": "The reaction is extremely sensitive to ionic solvents",
+        "correct": false,
+        "why": "Ionic sensitivity produces large rho values."
+      },
+      {
+        "text": "All substituents double the rate of the reaction",
+        "correct": false,
+        "why": "rho ≈ 0 means substituents have virtually no effect on rate."
+      },
+      {
+        "text": "The reaction is completely endothermic",
+        "correct": false,
+        "why": "Thermodynamic enthalpy is unrelated to rho."
+      }
+    ],
+    "accept": [],
+    "pattern": "rho ≈ 0 indicates negligible charge development at the reaction center in the transition state.",
+    "source": "CHM 422 Exam 2024/2025 Q4(a)",
+    "check": true
+  },
+  {
+    "id": "CHM422-082",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "What is a 'pericyclic reaction' in physical organic chemistry?",
+    "options": [
+      {
+        "text": "A concerted reaction that proceeds via a cyclic, continuous redistribution of electrons in a closed transition state without any ionic or radical intermediates",
+        "correct": true,
+        "why": "Pericyclic reactions (electrocyclic, cycloadditions, sigmatropic shifts) are governed by orbital symmetry conservation and occur in a single step with cyclic orbital overlap."
+      },
+      {
+        "text": "A reaction catalyzed exclusively by transition metal nanoparticles",
+        "correct": false,
+        "why": "Pericyclic reactions occur thermally or photochemically without catalysts."
+      },
+      {
+        "text": "A reaction involving free carbocations in liquid sulfur dioxide",
+        "correct": false,
+        "why": "Pericyclic reactions are concerted and form no ionic intermediates."
+      },
+      {
+        "text": "A rapid acid-base neutralization producing a salt and water",
+        "correct": false,
+        "why": "This is inorganic neutralization."
+      }
+    ],
+    "accept": [],
+    "pattern": "Pericyclic reaction: concerted, cyclic transition state, no intermediates, orbital symmetry conserved.",
+    "source": "CHM 422 Exam 2024/2025 Q5(a)",
+    "check": false
+  },
+  {
+    "id": "CHM422-083",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "Which of the following is an example of a [4+2] cycloaddition pericyclic reaction?",
+    "options": [
+      {
+        "text": "Diels-Alder reaction between 1,3-butadiene and ethylene to yield cyclohexene",
+        "correct": true,
+        "why": "A conjugated diene (4 pi electrons) reacts in a concerted [4+2] cycloaddition with a dienophile (2 pi electrons) to form a six-membered ring."
+      },
+      {
+        "text": "SN2 reaction of chloromethane with hydroxide",
+        "correct": false,
+        "why": "SN2 is an aliphatic nucleophilic substitution."
+      },
+      {
+        "text": "Markovnikov addition of HBr to propene",
+        "correct": false,
+        "why": "This is an electrophilic addition via carbocation intermediate."
+      },
+      {
+        "text": "Baeyer-Villiger oxidation of a ketone",
+        "correct": false,
+        "why": "This is a peroxyacid oxidation rearrangement."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diels-Alder reaction is the classic [4+2] cycloaddition pericyclic reaction.",
+    "source": "CHM 422 Exam 2024/2025 Q5(a)",
+    "check": false
+  },
+  {
+    "id": "CHM422-084",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "In ground-state 1,3,5-hexatriene (6 pi electrons; orbitals psi1 to psi6), which orbital is the HOMO?",
+    "options": [
+      {
+        "text": "psi3",
+        "correct": true,
+        "why": "Six pi electrons pair up in the lowest three bonding orbitals: two in psi1, two in psi2, and two in psi3. Therefore psi3 is the HOMO."
+      },
+      {
+        "text": "psi1",
+        "correct": false,
+        "why": "psi1 is the lowest energy orbital."
+      },
+      {
+        "text": "psi2",
+        "correct": false,
+        "why": "psi2 is the second lowest orbital."
+      },
+      {
+        "text": "psi4",
+        "correct": false,
+        "why": "psi4 is the Lowest Unoccupied Molecular Orbital (LUMO) in the ground state."
+      }
+    ],
+    "accept": [],
+    "pattern": "1,3,5-hexatriene has 6 pi electrons: filling psi1(2e), psi2(2e), psi3(2e) -> HOMO is psi3.",
+    "source": "CHM 422 Exam 2024/2025 Q5(b)",
+    "check": false
+  },
+  {
+    "id": "CHM422-085",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "For a 6-pi-electron system, which rotation occurs during electrocyclic ring closure with heat, and which with light?",
+    "options": [
+      {
+        "text": "Thermal is DISROTATORY; Photochemical is CONROTATORY",
+        "correct": true,
+        "why": "For (4n+2) pi-electron systems (n=1, 6 pi-electrons), thermal ring closure proceeds via disrotatory motion (HOMO psi3 has symmetric terminal lobes); photochemical excitation populates psi4 (antisymmetric), switching the allowed mode to conrotatory."
+      },
+      {
+        "text": "Thermal is conrotatory; Photochemical is disrotatory",
+        "correct": false,
+        "why": "This applies to 4n pi-electron systems (like cyclobutene/butadiene), not 6 pi systems."
+      },
+      {
+        "text": "Both thermal and photochemical are strictly conrotatory",
+        "correct": false,
+        "why": "Orbital symmetry reverses between ground and excited states."
+      },
+      {
+        "text": "Both thermal and photochemical are non-stereospecific",
+        "correct": false,
+        "why": "Pericyclic reactions are strictly stereospecific."
+      }
+    ],
+    "accept": [],
+    "pattern": "Woodward-Hoffmann for 6 pi systems: Thermal = DISROTATORY; Photochemical = CONROTATORY.",
+    "source": "CHM 422 Exam 2024/2025 Q5(c)",
+    "check": false
+  },
+  {
+    "id": "CHM422-086",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "What is the fundamental distinction between homolytic and heterolytic bond fission?",
+    "options": [
+      {
+        "text": "Homolytic fission splits the bond electrons evenly, forming two radicals. Heterolytic fission gives both electrons to one atom, forming a cation and an anion.",
+        "correct": true,
+        "why": "Homolysis: A-B -> A· + B· (radicals, symmetrical cleavage). Heterolysis: A-B -> A+ + :B- (ions, unsymmetrical cleavage)."
+      },
+      {
+        "text": "Homolytic fission produces only stable noble gases",
+        "correct": false,
+        "why": "Homolysis produces reactive free radicals with unpaired electrons."
+      },
+      {
+        "text": "Heterolytic fission requires UV light while homolytic fission requires aqueous acid",
+        "correct": false,
+        "why": "UV light typically induces homolytic cleavage, while polar solvents favor heterolytic cleavage."
+      },
+      {
+        "text": "They are completely identical processes",
+        "correct": false,
+        "why": "They produce radically different electronic products (radicals vs ions)."
+      }
+    ],
+    "accept": [],
+    "pattern": "Homolytic fission = symmetrical split into radicals; Heterolytic fission = unsymmetrical split into ions.",
+    "source": "CHM 422 Exam 2025/2026 Q3(c)",
+    "check": true
+  },
+  {
+    "id": "CHM422-087",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "What are the three fundamental stages of a free-radical chain reaction in sequential order?",
+    "options": [
+      {
+        "text": "Initiation -> Propagation -> Termination",
+        "correct": true,
+        "why": "1. Initiation generates free radicals from non-radicals; 2. Propagation consumes radicals while generating new ones, driving the reaction forward; 3. Termination destroys radicals by coupling them together."
+      },
+      {
+        "text": "Propagation -> Initiation -> Termination",
+        "correct": false,
+        "why": "Radicals must be initiated before propagation can occur."
+      },
+      {
+        "text": "Termination -> Propagation -> Initiation",
+        "correct": false,
+        "why": "Termination is the final stage that halts the chain."
+      },
+      {
+        "text": "Oxidation -> Reduction -> Substitution",
+        "correct": false,
+        "why": "These are chemical reaction types, not radical chain stages."
+      }
+    ],
+    "accept": [],
+    "pattern": "Radical chain stages: Initiation -> Propagation -> Termination.",
+    "source": "CHM 422 Exam 2025/2026 Q5(a)",
+    "check": true
+  },
+  {
+    "id": "CHM422-088",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "In the photochemical chlorination of butane in the presence of UV light (Cl2 + C4H10 -> C4H9Cl + HCl), what is the initiation step?",
+    "options": [
+      {
+        "text": "Homolytic cleavage of the chlorine molecule by a photon of UV light: Cl2 + hnu -> 2 Cl·",
+        "correct": true,
+        "why": "The Cl-Cl bond absorbs UV light and cleaves homolytically to yield two chlorine radicals."
+      },
+      {
+        "text": "Heterolytic ionization of butane to butyl cation and hydride",
+        "correct": false,
+        "why": "Butane does not spontaneously ionize into ions under UV light."
+      },
+      {
+        "text": "Coupling of two butyl radicals to form octane",
+        "correct": false,
+        "why": "Radical coupling is a termination step, not initiation."
+      },
+      {
+        "text": "Reaction of chlorine radical with butane to form butyl radical and HCl",
+        "correct": false,
+        "why": "This is the first propagation step."
+      }
+    ],
+    "accept": [],
+    "pattern": "Chlorination initiation: Cl2 + hnu -> 2 Cl· (homolysis).",
+    "source": "CHM 422 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM422-089",
+    "topic": "pericyclic and radical reactions",
+    "type": "mcq",
+    "question": "Which of the following represents a valid termination step in the photochemical free-radical chlorination of butane?",
+    "options": [
+      {
+        "text": "Combination of two radicals to form a stable non-radical molecule, such as 2 Cl· -> Cl2 or CH3CH2CH2CH2· + Cl· -> CH3CH2CH2CH2Cl",
+        "correct": true,
+        "why": "Termination steps consume two radical intermediates without generating any new radicals, halting the chain cycle."
+      },
+      {
+        "text": "Reaction of Cl· with butane to form butyl radical and HCl",
+        "correct": false,
+        "why": "This generates another radical (butyl radical), so it is a propagation step."
+      },
+      {
+        "text": "Photolysis of Cl2 into two chlorine radicals",
+        "correct": false,
+        "why": "This creates radicals, so it is an initiation step."
+      },
+      {
+        "text": "Evaporation of the solvent",
+        "correct": false,
+        "why": "Evaporation is a physical process, not a chemical elementary step."
+      }
+    ],
+    "accept": [],
+    "pattern": "Termination step: Radical + Radical -> Neutral non-radical molecule.",
+    "source": "CHM 422 Exam 2025/2026 Q5(b)",
+    "check": true
+  },
+  {
+    "id": "CHM422-090",
     "topic": "pericyclic and radical reactions",
     "type": "mcq",
     "question": "When cis-3,4-dimethylcyclobutene (a 4-pi-electron system) opens with heat, which stereospecific rotation occurs?",
@@ -1488,7 +2880,7 @@
     "check": true
   },
   {
-    "id": "CHM422-050",
+    "id": "CHM422-091",
     "topic": "pericyclic and radical reactions",
     "type": "mcq",
     "question": "Why is radical bromination more selective for tertiary C-H bonds than radical chlorination, according to Hammond's postulate?",
@@ -1518,220 +2910,5 @@
     "pattern": "Hammond's postulate: Endothermic Br abstraction = late TS (highly selective for 3°); Exothermic Cl = early TS (unselective).",
     "source": "CHM 422 Assignment Q1",
     "check": true
-  },
-  {
-    "id": "CHM422-051",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "Why do alkanes react rapidly with chlorine and bromine, but do NOT react with iodine under free-radical conditions?",
-    "options": [
-      {
-        "text": "The hydrogen abstraction step by an iodine radical (I· + R-H -> H-I + R·) is highly endothermic (+Delta H), creating an insurmountable activation barrier at normal temperatures",
-        "correct": true,
-        "why": "The H-I bond formed (298 kJ/mol) is much weaker than the C-H bond broken (~410 kJ/mol), rendering propagation thermodynamically and kinetically unfavorable."
-      },
-      {
-        "text": "Iodine is a liquid at room temperature",
-        "correct": false,
-        "why": "Iodine is a solid that sublimes, but thermodynamic energetics dictate reactivity."
-      },
-      {
-        "text": "Iodine contains no electrons",
-        "correct": false,
-        "why": "Iodine has atomic number 53."
-      },
-      {
-        "text": "UV light destroys iodine atoms instantly",
-        "correct": false,
-        "why": "UV light dissociates I2 into iodine radicals, but the radicals cannot abstract hydrogen."
-      }
-    ],
-    "accept": [],
-    "pattern": "Iodination fails because hydrogen abstraction by iodine radical is strongly endothermic.",
-    "source": "CHM 422 Assignment Q1",
-    "check": true
-  },
-  {
-    "id": "CHM422-052",
-    "topic": "reaction profiles and kinetics",
-    "type": "mcq",
-    "question": "In Transition State Theory, the transmission coefficient (kappa) is usually assumed to be approximately equal to:",
-    "options": [
-      {
-        "text": "1.0 (every activated complex crossing the barrier proceeds to products)",
-        "correct": true,
-        "why": "Standard Eyring theory assumes transmission coefficient kappa = 1, meaning that once the system reaches the saddle point, it proceeds irreversibly to products without recrossing."
-      },
-      {
-        "text": "0.0",
-        "correct": false,
-        "why": "kappa = 0 would mean zero reaction rate."
-      },
-      {
-        "text": "Infinity",
-        "correct": false,
-        "why": "Transmission coefficient is a probability between 0 and 1."
-      },
-      {
-        "text": "100.0",
-        "correct": false,
-        "why": "Kappa cannot exceed 1 in classical transition state theory."
-      }
-    ],
-    "accept": [],
-    "pattern": "Standard transition state transmission coefficient: kappa = 1.",
-    "source": "CHM 422 Exam 2024/2025 Q1(b)",
-    "check": true
-  },
-  {
-    "id": "CHM422-053",
-    "topic": "nucleophilicity and solvent effects",
-    "type": "mcq",
-    "question": "Hydroxide (OH-) is a better leaving group than iodide (I-).",
-    "options": [
-      {
-        "text": "True",
-        "correct": false,
-        "why": "Iodide is an excellent leaving group because it is a very weak base, whereas hydroxide is a strong base and very poor leaving group."
-      },
-      {
-        "text": "False",
-        "correct": true,
-        "why": "I- is far superior as a leaving group compared to OH-."
-      }
-    ],
-    "accept": [],
-    "pattern": "I- is an excellent leaving group; OH- is a poor leaving group.",
-    "source": "CHM 422 Exam 2024/2025 Q2(b)",
-    "check": false
-  },
-  {
-    "id": "CHM422-054",
-    "topic": "substitution mechanisms and stereochemistry",
-    "type": "mcq",
-    "question": "An SN2 reaction at an asymmetric carbon center proceeds with complete retention of configuration.",
-    "options": [
-      {
-        "text": "True",
-        "correct": false,
-        "why": "Backside attack in an SN2 reaction causes 100% inversion of configuration (Walden inversion)."
-      },
-      {
-        "text": "False",
-        "correct": true,
-        "why": "SN2 proceeds with 100% inversion of configuration, not retention."
-      }
-    ],
-    "accept": [],
-    "pattern": "SN2 produces 100% inversion (Walden inversion).",
-    "source": "CHM 422 Exam 2024/2025 Q3(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-055",
-    "topic": "hammett equation and lfer",
-    "type": "mcq",
-    "question": "Electron-withdrawing substituents like para-nitro have positive Hammett substituent constants (sigma > 0).",
-    "options": [
-      {
-        "text": "True",
-        "correct": true,
-        "why": "Electron-withdrawing groups stabilize the carboxylate anion, increasing benzoic acid acidity and producing positive sigma values."
-      },
-      {
-        "text": "False",
-        "correct": false,
-        "why": "Electron-withdrawing groups indeed have positive sigma values."
-      }
-    ],
-    "accept": [],
-    "pattern": "Electron-withdrawing groups have sigma > 0.",
-    "source": "CHM 422 Exam 2024/2025 Q4(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-056",
-    "topic": "pericyclic and radical reactions",
-    "type": "mcq",
-    "question": "Pericyclic reactions involve discrete carbocation or carbanion intermediates.",
-    "options": [
-      {
-        "text": "True",
-        "correct": false,
-        "why": "Pericyclic reactions are concerted and proceed through cyclic transition states with zero ionic or radical intermediates."
-      },
-      {
-        "text": "False",
-        "correct": true,
-        "why": "Pericyclic reactions are concerted with no intermediates."
-      }
-    ],
-    "accept": [],
-    "pattern": "Pericyclic reactions are concerted and form no intermediates.",
-    "source": "CHM 422 Exam 2024/2025 Q5(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-057",
-    "topic": "hammett equation and lfer",
-    "type": "fill",
-    "question": "What physical term is abbreviated as LFER in physical organic chemistry?",
-    "options": [],
-    "accept": [
-      "linear free energy relationship",
-      "linear free-energy relationship"
-    ],
-    "why": "LFER stands for linear free energy relationship, exemplified by the Hammett and Brønsted equations.",
-    "pattern": "LFER = linear free energy relationship.",
-    "source": "CHM 422 Tutorial Q18",
-    "check": true
-  },
-  {
-    "id": "CHM422-058",
-    "topic": "nucleophilicity and solvent effects",
-    "type": "fill",
-    "question": "Which common polar aprotic solvent has the chemical abbreviation DMSO?",
-    "options": [],
-    "accept": [
-      "dimethyl sulfoxide",
-      "dimethylsulphoxide",
-      "dimethylsulfoxide"
-    ],
-    "why": "DMSO stands for dimethyl sulfoxide ((CH3)2SO).",
-    "pattern": "DMSO = dimethyl sulfoxide.",
-    "source": "CHM 422 Exam 2024/2025 Q2(c)",
-    "check": false
-  },
-  {
-    "id": "CHM422-059",
-    "topic": "substitution mechanisms and stereochemistry",
-    "type": "fill",
-    "question": "What type of nucleophilic substitution mechanism exhibits first-order kinetics and proceeds through a carbocation intermediate?",
-    "options": [],
-    "accept": [
-      "SN1",
-      "SN1 mechanism",
-      "S_N1"
-    ],
-    "why": "Substitution Nucleophilic Unimolecular is designated SN1.",
-    "pattern": "Unimolecular carbocation substitution = SN1.",
-    "source": "CHM 422 Exam 2024/2025 Q1(a)",
-    "check": false
-  },
-  {
-    "id": "CHM422-060",
-    "topic": "reaction profiles and kinetics",
-    "type": "fill",
-    "question": "Which equation relates a reaction's rate constant to its Gibbs free energy of activation, Boltzmann's constant, and Planck's constant?",
-    "options": [],
-    "accept": [
-      "Eyring equation",
-      "Eyring",
-      "Eyring-Polanyi equation"
-    ],
-    "why": "The Eyring equation, derived from transition state theory, is k = (kB*T / h) * exp(-DeltaG# / RT).",
-    "pattern": "Transition state rate equation = Eyring equation.",
-    "source": "CHM 422 Exam 2024/2025 Q1(b)",
-    "check": false
   }
 ]
