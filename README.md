@@ -343,7 +343,7 @@ At the time of writing, `public/data/index.json` contains eight courses. Counts 
 | CHM422 | Physical Organic Chemistry — Test Drill | 60 |
 | CHM406 | Reaction Kinetics — Test Drill | 50 |
 | CHM214 | Structure and Bonding — Test Drill | 45 |
-| CHM513 | Organic Synthesis — Test Drill | 71 |
+| CHM419 | Organic Synthesis — Test Drill | 94 |
 
 Each bank also includes questions flagged `check: true` where the source materials were ambiguous; those should be spot-checked before relying on them.
 

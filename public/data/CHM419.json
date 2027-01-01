@@ -1,0 +1,2927 @@
+[
+  {
+    "id": "CHM419-001",
+    "topic": "foundations of organic synthesis",
+    "type": "mcq",
+    "question": "What is organic synthesis?",
+    "options": [
+      {
+        "text": "The process of building complex molecules from simpler molecules.",
+        "correct": true,
+        "why": "Organic synthesis is the process of building complex molecules from simpler molecules."
+      },
+      {
+        "text": "The process of breaking complex molecules down into simpler ones.",
+        "correct": false,
+        "why": "That describes degradation, the opposite direction of synthesis."
+      },
+      {
+        "text": "The IUPAC system for naming organic compounds.",
+        "correct": false,
+        "why": "Nomenclature is naming, not synthesis."
+      },
+      {
+        "text": "A method for separating a mixture into pure components by distillation.",
+        "correct": false,
+        "why": "That is a purification technique, not synthesis."
+      }
+    ],
+    "accept": [],
+    "pattern": "Organic synthesis = building complex molecules from simpler molecules.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q1",
+    "check": false
+  },
+  {
+    "id": "CHM419-002",
+    "topic": "foundations of organic synthesis",
+    "type": "mcq",
+    "question": "What is retrosynthetic analysis?",
+    "options": [
+      {
+        "text": "A method of planning organic synthesis by working backwards from the target molecule to simpler starting materials.",
+        "correct": true,
+        "why": "Retrosynthesis plans a synthesis in reverse, from the target molecule back to simpler precursors."
+      },
+      {
+        "text": "A method of planning a synthesis by starting from simple materials and working forward to the target.",
+        "correct": false,
+        "why": "That is forward synthetic planning; retrosynthesis works backwards."
+      },
+      {
+        "text": "A spectroscopic method for identifying the target molecule.",
+        "correct": false,
+        "why": "Spectroscopy identifies structures; it does not plan syntheses."
+      },
+      {
+        "text": "A technique for purifying the final product by recrystallisation.",
+        "correct": false,
+        "why": "Purification is a work-up step, not retrosynthetic planning."
+      }
+    ],
+    "accept": [],
+    "pattern": "Retrosynthesis = plan backwards from the target molecule to simpler starting materials.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q2",
+    "check": false
+  },
+  {
+    "id": "CHM419-003",
+    "topic": "foundations of organic synthesis",
+    "type": "mcq",
+    "question": "What is a disconnection in retrosynthetic analysis?",
+    "options": [
+      {
+        "text": "An imaginary breaking of a bond in the target molecule to identify possible starting materials.",
+        "correct": true,
+        "why": "A disconnection is a paper/mental operation that breaks a bond in the target to reveal plausible precursors."
+      },
+      {
+        "text": "The actual cleavage of a bond in the laboratory using a reagent.",
+        "correct": false,
+        "why": "A disconnection is only imaginary; it is not a real reaction."
+      },
+      {
+        "text": "The removal of a protecting group from the target molecule.",
+        "correct": false,
+        "why": "That is deprotection, a real synthetic step."
+      },
+      {
+        "text": "The formation of a new bond during the final step of a synthesis.",
+        "correct": false,
+        "why": "A disconnection breaks a bond conceptually; it is not bond formation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Disconnection = imaginary bond break in the target molecule to reveal starting materials.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q3",
+    "check": false
+  },
+  {
+    "id": "CHM419-004",
+    "topic": "foundations of organic synthesis",
+    "type": "fill",
+    "question": "What is the compound that we want to synthesize called?",
+    "options": [],
+    "accept": [
+      "target molecule",
+      "the target molecule"
+    ],
+    "why": "The compound we want to synthesize is called the target molecule.",
+    "pattern": "Target molecule = the compound to be synthesized.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q4",
+    "check": false
+  },
+  {
+    "id": "CHM419-005",
+    "topic": "foundations of organic synthesis",
+    "type": "fill",
+    "question": "What is the compound from which the synthesis of the target molecule begins called?",
+    "options": [],
+    "accept": [
+      "starting material",
+      "the starting material",
+      "starting materials",
+      "the starting materials"
+    ],
+    "why": "The compound from which the synthesis of the target molecule begins is the starting material.",
+    "pattern": "Starting material = the compound from which the synthesis begins.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q5",
+    "check": false
+  },
+  {
+    "id": "CHM419-006",
+    "topic": "foundations of organic synthesis",
+    "type": "mcq",
+    "question": "What is a synthetic equivalent?",
+    "options": [
+      {
+        "text": "A real reagent that performs the chemical role represented by a synthon in retrosynthetic analysis.",
+        "correct": true,
+        "why": "The synthon is an idealized fragment; its synthetic equivalent is the real reagent that delivers it in the lab."
+      },
+      {
+        "text": "An imaginary fragment produced by a bond disconnection in the target.",
+        "correct": false,
+        "why": "That is a synthon, which is an idealized concept rather than a real reagent."
+      },
+      {
+        "text": "The final product obtained at the end of the synthesis.",
+        "correct": false,
+        "why": "A synthetic equivalent is a reagent used in the synthesis, not the product."
+      },
+      {
+        "text": "A protecting group that masks a functional group temporarily.",
+        "correct": false,
+        "why": "Protecting groups have a different role from synthetic equivalents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Synthetic equivalent = real reagent that plays the role of a synthon.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q6",
+    "check": false
+  },
+  {
+    "id": "CHM419-007",
+    "topic": "foundations of organic synthesis",
+    "type": "fill",
+    "question": "What does FGI stand for?",
+    "options": [],
+    "accept": [
+      "functional group interconversion",
+      "functional group interconversions"
+    ],
+    "why": "FGI stands for Functional Group Interconversion.",
+    "pattern": "FGI = Functional Group Interconversion.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q7",
+    "check": false
+  },
+  {
+    "id": "CHM419-008",
+    "topic": "foundations of organic synthesis",
+    "type": "mcq",
+    "question": "What is Functional Group Interconversion (FGI)?",
+    "options": [
+      {
+        "text": "The conversion of one functional group into another during organic synthesis.",
+        "correct": true,
+        "why": "FGI transforms one functional group into a different one, e.g. alcohol to halide or acid to ester."
+      },
+      {
+        "text": "The breaking of a carbon-carbon bond to simplify the target molecule.",
+        "correct": false,
+        "why": "That is a retrosynthetic disconnection."
+      },
+      {
+        "text": "The temporary masking of a reactive functional group with a protecting group.",
+        "correct": false,
+        "why": "That is protection, not interconversion of functional groups."
+      },
+      {
+        "text": "The conversion of a carboxylic acid into a methyl ester only.",
+        "correct": false,
+        "why": "Esterification is just one example of an FGI, not the general definition."
+      }
+    ],
+    "accept": [],
+    "pattern": "FGI = changing one functional group into another.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q8",
+    "check": false
+  },
+  {
+    "id": "CHM419-009",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "What happens when methane reacts with chlorine in the presence of ultraviolet (UV) light?",
+    "options": [
+      {
+        "text": "A free-radical substitution reaction occurs, producing chlorinated methane compounds; with further chlorination chloroform (CHCl3) can be formed.",
+        "correct": true,
+        "why": "UV light homolyses Cl2 into chlorine radicals; these substitute H atoms on methane, giving CH3Cl, CH2Cl2, CHCl3 and CCl4 with excess chlorine."
+      },
+      {
+        "text": "An electrophilic addition reaction producing chloroethane.",
+        "correct": false,
+        "why": "Methane has no double bond and the reaction is substitution, not addition."
+      },
+      {
+        "text": "A nucleophilic substitution producing methanol.",
+        "correct": false,
+        "why": "Chlorine is the reagent and there is no hydroxide nucleophile present."
+      },
+      {
+        "text": "A combustion reaction producing CO2 and H2O.",
+        "correct": false,
+        "why": "Combustion requires oxygen, not chlorine."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH4 + Cl2/UV = free-radical substitution giving chloromethanes (CH3Cl up to CCl4).",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q9",
+    "check": false
+  },
+  {
+    "id": "CHM419-010",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "What is the product of the coupling of two molecules of methyl chloride with sodium in dry ether (2 CH3Cl + 2 Na -> ?)?",
+    "options": [
+      {
+        "text": "Ethane (C2H6).",
+        "correct": true,
+        "why": "This is the Wurtz reaction: sodium couples the two methyl groups, 2 CH3Cl + 2 Na -> C2H6 + 2 NaCl."
+      },
+      {
+        "text": "Ethene (C2H4).",
+        "correct": false,
+        "why": "Ethene would require loss of hydrogen; Wurtz coupling joins two CH3 groups into C2H6."
+      },
+      {
+        "text": "Methanol (CH3OH).",
+        "correct": false,
+        "why": "No oxygen or hydroxide is present in the reaction."
+      },
+      {
+        "text": "Propane (C3H8).",
+        "correct": false,
+        "why": "Two C1 fragments can only give a C2 product, not C3."
+      }
+    ],
+    "accept": [],
+    "pattern": "Wurtz reaction: 2 CH3Cl + 2 Na --(dry ether)--> C2H6 + 2 NaCl.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q10",
+    "check": false
+  },
+  {
+    "id": "CHM419-011",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "What is formed when a Grignard reagent reacts with carbon dioxide followed by acid work-up?",
+    "options": [
+      {
+        "text": "A carboxylic acid.",
+        "correct": true,
+        "why": "RMgX attacks CO2 to give the magnesium carboxylate RCOOMgX; aqueous acid work-up gives RCOOH."
+      },
+      {
+        "text": "A primary alcohol.",
+        "correct": false,
+        "why": "That would require reduction of a carbonyl, not reaction with CO2."
+      },
+      {
+        "text": "A ketone.",
+        "correct": false,
+        "why": "CO2 introduces only one carbon and gives a carboxyl group, not a ketone."
+      },
+      {
+        "text": "An alkane.",
+        "correct": false,
+        "why": "The C=O carbon is retained as a carboxylic acid; it is not reduced to an alkane."
+      }
+    ],
+    "accept": [],
+    "pattern": "RMgX + CO2 -> RCOOMgX --(H3O+)--> RCOOH (a carboxylic acid).",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q11",
+    "check": false
+  },
+  {
+    "id": "CHM419-012",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "How is a Grignard reagent prepared?",
+    "options": [
+      {
+        "text": "By reacting an alkyl halide with magnesium in dry ether (RX + Mg -> RMgX).",
+        "correct": true,
+        "why": "Magnesium inserts into the carbon-halogen bond in anhydrous ether to give RMgX."
+      },
+      {
+        "text": "By reacting an alkane with MgCl2 in water.",
+        "correct": false,
+        "why": "Alkanes are unreactive and water destroys Grignard reagents."
+      },
+      {
+        "text": "By reacting an alcohol with magnesium metal in aqueous acid.",
+        "correct": false,
+        "why": "The OH proton would quench the reagent, and water is incompatible with Grignards."
+      },
+      {
+        "text": "By reacting an alkene with MgBr2 in methanol.",
+        "correct": false,
+        "why": "Alkenes do not insert magnesium, and methanol is a protic solvent that destroys RMgX."
+      }
+    ],
+    "accept": [],
+    "pattern": "RX + Mg --(dry ether)--> RMgX.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q12",
+    "check": false
+  },
+  {
+    "id": "CHM419-013",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "What product is obtained when a Grignard reagent reacts with a ketone followed by acid work-up?",
+    "options": [
+      {
+        "text": "A tertiary alcohol.",
+        "correct": true,
+        "why": "The ketone carbonyl carbon already bears two carbon groups; adding a third from RMgX gives a tertiary alcohol after work-up."
+      },
+      {
+        "text": "A primary alcohol.",
+        "correct": false,
+        "why": "A primary alcohol would come from methanal (formaldehyde), not a ketone."
+      },
+      {
+        "text": "A secondary alcohol.",
+        "correct": false,
+        "why": "A secondary alcohol would come from an aldehyde, not a ketone."
+      },
+      {
+        "text": "A carboxylic acid.",
+        "correct": false,
+        "why": "Grignard addition to a ketone gives an alcohol; it does not oxidise to a carboxylic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Grignard + ketone -> tertiary alcohol after acid work-up.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q13",
+    "check": false
+  },
+  {
+    "id": "CHM419-014",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "What product is obtained when a Grignard reagent reacts with an aldehyde followed by acid work-up?",
+    "options": [
+      {
+        "text": "A secondary alcohol (except methanal/formaldehyde, which gives a primary alcohol).",
+        "correct": true,
+        "why": "An aldehyde RCHO has one R group and one H on the carbonyl carbon; adding R' from RMgX gives two carbon groups, i.e. a secondary alcohol. Methanal has two H atoms, so it gives a primary alcohol."
+      },
+      {
+        "text": "A tertiary alcohol (except formaldehyde, which gives a secondary alcohol).",
+        "correct": false,
+        "why": "An aldehyde has only one R group, so the product has two carbon groups, not three."
+      },
+      {
+        "text": "Always a primary alcohol.",
+        "correct": false,
+        "why": "Only methanal gives a primary alcohol; other aldehydes give secondary alcohols."
+      },
+      {
+        "text": "A carboxylic acid.",
+        "correct": false,
+        "why": "The product is an alcohol; acid is only used in the work-up to protonate the alkoxide."
+      }
+    ],
+    "accept": [],
+    "pattern": "Grignard + aldehyde -> 2° alcohol; + methanal -> 1° alcohol; + ketone -> 3° alcohol.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q14",
+    "check": false
+  },
+  {
+    "id": "CHM419-015",
+    "topic": "diazomethane and LDA",
+    "type": "fill",
+    "question": "What is the molecular formula of diazomethane?",
+    "options": [],
+    "accept": [
+      "CH2N2",
+      "CH₂N₂"
+    ],
+    "why": "Diazomethane has the molecular formula CH2N2.",
+    "pattern": "Diazomethane = CH2N2.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q15",
+    "check": false
+  },
+  {
+    "id": "CHM419-016",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "What is a major hazard associated with diazomethane?",
+    "options": [
+      {
+        "text": "It is highly toxic and explosive.",
+        "correct": true,
+        "why": "Diazomethane is a toxic, explosive yellow gas (also carcinogenic) and must be handled with care."
+      },
+      {
+        "text": "It is completely inert and non-volatile.",
+        "correct": false,
+        "why": "Diazomethane is volatile and dangerously reactive."
+      },
+      {
+        "text": "It is a strong acid that corrodes glass.",
+        "correct": false,
+        "why": "Diazomethane is not an acid; it is a diazo compound."
+      },
+      {
+        "text": "It is a benign gas used as an inert atmosphere.",
+        "correct": false,
+        "why": "It is far too hazardous to use as an inert atmosphere."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diazomethane (CH2N2) is toxic and explosive.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q16",
+    "check": false
+  },
+  {
+    "id": "CHM419-017",
+    "topic": "diazomethane and LDA",
+    "type": "fill",
+    "question": "What is LDA?",
+    "options": [],
+    "accept": [
+      "lithium diisopropylamide",
+      "lithium diisopropyl amide"
+    ],
+    "why": "LDA stands for lithium diisopropylamide.",
+    "pattern": "LDA = lithium diisopropylamide.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q17",
+    "check": false
+  },
+  {
+    "id": "CHM419-018",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "What type of base is LDA?",
+    "options": [
+      {
+        "text": "A strong, bulky, non-nucleophilic base.",
+        "correct": true,
+        "why": "The two bulky isopropyl groups shield the nitrogen, so LDA removes protons strongly without attacking as a nucleophile."
+      },
+      {
+        "text": "A weak acid that protonates carbonyl oxygen.",
+        "correct": false,
+        "why": "LDA is a powerful base, not an acid."
+      },
+      {
+        "text": "A mild oxidising agent.",
+        "correct": false,
+        "why": "LDA generates enolates; it is not an oxidant."
+      },
+      {
+        "text": "A nucleophilic reducing agent like LiAlH4.",
+        "correct": false,
+        "why": "LDA has no hydride and its bulk suppresses nucleophilic attack."
+      }
+    ],
+    "accept": [],
+    "pattern": "LDA = strong, bulky, non-nucleophilic base.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q18",
+    "check": false
+  },
+  {
+    "id": "CHM419-019",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "What is LDA used for at low temperatures?",
+    "options": [
+      {
+        "text": "It is used to form the kinetic enolate.",
+        "correct": true,
+        "why": "At low temperature deprotonation is irreversible and occurs at the least hindered alpha-position, giving the kinetic enolate."
+      },
+      {
+        "text": "It is used to form the thermodynamic enolate exclusively.",
+        "correct": false,
+        "why": "The thermodynamic enolate is favoured by equilibrating conditions and higher temperature, not LDA at low temperature."
+      },
+      {
+        "text": "It is used to oxidise a ketone to an alpha-diketone.",
+        "correct": false,
+        "why": "LDA is a base, not an oxidant."
+      },
+      {
+        "text": "It is used to reduce a ketone to an alcohol.",
+        "correct": false,
+        "why": "LDA has no hydride; reduction requires a hydride reagent."
+      }
+    ],
+    "accept": [],
+    "pattern": "LDA at low temperature -> kinetic enolate.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q19",
+    "check": false
+  },
+  {
+    "id": "CHM419-020",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "What are the characteristics of a hard nucleophile?",
+    "options": [
+      {
+        "text": "High charge density and low polarizability.",
+        "correct": true,
+        "why": "Hard nucleophiles are small with a concentrated charge that is not easily distorted."
+      },
+      {
+        "text": "Low charge density and high polarizability.",
+        "correct": false,
+        "why": "Those are the properties of a soft nucleophile."
+      },
+      {
+        "text": "A large atomic radius and a diffuse electron cloud.",
+        "correct": false,
+        "why": "A large, diffuse cloud makes a nucleophile soft."
+      },
+      {
+        "text": "It has no negative charge or lone pair.",
+        "correct": false,
+        "why": "A nucleophile must have a lone pair or a polarizable bond to donate electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hard nucleophile = high charge density, low polarizability.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q20",
+    "check": false
+  },
+  {
+    "id": "CHM419-021",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "What are the characteristics of a soft nucleophile?",
+    "options": [
+      {
+        "text": "Low charge density and high polarizability.",
+        "correct": true,
+        "why": "Soft nucleophiles are larger with a diffuse, easily distorted electron cloud."
+      },
+      {
+        "text": "High charge density and low polarizability.",
+        "correct": false,
+        "why": "Those are the properties of a hard nucleophile."
+      },
+      {
+        "text": "A very small atomic radius and a tightly held electron cloud.",
+        "correct": false,
+        "why": "A small, tightly held charge makes a nucleophile hard."
+      },
+      {
+        "text": "A complete lack of lone pairs or negative charge.",
+        "correct": false,
+        "why": "A nucleophile needs a lone pair or a polarizable bond to donate electrons."
+      }
+    ],
+    "accept": [],
+    "pattern": "Soft nucleophile = low charge density, high polarizability.",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q21",
+    "check": false
+  },
+  {
+    "id": "CHM419-022",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "Which of the following is an example of a soft nucleophile?",
+    "options": [
+      {
+        "text": "RS- (thiolate ion).",
+        "correct": true,
+        "why": "Thiolate sulfur is large and its negative charge is diffuse and polarizable, so RS- is soft."
+      },
+      {
+        "text": "RLi (organolithium compound).",
+        "correct": false,
+        "why": "The C-Li bond gives a compact, high-charge-density carbanion-like nucleophile, which is hard."
+      },
+      {
+        "text": "F- (fluoride ion).",
+        "correct": false,
+        "why": "Fluoride is small with a concentrated charge and is a hard nucleophile."
+      },
+      {
+        "text": "OH- (hydroxide ion).",
+        "correct": false,
+        "why": "The small oxygen atom carries a concentrated charge, so hydroxide is hard."
+      }
+    ],
+    "accept": [],
+    "pattern": "Soft nucleophile example: RS- (thiolate).",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q22",
+    "check": false
+  },
+  {
+    "id": "CHM419-023",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "Which of the following is an example of a hard nucleophile?",
+    "options": [
+      {
+        "text": "RLi (organolithium compound).",
+        "correct": true,
+        "why": "Organolithium reagents are compact, strongly charged carbanion-like nucleophiles and are hard."
+      },
+      {
+        "text": "RS- (thiolate ion).",
+        "correct": false,
+        "why": "Thiolate is a large, polarizable soft nucleophile."
+      },
+      {
+        "text": "R2CuLi (Gilman cuprate).",
+        "correct": false,
+        "why": "Gilman reagents are soft nucleophiles that undergo 1,4-conjugate addition."
+      },
+      {
+        "text": "I- (iodide ion).",
+        "correct": false,
+        "why": "Iodide is large and highly polarizable, so it is soft."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hard nucleophile example: RLi (organolithium).",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q23",
+    "check": false
+  },
+  {
+    "id": "CHM419-024",
+    "topic": "carboxylic acid conversions",
+    "type": "mcq",
+    "question": "How can a carboxylic acid be converted into a methyl ester?",
+    "options": [
+      {
+        "text": "By reacting the carboxylic acid with diazomethane (CH2N2): RCOOH + CH2N2 -> RCOOCH3 + N2.",
+        "correct": true,
+        "why": "Diazomethane methylates the acidic proton and transfers CH3 to the carboxylate oxygen, giving the methyl ester RCOOCH3 and releasing N2. The product is a methyl ester, not a methyl ether."
+      },
+      {
+        "text": "By reacting the carboxylic acid with diazomethane, which gives a methyl ether (R-O-CH3).",
+        "correct": false,
+        "why": "Diazomethane esterifies the COOH group to COOCH3; it does not reduce the acid to an ether."
+      },
+      {
+        "text": "By heating the carboxylic acid with aqueous sodium hydroxide.",
+        "correct": false,
+        "why": "NaOH merely deprotonates the acid to a carboxylate salt; no methyl group is introduced."
+      },
+      {
+        "text": "By reacting the acid with LiAlH4 followed by water.",
+        "correct": false,
+        "why": "LiAlH4 reduces a carboxylic acid to a primary alcohol, not to a methyl ester."
+      }
+    ],
+    "accept": [],
+    "pattern": "RCOOH + CH2N2 -> RCOOCH3 + N2 (methyl ester, not methyl ether).",
+    "source": "Lecturer's recording, 30 Dec 2026 (20261230_101508.txt) Q24",
+    "check": false
+  },
+  {
+    "id": "CHM419-025",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "A Grignard reagent reacts with a ketone to give a",
+    "options": [
+      {
+        "text": "Tertiary alcohol.",
+        "correct": true,
+        "why": "A ketone carbonyl carbon already carries two carbon groups; adding a third from RMgX gives a tertiary alcohol."
+      },
+      {
+        "text": "Primary alcohol.",
+        "correct": false,
+        "why": "A primary alcohol comes from methanal, not a ketone."
+      },
+      {
+        "text": "Secondary alcohol.",
+        "correct": false,
+        "why": "A secondary alcohol comes from an aldehyde, not a ketone."
+      },
+      {
+        "text": "Carboxylic acid.",
+        "correct": false,
+        "why": "Grignard addition to a ketone forms a C-C bond and an alcohol, not a carboxylic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Grignard + ketone -> tertiary alcohol.",
+    "source": "CHM419 Question Bank p.3 Q16",
+    "check": false
+  },
+  {
+    "id": "CHM419-026",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "A Grignard reagent reacts with an aldehyde (other than formaldehyde) to give a",
+    "options": [
+      {
+        "text": "Secondary alcohol.",
+        "correct": true,
+        "why": "The aldehyde RCHO has one R and one H on C=O; adding R' from RMgX gives a carbon bearing two carbon groups and OH, a secondary alcohol."
+      },
+      {
+        "text": "Primary alcohol.",
+        "correct": false,
+        "why": "Only formaldehyde (methanal) gives a primary alcohol."
+      },
+      {
+        "text": "Tertiary alcohol.",
+        "correct": false,
+        "why": "Tertiary alcohols require a ketone, not an aldehyde."
+      },
+      {
+        "text": "Alkane.",
+        "correct": false,
+        "why": "The product retains the C-O bond as an alcohol; it is not reduced to an alkane."
+      }
+    ],
+    "accept": [],
+    "pattern": "Grignard + aldehyde (not methanal) -> secondary alcohol.",
+    "source": "CHM419 Question Bank p.3 Q17",
+    "check": false
+  },
+  {
+    "id": "CHM419-027",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "Grignard reactions must be carried out under anhydrous conditions because the reagent",
+    "options": [
+      {
+        "text": "Is destroyed by water.",
+        "correct": true,
+        "why": "Water protonates the strongly basic Grignard carbon, quenching RMgX to the alkane R-H and Mg(OH)X."
+      },
+      {
+        "text": "Is insoluble in ether.",
+        "correct": false,
+        "why": "Grignard reagents are normally prepared and used in ether, in which they are soluble."
+      },
+      {
+        "text": "Is a weak base.",
+        "correct": false,
+        "why": "RMgX is strongly basic, which is exactly why water destroys it."
+      },
+      {
+        "text": "Reacts only with ice.",
+        "correct": false,
+        "why": "Liquid water and even moist air also react with Grignard reagents."
+      }
+    ],
+    "accept": [],
+    "pattern": "Grignard reagents are destroyed by water or other protic solvents, so use dry ether/THF.",
+    "source": "CHM419 Question Bank p.3 Q18",
+    "check": false
+  },
+  {
+    "id": "CHM419-028",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "LiAlH4 is a more powerful reducing agent than NaBH4 because the Al-H bond is",
+    "options": [
+      {
+        "text": "Weaker and more hydridic than the B-H bond.",
+        "correct": true,
+        "why": "Al is less electronegative than B, so the Al-H bond is more polarized toward H and delivers hydride more readily."
+      },
+      {
+        "text": "Stronger than the B-H bond.",
+        "correct": false,
+        "why": "A stronger bond would make hydride transfer harder, not easier."
+      },
+      {
+        "text": "Less polar than the B-H bond.",
+        "correct": false,
+        "why": "The Al-H bond is more polar and more hydridic than B-H."
+      },
+      {
+        "text": "Ionic with no hydride character.",
+        "correct": false,
+        "why": "LiAlH4 reacts as a hydride donor; the Al-H bond clearly has hydride character."
+      }
+    ],
+    "accept": [],
+    "pattern": "Al-H is weaker and more hydridic than B-H; LiAlH4 is the stronger reducer.",
+    "source": "CHM419 Question Bank p.3 Q19",
+    "check": false
+  },
+  {
+    "id": "CHM419-029",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "LiAlH4 reduces a carboxylic acid to a",
+    "options": [
+      {
+        "text": "Primary alcohol.",
+        "correct": true,
+        "why": "LiAlH4 reduces RCOOH all the way to the primary alcohol RCH2OH (after work-up)."
+      },
+      {
+        "text": "Ketone.",
+        "correct": false,
+        "why": "Ketones are not the product; hydride reduction continues past the aldehyde stage."
+      },
+      {
+        "text": "Aldehyde.",
+        "correct": false,
+        "why": "The aldehyde intermediate is reduced further to the primary alcohol."
+      },
+      {
+        "text": "Secondary alcohol.",
+        "correct": false,
+        "why": "A carboxylic acid has only one carbon substituent, so only a primary alcohol is possible."
+      }
+    ],
+    "accept": [],
+    "pattern": "LiAlH4 reduces carboxylic acids (and esters) to primary alcohols.",
+    "source": "CHM419 Question Bank p.3 Q20",
+    "check": false
+  },
+  {
+    "id": "CHM419-030",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Which functional group is NOT normally reduced by NaBH4 under mild conditions?",
+    "options": [
+      {
+        "text": "Ester.",
+        "correct": true,
+        "why": "NaBH4 reduces aldehydes, ketones and acid chlorides but is normally inert to esters in alcohol solvents."
+      },
+      {
+        "text": "Aldehyde.",
+        "correct": false,
+        "why": "Aldehydes are rapidly reduced by NaBH4 to primary alcohols."
+      },
+      {
+        "text": "Ketone.",
+        "correct": false,
+        "why": "Ketones are readily reduced by NaBH4 to secondary alcohols."
+      },
+      {
+        "text": "Acid chloride.",
+        "correct": false,
+        "why": "Acid chlorides are reactive enough to be reduced by NaBH4 in some cases."
+      }
+    ],
+    "accept": [],
+    "pattern": "NaBH4 does not normally reduce esters, carboxylic acids or amides; LiAlH4 is needed.",
+    "source": "CHM419 Question Bank p.3 Q21",
+    "check": false
+  },
+  {
+    "id": "CHM419-031",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "LiAlH4 reductions are carried out in",
+    "options": [
+      {
+        "text": "Dry ether or THF.",
+        "correct": true,
+        "why": "LiAlH4 is used in anhydrous ether solvents because it reacts violently with water and protic solvents."
+      },
+      {
+        "text": "Water.",
+        "correct": false,
+        "why": "LiAlH4 reacts violently with water, releasing H2 and destroying the reagent."
+      },
+      {
+        "text": "Methanol.",
+        "correct": false,
+        "why": "Methanol is protic and reacts with LiAlH4."
+      },
+      {
+        "text": "Dilute acid.",
+        "correct": false,
+        "why": "Acid is used only in the work-up after the reduction, not as the reaction solvent."
+      }
+    ],
+    "accept": [],
+    "pattern": "LiAlH4 (and other hydride reagents) need dry ether or THF; protic solvents quench them.",
+    "source": "CHM419 Question Bank p.3 Q22",
+    "check": false
+  },
+  {
+    "id": "CHM419-032",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "NaBH4 reductions can conveniently be carried out in",
+    "options": [
+      {
+        "text": "Methanol or ethanol.",
+        "correct": true,
+        "why": "NaBH4 is mild enough to tolerate protic alcohol solvents such as methanol or ethanol."
+      },
+      {
+        "text": "Dry ether only.",
+        "correct": false,
+        "why": "NaBH4 is not limited to dry ether; alcoholic solvents are commonly used."
+      },
+      {
+        "text": "Liquid ammonia only.",
+        "correct": false,
+        "why": "Liquid ammonia is the solvent for dissolving-metal reductions, not standard NaBH4 reductions."
+      },
+      {
+        "text": "Benzene only.",
+        "correct": false,
+        "why": "Benzene is not a typical solvent for NaBH4 reductions."
+      }
+    ],
+    "accept": [],
+    "pattern": "NaBH4 is mild and can be used in methanol or ethanol.",
+    "source": "CHM419 Question Bank p.3 Q23",
+    "check": false
+  },
+  {
+    "id": "CHM419-033",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "The product of the aldol reaction between acetone and benzaldehyde is",
+    "options": [
+      {
+        "text": "4-Hydroxy-4-phenylbutan-2-one.",
+        "correct": true,
+        "why": "Acetone enolate attacks the carbonyl carbon of benzaldehyde; the beta-hydroxy ketone product is CH3-CO-CH2-CH(OH)-Ph."
+      },
+      {
+        "text": "Benzyl alcohol.",
+        "correct": false,
+        "why": "That would require reduction of benzaldehyde, not C-C bond formation."
+      },
+      {
+        "text": "Acetophenone.",
+        "correct": false,
+        "why": "Acetophenone is a ketone with no beta-hydroxy group and does not match the aldol adduct."
+      },
+      {
+        "text": "Phenylacetic acid.",
+        "correct": false,
+        "why": "The aldol reaction gives a beta-hydroxy ketone, not a carboxylic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Aldol: acetone enolate + benzaldehyde -> 4-hydroxy-4-phenylbutan-2-one.",
+    "source": "CHM419 Question Bank p.3 Q24",
+    "check": false
+  },
+  {
+    "id": "CHM419-034",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "The molecular formula of diazomethane is",
+    "options": [
+      {
+        "text": "CH2N2.",
+        "correct": true,
+        "why": "Diazomethane consists of one CH2 unit and two N atoms: CH2N2."
+      },
+      {
+        "text": "CH3N.",
+        "correct": false,
+        "why": "This formula has only one nitrogen and is not diazomethane."
+      },
+      {
+        "text": "C2H4N2.",
+        "correct": false,
+        "why": "Diazomethane has only one carbon atom."
+      },
+      {
+        "text": "CH4N2.",
+        "correct": false,
+        "why": "Diazomethane has two hydrogens, not four."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diazomethane = CH2N2.",
+    "source": "CHM419 Question Bank p.4 Q25",
+    "check": false
+  },
+  {
+    "id": "CHM419-035",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "Diazomethane converts carboxylic acids into",
+    "options": [
+      {
+        "text": "Methyl esters.",
+        "correct": true,
+        "why": "RCOOH + CH2N2 -> RCOOCH3 + N2; diazomethane cleanly esterifies acids to methyl esters."
+      },
+      {
+        "text": "Acid chlorides.",
+        "correct": false,
+        "why": "Thionyl chloride or oxalyl chloride converts acids to acid chlorides, not diazomethane."
+      },
+      {
+        "text": "Amides.",
+        "correct": false,
+        "why": "Diazomethane adds a methyl group as an ester; it does not form amides."
+      },
+      {
+        "text": "Alcohols.",
+        "correct": false,
+        "why": "The acid is converted to an ester, not reduced to an alcohol."
+      }
+    ],
+    "accept": [],
+    "pattern": "RCOOH + CH2N2 -> RCOOCH3 + N2 (methyl ester).",
+    "source": "CHM419 Question Bank p.4 Q26",
+    "check": false
+  },
+  {
+    "id": "CHM419-036",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "Diazomethane is used in the Arndt-Eistert reaction to",
+    "options": [
+      {
+        "text": "Lengthen a carboxylic acid chain by one carbon.",
+        "correct": true,
+        "why": "The acid is converted to an acid chloride, treated with diazomethane to give a diazoketone, then the Wolff rearrangement gives a homologue one carbon longer."
+      },
+      {
+        "text": "Shorten a carboxylic acid by one carbon.",
+        "correct": false,
+        "why": "Arndt-Eistert homologation lengthens the chain; it does not shorten it."
+      },
+      {
+        "text": "Oxidise an alcohol.",
+        "correct": false,
+        "why": "The Arndt-Eistert sequence builds a longer acid; it is not an alcohol oxidation."
+      },
+      {
+        "text": "Brominate an alkene.",
+        "correct": false,
+        "why": "Bromination of alkenes uses Br2 or NBS, not diazomethane."
+      }
+    ],
+    "accept": [],
+    "pattern": "Arndt-Eistert: RCOOH -> RCH2COOH (homologation by one carbon) via diazoketone and Wolff rearrangement.",
+    "source": "CHM419 Question Bank p.4 Q27",
+    "check": false
+  },
+  {
+    "id": "CHM419-037",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "A major hazard of diazomethane is that it is",
+    "options": [
+      {
+        "text": "Toxic and explosive.",
+        "correct": true,
+        "why": "Diazomethane is a toxic, explosive (and carcinogenic) yellow gas that must be handled carefully."
+      },
+      {
+        "text": "Inert.",
+        "correct": false,
+        "why": "Diazomethane is highly reactive, not inert."
+      },
+      {
+        "text": "Non-volatile.",
+        "correct": false,
+        "why": "It is a low-boiling gas and is therefore hazardous to handle."
+      },
+      {
+        "text": "Strongly acidic.",
+        "correct": false,
+        "why": "Diazomethane is not an acid; it is a reactive diazo compound."
+      }
+    ],
+    "accept": [],
+    "pattern": "Diazomethane is toxic and explosive.",
+    "source": "CHM419 Question Bank p.4 Q28",
+    "check": false
+  },
+  {
+    "id": "CHM419-038",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "N-Bromosuccinimide (NBS) is mainly used for",
+    "options": [
+      {
+        "text": "Allylic and benzylic bromination.",
+        "correct": true,
+        "why": "NBS maintains a low concentration of Br2 and effects selective free-radical substitution at allylic and benzylic positions (Wohl-Ziegler reaction)."
+      },
+      {
+        "text": "Reduction of ketones.",
+        "correct": false,
+        "why": "Ketone reduction uses hydride reagents such as NaBH4 or LiAlH4."
+      },
+      {
+        "text": "Oxidation of alcohols.",
+        "correct": false,
+        "why": "Oxidation of alcohols uses reagents such as Cr(VI) or MnO2."
+      },
+      {
+        "text": "Formation of Grignard reagents.",
+        "correct": false,
+        "why": "Grignard formation uses Mg metal with an alkyl halide in dry ether."
+      }
+    ],
+    "accept": [],
+    "pattern": "NBS = selective allylic/benzylic bromination.",
+    "source": "CHM419 Question Bank p.4 Q29",
+    "check": false
+  },
+  {
+    "id": "CHM419-039",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "Toluene reacts with NBS (light or peroxide) to give",
+    "options": [
+      {
+        "text": "Benzyl bromide.",
+        "correct": true,
+        "why": "NBS abstracts a benzylic hydrogen by a radical pathway, giving benzyl bromide (PhCH2Br)."
+      },
+      {
+        "text": "Bromobenzene.",
+        "correct": false,
+        "why": "That would require substitution on the aromatic ring, not at the benzylic carbon."
+      },
+      {
+        "text": "Benzoic acid.",
+        "correct": false,
+        "why": "That is oxidation of the methyl group, not radical bromination."
+      },
+      {
+        "text": "Benzaldehyde.",
+        "correct": false,
+        "why": "That is partial oxidation, not bromination."
+      }
+    ],
+    "accept": [],
+    "pattern": "Toluene + NBS (light/peroxide) -> benzyl bromide (benzylic bromination).",
+    "source": "CHM419 Question Bank p.4 Q30",
+    "check": false
+  },
+  {
+    "id": "CHM419-040",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "Lithium diisopropylamide (LDA) is a",
+    "options": [
+      {
+        "text": "Strong, bulky, non-nucleophilic base.",
+        "correct": true,
+        "why": "The bulky isopropyl groups shield nitrogen, allowing strong deprotonation without nucleophilic side reactions."
+      },
+      {
+        "text": "Strong nucleophile.",
+        "correct": false,
+        "why": "Its bulk suppresses nucleophilic attack; LDA acts as a base."
+      },
+      {
+        "text": "Mild oxidising agent.",
+        "correct": false,
+        "why": "LDA is a base, not an oxidant."
+      },
+      {
+        "text": "Reducing agent for ketones.",
+        "correct": false,
+        "why": "LDA has no hydride; ketone reduction requires a hydride reagent."
+      }
+    ],
+    "accept": [],
+    "pattern": "LDA = strong, bulky, non-nucleophilic base.",
+    "source": "CHM419 Question Bank p.4 Q31",
+    "check": false
+  },
+  {
+    "id": "CHM419-041",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "LDA at low temperature is used to form",
+    "options": [
+      {
+        "text": "Kinetic enolates.",
+        "correct": true,
+        "why": "Irreversible deprotonation at the least hindered alpha position at low temperature gives the kinetic enolate."
+      },
+      {
+        "text": "Thermodynamic enolates only.",
+        "correct": false,
+        "why": "Thermodynamic enolates are favoured by equilibrating conditions, not LDA at low temperature."
+      },
+      {
+        "text": "Grignard reagents.",
+        "correct": false,
+        "why": "LDA is a base; it does not contain magnesium or form Grignard reagents."
+      },
+      {
+        "text": "Acid chlorides.",
+        "correct": false,
+        "why": "Acid chlorides are made with reagents such as SOCl2, not LDA."
+      }
+    ],
+    "accept": [],
+    "pattern": "LDA at low temperature -> kinetic enolate.",
+    "source": "CHM419 Question Bank p.4 Q32",
+    "check": false
+  },
+  {
+    "id": "CHM419-042",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "LDA is prepared from diisopropylamine and",
+    "options": [
+      {
+        "text": "n-Butyllithium.",
+        "correct": true,
+        "why": "n-BuLi deprotonates diisopropylamine to generate lithium diisopropylamide."
+      },
+      {
+        "text": "Sodium chloride.",
+        "correct": false,
+        "why": "NaCl is an unreactive salt and would not deprotonate the amine."
+      },
+      {
+        "text": "Hydrochloric acid.",
+        "correct": false,
+        "why": "HCl is an acid; it would protonate the amine rather than deprotonate it."
+      },
+      {
+        "text": "Magnesium.",
+        "correct": false,
+        "why": "Magnesium metal does not deprotonate diisopropylamine to give LDA."
+      }
+    ],
+    "accept": [],
+    "pattern": "LDA is made by treating diisopropylamine with n-BuLi.",
+    "source": "CHM419 Question Bank p.4 Q33",
+    "check": false
+  },
+  {
+    "id": "CHM419-043",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "A hard nucleophile has",
+    "options": [
+      {
+        "text": "High charge density and low polarizability.",
+        "correct": true,
+        "why": "Hard nucleophiles are small with a concentrated, tightly held charge."
+      },
+      {
+        "text": "Low charge density and high polarizability.",
+        "correct": false,
+        "why": "Those are the characteristics of a soft nucleophile."
+      },
+      {
+        "text": "A large atomic radius.",
+        "correct": false,
+        "why": "A large radius gives a diffuse, polarizable (soft) nucleophile."
+      },
+      {
+        "text": "An easily distorted electron cloud.",
+        "correct": false,
+        "why": "An easily distorted cloud means high polarizability, characteristic of soft nucleophiles."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hard nucleophile = high charge density, low polarizability.",
+    "source": "CHM419 Question Bank p.4 Q34",
+    "check": false
+  },
+  {
+    "id": "CHM419-044",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "A soft nucleophile has",
+    "options": [
+      {
+        "text": "Low charge density and high polarizability.",
+        "correct": true,
+        "why": "Soft nucleophiles are larger with a diffuse charge and an easily distorted electron cloud."
+      },
+      {
+        "text": "High charge density and low polarizability.",
+        "correct": false,
+        "why": "Those are the characteristics of a hard nucleophile."
+      },
+      {
+        "text": "A very small size.",
+        "correct": false,
+        "why": "Small size concentrates charge, making a nucleophile hard."
+      },
+      {
+        "text": "No lone pair.",
+        "correct": false,
+        "why": "A nucleophile needs a lone pair or polarizable electron source to donate."
+      }
+    ],
+    "accept": [],
+    "pattern": "Soft nucleophile = low charge density, high polarizability.",
+    "source": "CHM419 Question Bank p.4 Q35",
+    "check": false
+  },
+  {
+    "id": "CHM419-045",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "Which of these is a soft nucleophile?",
+    "options": [
+      {
+        "text": "RS-.",
+        "correct": true,
+        "why": "The large thiolate sulfur has a diffuse, polarizable negative charge, making RS- soft."
+      },
+      {
+        "text": "F-.",
+        "correct": false,
+        "why": "Fluoride is small with high charge density and is hard."
+      },
+      {
+        "text": "OH-.",
+        "correct": false,
+        "why": "Hydroxide has a small, tightly charged oxygen and is hard."
+      },
+      {
+        "text": "RO-.",
+        "correct": false,
+        "why": "Alkoxide oxygen is small with high charge density and is hard."
+      }
+    ],
+    "accept": [],
+    "pattern": "Soft nucleophile example: RS-.",
+    "source": "CHM419 Question Bank p.5 Q36",
+    "check": false
+  },
+  {
+    "id": "CHM419-046",
+    "topic": "hard and soft nucleophiles",
+    "type": "mcq",
+    "question": "Which of these is a hard nucleophile?",
+    "options": [
+      {
+        "text": "RLi (organolithium).",
+        "correct": true,
+        "why": "A carbanion-like organolithium has a compact, high-charge-density carbon and is hard."
+      },
+      {
+        "text": "RS-.",
+        "correct": false,
+        "why": "Thiolate is large and polarizable, so it is soft."
+      },
+      {
+        "text": "R2CuLi.",
+        "correct": false,
+        "why": "Gilman cuprates are soft nucleophiles used for 1,4-conjugate addition."
+      },
+      {
+        "text": "I-.",
+        "correct": false,
+        "why": "Iodide is large and highly polarizable, so it is soft."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hard nucleophile example: RLi.",
+    "source": "CHM419 Question Bank p.5 Q37",
+    "check": false
+  },
+  {
+    "id": "CHM419-047",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "In an alpha,beta-unsaturated carbonyl compound, the hard electrophilic centre is the",
+    "options": [
+      {
+        "text": "Carbonyl carbon.",
+        "correct": true,
+        "why": "The carbonyl carbon carries a high localized positive charge and is the hard electrophilic site."
+      },
+      {
+        "text": "Beta-carbon.",
+        "correct": false,
+        "why": "The beta-carbon is the soft electrophilic site."
+      },
+      {
+        "text": "Alpha-carbon.",
+        "correct": false,
+        "why": "The alpha-carbon is not the main electrophilic centre."
+      },
+      {
+        "text": "Oxygen lone pair.",
+        "correct": false,
+        "why": "A lone pair is a nucleophilic/electron-pair site, not an electrophilic carbon."
+      }
+    ],
+    "accept": [],
+    "pattern": "Enone: carbonyl carbon = hard electrophile; beta-carbon = soft electrophile.",
+    "source": "CHM419 Question Bank p.5 Q38",
+    "check": false
+  },
+  {
+    "id": "CHM419-048",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "In an alpha,beta-unsaturated carbonyl compound, the soft electrophilic centre is the",
+    "options": [
+      {
+        "text": "Beta-carbon.",
+        "correct": true,
+        "why": "The beta-carbon has a lower charge density and a low-lying LUMO, making it the soft electrophilic site."
+      },
+      {
+        "text": "Carbonyl carbon.",
+        "correct": false,
+        "why": "The carbonyl carbon is the hard electrophilic site."
+      },
+      {
+        "text": "Carbonyl oxygen.",
+        "correct": false,
+        "why": "The carbonyl oxygen carries partial negative charge and is nucleophilic."
+      },
+      {
+        "text": "Methyl carbon only.",
+        "correct": false,
+        "why": "The soft electrophilic centre is the beta-carbon of the conjugated enone."
+      }
+    ],
+    "accept": [],
+    "pattern": "Enone: soft electrophile = beta-carbon.",
+    "source": "CHM419 Question Bank p.5 Q39",
+    "check": false
+  },
+  {
+    "id": "CHM419-049",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Hard nucleophiles attack an enone mainly by",
+    "options": [
+      {
+        "text": "1,2-Addition.",
+        "correct": true,
+        "why": "Hard nucleophiles react under charge control at the hard carbonyl carbon, giving 1,2-addition."
+      },
+      {
+        "text": "1,4-Addition.",
+        "correct": false,
+        "why": "1,4-conjugate addition is favoured by soft nucleophiles."
+      },
+      {
+        "text": "Radical addition.",
+        "correct": false,
+        "why": "This is a polar ionic addition, not a radical process."
+      },
+      {
+        "text": "No addition.",
+        "correct": false,
+        "why": "Hard nucleophiles such as Grignards readily add to the carbonyl."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hard nucleophile + enone -> 1,2-addition.",
+    "source": "CHM419 Question Bank p.5 Q40",
+    "check": false
+  },
+  {
+    "id": "CHM419-050",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Soft nucleophiles attack an enone mainly by",
+    "options": [
+      {
+        "text": "1,4-Addition (conjugate addition).",
+        "correct": true,
+        "why": "Soft nucleophiles react under orbital control at the soft beta-carbon, giving conjugate 1,4-addition."
+      },
+      {
+        "text": "1,2-Addition.",
+        "correct": false,
+        "why": "1,2-addition at the hard carbonyl carbon is favoured by hard nucleophiles."
+      },
+      {
+        "text": "Elimination.",
+        "correct": false,
+        "why": "Soft nucleophiles add to the beta-carbon rather than eliminating."
+      },
+      {
+        "text": "Oxidation.",
+        "correct": false,
+        "why": "Nucleophilic addition is not an oxidation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Soft nucleophile + enone -> 1,4-conjugate addition.",
+    "source": "CHM419 Question Bank p.5 Q41",
+    "check": false
+  },
+  {
+    "id": "CHM419-051",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Gilman reagents (R2CuLi) add to alpha,beta-unsaturated ketones by",
+    "options": [
+      {
+        "text": "1,4-Addition.",
+        "correct": true,
+        "why": "Cuprates are soft nucleophiles and deliver the alkyl group to the soft beta-carbon (conjugate addition)."
+      },
+      {
+        "text": "1,2-Addition.",
+        "correct": false,
+        "why": "Gilman reagents typically do not add 1,2 to enones; they favour 1,4-addition."
+      },
+      {
+        "text": "Reduction.",
+        "correct": false,
+        "why": "Cuprates transfer an alkyl group to form a C-C bond; they are not simple reducing agents here."
+      },
+      {
+        "text": "Elimination.",
+        "correct": false,
+        "why": "The product is a beta-alkylated ketone after work-up, not an elimination product."
+      }
+    ],
+    "accept": [],
+    "pattern": "Gilman cuprate + enone -> 1,4-conjugate addition.",
+    "source": "CHM419 Question Bank p.5 Q42",
+    "check": false
+  },
+  {
+    "id": "CHM419-052",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "The HSAB principle says that",
+    "options": [
+      {
+        "text": "Hard prefers hard and soft prefers soft.",
+        "correct": true,
+        "why": "Hard-hard and soft-soft interactions are electrostatically/orbitally matched and therefore favoured."
+      },
+      {
+        "text": "Hard prefers soft.",
+        "correct": false,
+        "why": "Hard-soft combinations are mismatched and less favourable."
+      },
+      {
+        "text": "Soft prefers hard.",
+        "correct": false,
+        "why": "Soft-hard combinations are mismatched and less favourable."
+      },
+      {
+        "text": "Size has no effect on reactivity.",
+        "correct": false,
+        "why": "Size and polarizability strongly influence hard/soft behaviour."
+      }
+    ],
+    "accept": [],
+    "pattern": "HSAB: hard prefers hard; soft prefers soft.",
+    "source": "CHM419 Question Bank p.5 Q43",
+    "check": false
+  },
+  {
+    "id": "CHM419-053",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "The Luche reduction uses",
+    "options": [
+      {
+        "text": "NaBH4 with CeCl3 in methanol.",
+        "correct": true,
+        "why": "Ce(III) coordinates the carbonyl oxygen and activates it toward 1,2-hydride reduction."
+      },
+      {
+        "text": "LiAlH4 in ether.",
+        "correct": false,
+        "why": "LiAlH4 is not part of the Luche system."
+      },
+      {
+        "text": "H2CrO4.",
+        "correct": false,
+        "why": "Jones reagent is an oxidant, not a reducing system."
+      },
+      {
+        "text": "MnO2 in acetone.",
+        "correct": false,
+        "why": "MnO2 is an oxidant for allylic/benzylic alcohols."
+      }
+    ],
+    "accept": [],
+    "pattern": "Luche reduction = NaBH4 + CeCl3 in methanol.",
+    "source": "CHM419 Question Bank p.5 Q44",
+    "check": false
+  },
+  {
+    "id": "CHM419-054",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "Luche reduction of an alpha,beta-unsaturated ketone gives mainly",
+    "options": [
+      {
+        "text": "An allylic alcohol.",
+        "correct": true,
+        "why": "Ce(III) promotes selective 1,2-reduction of the carbonyl while leaving the alkene intact, giving an allylic alcohol."
+      },
+      {
+        "text": "A saturated ketone.",
+        "correct": false,
+        "why": "Luche reduction reduces the carbonyl; it does not yield a saturated ketone."
+      },
+      {
+        "text": "A saturated alcohol.",
+        "correct": false,
+        "why": "The carbon-carbon double bond is retained in the Luche reduction."
+      },
+      {
+        "text": "A diol.",
+        "correct": false,
+        "why": "Only the carbonyl is reduced; a diol would require additional hydroxylation."
+      }
+    ],
+    "accept": [],
+    "pattern": "Luche reduction of enone -> allylic alcohol (1,2-reduction only).",
+    "source": "CHM419 Question Bank p.6 Q45",
+    "check": false
+  },
+  {
+    "id": "CHM419-055",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "SeO2 with t-BuOOH oxidises alkenes at the",
+    "options": [
+      {
+        "text": "Allylic position.",
+        "correct": true,
+        "why": "SeO2 performs allylic hydroxylation/oxidation via an ene reaction and sigmatropic rearrangement."
+      },
+      {
+        "text": "Vinylic carbon only.",
+        "correct": false,
+        "why": "SeO2 attacks the allylic C-H bond, not the vinylic carbon."
+      },
+      {
+        "text": "Terminal methyl of an alkane.",
+        "correct": false,
+        "why": "Unactivated alkanes are not oxidised selectively by SeO2."
+      },
+      {
+        "text": "Aromatic ring.",
+        "correct": false,
+        "why": "Aromatic rings are not the target of allylic oxidation."
+      }
+    ],
+    "accept": [],
+    "pattern": "SeO2/t-BuOOH = allylic oxidation of alkenes.",
+    "source": "CHM419 Question Bank p.6 Q46",
+    "check": false
+  },
+  {
+    "id": "CHM419-056",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "The Riley oxidation with SeO2 converts the alpha-CH2 of a ketone into a",
+    "options": [
+      {
+        "text": "1,2-Dicarbonyl group.",
+        "correct": true,
+        "why": "SeO2 oxidises the alpha-carbon of a carbonyl to give an alpha-dicarbonyl (e.g. a diketone or keto aldehyde)."
+      },
+      {
+        "text": "Alkene.",
+        "correct": false,
+        "why": "SeO2 is an oxidant, not a dehydration reagent."
+      },
+      {
+        "text": "Alcohol.",
+        "correct": false,
+        "why": "The alpha position is oxidised to a carbonyl, not an alcohol."
+      },
+      {
+        "text": "Carboxylic acid.",
+        "correct": false,
+        "why": "Oxidation stops at the 1,2-dicarbonyl stage under these conditions."
+      }
+    ],
+    "accept": [],
+    "pattern": "Riley oxidation (SeO2): alpha-CH2 of a ketone -> 1,2-dicarbonyl.",
+    "source": "CHM419 Question Bank p.6 Q47",
+    "check": false
+  },
+  {
+    "id": "CHM419-057",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "MnO2 in acetone selectively oxidises",
+    "options": [
+      {
+        "text": "Allylic and benzylic alcohols.",
+        "correct": true,
+        "why": "Activated MnO2 is selective for allylic and benzylic alcohols, converting them to the corresponding carbonyl compounds."
+      },
+      {
+        "text": "All alcohols equally.",
+        "correct": false,
+        "why": "Saturated aliphatic alcohols are left largely untouched by MnO2."
+      },
+      {
+        "text": "Alkenes.",
+        "correct": false,
+        "why": "MnO2 oxidises the alcohol carbon; it does not epoxidise alkenes here."
+      },
+      {
+        "text": "Alkanes.",
+        "correct": false,
+        "why": "Unactivated alkanes are not oxidised by MnO2 under these conditions."
+      }
+    ],
+    "accept": [],
+    "pattern": "MnO2/acetone = selective oxidation of allylic and benzylic alcohols.",
+    "source": "CHM419 Question Bank p.6 Q48",
+    "check": false
+  },
+  {
+    "id": "CHM419-058",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "H2CrO4 (Jones reagent) oxidises a primary alcohol to a",
+    "options": [
+      {
+        "text": "Carboxylic acid.",
+        "correct": true,
+        "why": "Jones oxidation of a primary alcohol proceeds through the aldehyde to the carboxylic acid."
+      },
+      {
+        "text": "Alkane.",
+        "correct": false,
+        "why": "Chromium(VI) is an oxidant and cannot reduce an alcohol to an alkane."
+      },
+      {
+        "text": "Ether.",
+        "correct": false,
+        "why": "Jones oxidation oxidises the alcohol carbon rather than forming an ether."
+      },
+      {
+        "text": "Alkene.",
+        "correct": false,
+        "why": "Dehydration to an alkene requires acid and heat, not Jones reagent."
+      }
+    ],
+    "accept": [],
+    "pattern": "Jones reagent (H2CrO4): primary alcohol -> carboxylic acid.",
+    "source": "CHM419 Question Bank p.6 Q49",
+    "check": false
+  },
+  {
+    "id": "CHM419-059",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "H2CrO4 oxidises a secondary alcohol to a",
+    "options": [
+      {
+        "text": "Ketone.",
+        "correct": true,
+        "why": "A secondary alcohol has one hydrogen on the carbinol carbon, so oxidation stops at the ketone."
+      },
+      {
+        "text": "Aldehyde.",
+        "correct": false,
+        "why": "An aldehyde comes from a primary alcohol, not a secondary alcohol."
+      },
+      {
+        "text": "Carboxylic acid.",
+        "correct": false,
+        "why": "A secondary alcohol cannot be oxidised to an acid without C-C cleavage."
+      },
+      {
+        "text": "Alkane.",
+        "correct": false,
+        "why": "Oxidation removes hydrogen and adds oxygen; it does not give an alkane."
+      }
+    ],
+    "accept": [],
+    "pattern": "Jones reagent (H2CrO4): secondary alcohol -> ketone.",
+    "source": "CHM419 Question Bank p.6 Q50",
+    "check": false
+  },
+  {
+    "id": "CHM419-060",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "SOCl2 converts a carboxylic acid into an",
+    "options": [
+      {
+        "text": "Acid chloride.",
+        "correct": true,
+        "why": "SOCl2 replaces the OH of the carboxylic acid with Cl, giving RCOCl and SO2 + HCl."
+      },
+      {
+        "text": "Alcohol.",
+        "correct": false,
+        "why": "SOCl2 is a chlorinating/dehydrating agent, not a reducing agent for acids."
+      },
+      {
+        "text": "Aldehyde.",
+        "correct": false,
+        "why": "SOCl2 does not reduce the acid to an aldehyde."
+      },
+      {
+        "text": "Alkane.",
+        "correct": false,
+        "why": "The product retains the carbonyl group and gains Cl; it is not an alkane."
+      }
+    ],
+    "accept": [],
+    "pattern": "RCOOH + SOCl2 -> RCOCl + SO2 + HCl.",
+    "source": "CHM419 Question Bank p.6 Q51",
+    "check": false
+  },
+  {
+    "id": "CHM419-061",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "An acid chloride reacts with CH3OH to give a",
+    "options": [
+      {
+        "text": "Methyl ester.",
+        "correct": true,
+        "why": "Methanol attacks the acyl chloride, and loss of HCl gives the methyl ester RCOOCH3."
+      },
+      {
+        "text": "Amide.",
+        "correct": false,
+        "why": "An amide requires ammonia or an amine, not methanol."
+      },
+      {
+        "text": "Acid anhydride.",
+        "correct": false,
+        "why": "Anhydrides form from two acid units, not from methanol."
+      },
+      {
+        "text": "Ketone.",
+        "correct": false,
+        "why": "The product is an ester; acid chlorides with alcohols do not give ketones."
+      }
+    ],
+    "accept": [],
+    "pattern": "RCOCl + CH3OH -> RCOOCH3 + HCl (methyl ester).",
+    "source": "CHM419 Question Bank p.6 Q52",
+    "check": false
+  },
+  {
+    "id": "CHM419-062",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "The haloform reaction (NaOCl) converts a methyl ketone into a",
+    "options": [
+      {
+        "text": "Carboxylate and a haloform.",
+        "correct": true,
+        "why": "NaOCl trihalogenates the methyl group of RCOCH3, and cleavage gives RCOO- plus CHX3 (haloform)."
+      },
+      {
+        "text": "Secondary alcohol.",
+        "correct": false,
+        "why": "The haloform reaction is an oxidation/cleavage, not a reduction to an alcohol."
+      },
+      {
+        "text": "Alkene.",
+        "correct": false,
+        "why": "The reaction cleaves the C-C bond; it does not form an alkene."
+      },
+      {
+        "text": "Ether.",
+        "correct": false,
+        "why": "No ether is formed in the haloform reaction."
+      }
+    ],
+    "accept": [],
+    "pattern": "Methyl ketone + NaOCl -> carboxylate + haloform (CHX3).",
+    "source": "CHM419 Question Bank p.6 Q53",
+    "check": false
+  },
+  {
+    "id": "CHM419-063",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Which of these is an importance of synthesis?",
+    "options": [
+      {
+        "text": "Production of drugs, dyes and polymers.",
+        "correct": true,
+        "why": "Organic synthesis makes biologically active drugs, dyes, polymers and other useful materials from simple starting materials."
+      },
+      {
+        "text": "Destruction of natural products.",
+        "correct": false,
+        "why": "Synthesis builds molecules; it is not a destruction process."
+      },
+      {
+        "text": "Reduction of knowledge.",
+        "correct": false,
+        "why": "Synthesis advances and tests chemical knowledge rather than reducing it."
+      },
+      {
+        "text": "Production of only inorganic salts.",
+        "correct": false,
+        "why": "Organic synthesis targets organic compounds, not only inorganic salts."
+      }
+    ],
+    "accept": [],
+    "pattern": "Importance of synthesis: making drugs, dyes, polymers and other useful compounds.",
+    "source": "CHM419 Question Bank p.6 Q54",
+    "check": false
+  },
+  {
+    "id": "CHM419-064",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "In a linear synthesis, the target is made by",
+    "options": [
+      {
+        "text": "Step-by-step conversion from a single starting material.",
+        "correct": true,
+        "why": "A linear synthesis builds the target in one sequential chain of steps from one starting compound."
+      },
+      {
+        "text": "Joining several separately made fragments.",
+        "correct": false,
+        "why": "That describes convergent synthesis."
+      },
+      {
+        "text": "A one-step reaction only.",
+        "correct": false,
+        "why": "Linear synthesis can involve many sequential steps."
+      },
+      {
+        "text": "Random mixing of reagents.",
+        "correct": false,
+        "why": "Synthesis is planned and controlled, not random."
+      }
+    ],
+    "accept": [],
+    "pattern": "Linear synthesis = sequential conversion from a single starting material.",
+    "source": "CHM419 Question Bank p.7 Q55",
+    "check": false
+  },
+  {
+    "id": "CHM419-065",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "In a convergent synthesis, the target is made by",
+    "options": [
+      {
+        "text": "Joining separately prepared fragments.",
+        "correct": true,
+        "why": "Separate fragments are prepared in parallel and coupled near the end, reducing the longest linear sequence."
+      },
+      {
+        "text": "One long chain of steps from one compound.",
+        "correct": false,
+        "why": "That is a linear synthesis."
+      },
+      {
+        "text": "A single-step reaction.",
+        "correct": false,
+        "why": "Convergent synthesis involves preparing fragments and then coupling them."
+      },
+      {
+        "text": "Breaking a large natural product.",
+        "correct": false,
+        "why": "That is degradation, not convergent synthesis."
+      }
+    ],
+    "accept": [],
+    "pattern": "Convergent synthesis = join separately prepared fragments near the end.",
+    "source": "CHM419 Question Bank p.7 Q56",
+    "check": false
+  },
+  {
+    "id": "CHM419-066",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Making a compound from a naturally occurring advanced intermediate is called",
+    "options": [
+      {
+        "text": "Semisynthesis.",
+        "correct": true,
+        "why": "Semisynthesis (partial synthesis) starts from a complex natural precursor and finishes the target in a few steps."
+      },
+      {
+        "text": "Total synthesis.",
+        "correct": false,
+        "why": "Total synthesis builds the target entirely from simple, available starting materials."
+      },
+      {
+        "text": "Linear degradation.",
+        "correct": false,
+        "why": "Degradation breaks a molecule down; it does not make the target."
+      },
+      {
+        "text": "Retrosynthesis.",
+        "correct": false,
+        "why": "Retrosynthesis is backward planning on paper, not a bench synthesis."
+      }
+    ],
+    "accept": [],
+    "pattern": "Semisynthesis (partial synthesis) starts from a natural advanced intermediate.",
+    "source": "CHM419 Question Bank p.7 Q57",
+    "check": false
+  },
+  {
+    "id": "CHM419-067",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Reaction of one functional group in the presence of another is called",
+    "options": [
+      {
+        "text": "Chemoselectivity.",
+        "correct": true,
+        "why": "Chemoselectivity is the preference for one functional group to react while others remain unaffected."
+      },
+      {
+        "text": "Regioselectivity.",
+        "correct": false,
+        "why": "Regioselectivity is preference for one position over another."
+      },
+      {
+        "text": "Stereoselectivity.",
+        "correct": false,
+        "why": "Stereoselectivity is preference for one stereoisomer over another."
+      },
+      {
+        "text": "Enantiospecificity.",
+        "correct": false,
+        "why": "Enantiospecificity refers to one enantiomer reacting in a stereospecific manner."
+      }
+    ],
+    "accept": [],
+    "pattern": "Chemoselectivity = which functional group reacts.",
+    "source": "CHM419 Question Bank p.7 Q58",
+    "check": false
+  },
+  {
+    "id": "CHM419-068",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Preference for reaction at one position over another is called",
+    "options": [
+      {
+        "text": "Regioselectivity.",
+        "correct": true,
+        "why": "Regioselectivity describes preferential bond formation or reaction at one site over another."
+      },
+      {
+        "text": "Chemoselectivity.",
+        "correct": false,
+        "why": "Chemoselectivity concerns which functional group reacts."
+      },
+      {
+        "text": "Stereoselectivity.",
+        "correct": false,
+        "why": "Stereoselectivity concerns which stereoisomer is formed."
+      },
+      {
+        "text": "Isomerisation.",
+        "correct": false,
+        "why": "Isomerisation is a rearrangement, not positional selectivity."
+      }
+    ],
+    "accept": [],
+    "pattern": "Regioselectivity = preference for one position over another.",
+    "source": "CHM419 Question Bank p.7 Q59",
+    "check": false
+  },
+  {
+    "id": "CHM419-069",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Preferential formation of one stereoisomer over another is called",
+    "options": [
+      {
+        "text": "Stereoselectivity.",
+        "correct": true,
+        "why": "Stereoselectivity is the preferential formation of one stereoisomer over another."
+      },
+      {
+        "text": "Regioselectivity.",
+        "correct": false,
+        "why": "Regioselectivity concerns reaction position, not 3D stereochemistry."
+      },
+      {
+        "text": "Chemoselectivity.",
+        "correct": false,
+        "why": "Chemoselectivity concerns functional group choice."
+      },
+      {
+        "text": "Polymerisation.",
+        "correct": false,
+        "why": "Polymerisation is formation of a polymer, not stereochemical preference."
+      }
+    ],
+    "accept": [],
+    "pattern": "Stereoselectivity = preference for one stereoisomer.",
+    "source": "CHM419 Question Bank p.7 Q60",
+    "check": false
+  },
+  {
+    "id": "CHM419-070",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Synthesis of a compound entirely from simple, readily available starting materials is called",
+    "options": [
+      {
+        "text": "Total synthesis.",
+        "correct": true,
+        "why": "Total synthesis constructs the target completely from simple, commercially available starting materials."
+      },
+      {
+        "text": "Semisynthesis.",
+        "correct": false,
+        "why": "Semisynthesis starts from a complex natural product precursor."
+      },
+      {
+        "text": "Degradation.",
+        "correct": false,
+        "why": "Degradation breaks a larger molecule down to a simpler one."
+      },
+      {
+        "text": "Purification.",
+        "correct": false,
+        "why": "Purification separates impurities; it does not build a molecule."
+      }
+    ],
+    "accept": [],
+    "pattern": "Total synthesis = build target from simple available starting materials.",
+    "source": "CHM419 Question Bank p.7 Q61",
+    "check": false
+  },
+  {
+    "id": "CHM419-071",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Which of these is a common challenge when planning a synthesis?",
+    "options": [
+      {
+        "text": "Controlling selectivity.",
+        "correct": true,
+        "why": "Chemoselectivity, regioselectivity and stereoselectivity must all be controlled in a planned synthesis."
+      },
+      {
+        "text": "Naming the solvent.",
+        "correct": false,
+        "why": "Solvent names are descriptive; they are not a synthetic selectivity challenge."
+      },
+      {
+        "text": "Choosing the flask colour.",
+        "correct": false,
+        "why": "Glassware colour is irrelevant to chemical planning."
+      },
+      {
+        "text": "Writing the molecular mass.",
+        "correct": false,
+        "why": "Molecular mass is a property, not a planning challenge."
+      }
+    ],
+    "accept": [],
+    "pattern": "Main synthetic challenges: chemoselectivity, regioselectivity, stereoselectivity.",
+    "source": "CHM419 Question Bank p.7 Q62",
+    "check": false
+  },
+  {
+    "id": "CHM419-072",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "The overall yield of a two-step linear synthesis with 80% yield per step is",
+    "options": [
+      {
+        "text": "64%.",
+        "correct": true,
+        "why": "Overall yield = 0.80 x 0.80 = 0.64 = 64%."
+      },
+      {
+        "text": "80%.",
+        "correct": false,
+        "why": "That is the yield of one step; the overall yield multiplies the two step yields."
+      },
+      {
+        "text": "160%.",
+        "correct": false,
+        "why": "Yields cannot multiply to more than 100%; 0.80 x 0.80 is 0.64."
+      },
+      {
+        "text": "40%.",
+        "correct": false,
+        "why": "That would be 0.80 / 2, not the product 0.80 x 0.80."
+      }
+    ],
+    "accept": [],
+    "pattern": "Overall yield = (step yield)^number of steps; 0.80^2 = 64%.",
+    "source": "CHM419 Question Bank p.8 Q63",
+    "check": false
+  },
+  {
+    "id": "CHM419-073",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "A protecting group is used to",
+    "options": [
+      {
+        "text": "Temporarily mask a reactive functional group.",
+        "correct": true,
+        "why": "A protecting group blocks a reactive site during reactions elsewhere, then is removed later."
+      },
+      {
+        "text": "Permanently destroy a functional group.",
+        "correct": false,
+        "why": "Protection is reversible; the group is restored on deprotection."
+      },
+      {
+        "text": "Increase the boiling point of a solvent.",
+        "correct": false,
+        "why": "That is a physical effect, not the purpose of a protecting group."
+      },
+      {
+        "text": "Catalyse every step.",
+        "correct": false,
+        "why": "Protecting groups are stoichiometric masks, not catalysts."
+      }
+    ],
+    "accept": [],
+    "pattern": "Protecting group = temporary mask for a reactive functional group.",
+    "source": "CHM419 Question Bank p.8 Q64",
+    "check": false
+  },
+  {
+    "id": "CHM419-074",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "A common protecting group for aldehydes and ketones is a",
+    "options": [
+      {
+        "text": "Cyclic acetal.",
+        "correct": true,
+        "why": "Acetals (e.g. 1,3-dioxolanes from ethylene glycol) protect carbonyls against bases, nucleophiles and hydrides."
+      },
+      {
+        "text": "Nitro group.",
+        "correct": false,
+        "why": "A nitro group is not a carbonyl protecting group."
+      },
+      {
+        "text": "Carboxylate salt.",
+        "correct": false,
+        "why": "A carboxylate salt does not protect a carbonyl reversibly."
+      },
+      {
+        "text": "Quaternary salt.",
+        "correct": false,
+        "why": "Quaternary ammonium salts are not carbonyl protecting groups."
+      }
+    ],
+    "accept": [],
+    "pattern": "Carbonyl protection: cyclic acetal (1,3-dioxolane) from ethylene glycol + acid.",
+    "source": "CHM419 Question Bank p.8 Q65",
+    "check": false
+  },
+  {
+    "id": "CHM419-075",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "An important feature of a good protecting group is that it is",
+    "options": [
+      {
+        "text": "Easy to add and remove selectively.",
+        "correct": true,
+        "why": "A good protecting group goes on selectively and comes off under mild conditions that leave the rest of the molecule intact."
+      },
+      {
+        "text": "Impossible to remove.",
+        "correct": false,
+        "why": "If it cannot be removed, the original functional group cannot be recovered."
+      },
+      {
+        "text": "Reactive towards every reagent.",
+        "correct": false,
+        "why": "It must be stable to the reagents used while protected."
+      },
+      {
+        "text": "Explosive.",
+        "correct": false,
+        "why": "Safety hazards are undesirable, not a feature of a good protecting group."
+      }
+    ],
+    "accept": [],
+    "pattern": "Good protecting group = easy selective attachment and selective removal.",
+    "source": "CHM419 Question Bank p.8 Q66",
+    "check": false
+  },
+  {
+    "id": "CHM419-076",
+    "topic": "synthesis strategy and classification",
+    "type": "mcq",
+    "question": "Reversal of the normal polarity of a functional group is known as",
+    "options": [
+      {
+        "text": "Umpolung.",
+        "correct": true,
+        "why": "Umpolung reverses the usual donor/acceptor polarity of a functional group, e.g. acyl anion equivalents."
+      },
+      {
+        "text": "Racemisation.",
+        "correct": false,
+        "why": "Racemisation converts an enantiomer to a racemic mixture, not a polarity reversal."
+      },
+      {
+        "text": "Tautomerism.",
+        "correct": false,
+        "why": "Tautomerism is proton shift between structures, not polarity inversion."
+      },
+      {
+        "text": "Annulation.",
+        "correct": false,
+        "why": "Annulation builds a ring onto another ring system."
+      }
+    ],
+    "accept": [],
+    "pattern": "Umpolung = reversal of normal polarity (e.g. d1 acyl anion equivalent).",
+    "source": "CHM419 Question Bank p.8 Q67",
+    "check": false
+  },
+  {
+    "id": "CHM419-077",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "Chlorination of methane proceeds by",
+    "options": [
+      {
+        "text": "A free radical chain mechanism.",
+        "correct": true,
+        "why": "UV light initiates chlorine radicals, which abstract H from methane and propagate the substitution chain."
+      },
+      {
+        "text": "An SN1 mechanism.",
+        "correct": false,
+        "why": "Methane does not form a stable carbocation for SN1 substitution."
+      },
+      {
+        "text": "Electrophilic aromatic substitution.",
+        "correct": false,
+        "why": "Methane has no aromatic ring."
+      },
+      {
+        "text": "An aldol reaction.",
+        "correct": false,
+        "why": "An aldol reaction requires carbonyl compounds."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH4 + Cl2/UV proceeds by a free-radical chain mechanism.",
+    "source": "CHM419 Question Bank p.8 Q68",
+    "check": false
+  },
+  {
+    "id": "CHM419-078",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "The first step in building a two-carbon compound from methane is often to",
+    "options": [
+      {
+        "text": "Halogenate methane, then couple by the Wurtz reaction.",
+        "correct": true,
+        "why": "Chlorination gives CH3Cl, which can be coupled with sodium to give ethane."
+      },
+      {
+        "text": "Reduce methane with LiAlH4.",
+        "correct": false,
+        "why": "Methane is already fully reduced; LiAlH4 does not homologate it."
+      },
+      {
+        "text": "Treat methane with NaBH4.",
+        "correct": false,
+        "why": "NaBH4 reduces carbonyls and does not couple methane."
+      },
+      {
+        "text": "Distil methane with zinc dust.",
+        "correct": false,
+        "why": "Distillation is a physical separation and Zn does not couple methane this way."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH4 -> CH3Cl (halogenation) -> C2H6 (Wurtz coupling).",
+    "source": "CHM419 Question Bank p.8 Q69",
+    "check": false
+  },
+  {
+    "id": "CHM419-079",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "The product of CH3MgBr with CO2 followed by acidic work-up is",
+    "options": [
+      {
+        "text": "Ethanoic acid.",
+        "correct": true,
+        "why": "CH3MgBr adds to CO2 to give CH3COOMgBr; acid work-up gives CH3COOH (ethanoic acid)."
+      },
+      {
+        "text": "Methanol.",
+        "correct": false,
+        "why": "CO2 introduces a carbonyl carbon to give a carboxylic acid, not methanol."
+      },
+      {
+        "text": "Propanoic acid.",
+        "correct": false,
+        "why": "Propanoic acid requires a two-carbon Grignard (C2H5MgX), not CH3MgBr."
+      },
+      {
+        "text": "Ethanal.",
+        "correct": false,
+        "why": "The product is a carboxylic acid, not an aldehyde."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH3MgBr + CO2 -> CH3COOMgBr --(H3O+)--> CH3COOH (ethanoic acid).",
+    "source": "CHM419 Question Bank p.8 Q70",
+    "check": false
+  },
+  {
+    "id": "CHM419-080",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "Propanoic acid can be prepared by carboxylating which Grignard reagent?",
+    "options": [
+      {
+        "text": "CH3CH2MgBr.",
+        "correct": true,
+        "why": "Carboxylation of the two-carbon Grignard CH3CH2MgBr adds CO2 to form CH3CH2COOH."
+      },
+      {
+        "text": "CH3MgBr.",
+        "correct": false,
+        "why": "This one-carbon Grignard gives ethanoic acid (CH3COOH)."
+      },
+      {
+        "text": "CH3CH2CH2MgBr.",
+        "correct": false,
+        "why": "This three-carbon Grignard gives butanoic acid (C4)."
+      },
+      {
+        "text": "CH3MgI.",
+        "correct": false,
+        "why": "This one-carbon Grignard also gives ethanoic acid, not propanoic acid."
+      }
+    ],
+    "accept": [],
+    "pattern": "Propanoic acid = C2H5MgBr + CO2 then H3O+.",
+    "source": "CHM419 Question Bank p.8 Q71",
+    "check": false
+  },
+  {
+    "id": "CHM419-081",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "Ethylmagnesium bromide reacts with methanal, followed by work-up, to give",
+    "options": [
+      {
+        "text": "Propan-1-ol.",
+        "correct": true,
+        "why": "Methanal has two hydrogens; adding C2H5 from the Grignard gives a primary alcohol, propan-1-ol."
+      },
+      {
+        "text": "Propan-2-ol.",
+        "correct": false,
+        "why": "Propan-2-ol would require a ketone (acetone) or a different aldehyde."
+      },
+      {
+        "text": "Ethanol.",
+        "correct": false,
+        "why": "Ethanol would require a methyl Grignard with methanal, not ethylmagnesium bromide."
+      },
+      {
+        "text": "Butan-2-ol.",
+        "correct": false,
+        "why": "That is a secondary alcohol requiring a two-carbon aldehyde or ketone."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH3CH2MgBr + HCHO -> CH3CH2CH2OH (propan-1-ol) after work-up.",
+    "source": "CHM419 Question Bank p.9 Q72",
+    "check": false
+  },
+  {
+    "id": "CHM419-082",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "2-Methylbutane can be obtained from 2-methylbutan-2-ol by",
+    "options": [
+      {
+        "text": "Dehydration followed by hydrogenation.",
+        "correct": true,
+        "why": "Acid-catalyzed dehydration gives 2-methylbut-2-ene (and 2-methylbut-1-ene), then hydrogenation gives 2-methylbutane."
+      },
+      {
+        "text": "Oxidation with MnO2.",
+        "correct": false,
+        "why": "MnO2 selectively oxidises allylic/benzylic alcohols and does not deoxygenate a tertiary alcohol."
+      },
+      {
+        "text": "Bromination with NBS only.",
+        "correct": false,
+        "why": "NBS brominates allylic/benzylic positions and does not convert the alcohol to an alkane."
+      },
+      {
+        "text": "Reaction with diazomethane.",
+        "correct": false,
+        "why": "Diazomethane methylates acids and does not convert an alcohol to an alkane."
+      }
+    ],
+    "accept": [],
+    "pattern": "Tertiary alcohol -> alkene (dehydration) -> alkane (hydrogenation).",
+    "source": "CHM419 Question Bank p.9 Q73",
+    "check": false
+  },
+  {
+    "id": "CHM419-083",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "A directed aldol reaction between acetone and benzaldehyde can use",
+    "options": [
+      {
+        "text": "LDA at -78 degrees C, then benzaldehyde.",
+        "correct": true,
+        "why": "LDA generates the kinetic acetone enolate regiospecifically; it then attacks benzaldehyde in the directed aldol step."
+      },
+      {
+        "text": "H2CrO4 at reflux.",
+        "correct": false,
+        "why": "Jones oxidation oxidises alcohols; it does not perform a directed aldol."
+      },
+      {
+        "text": "SOCl2, then methanol.",
+        "correct": false,
+        "why": "These reagents convert an acid to an ester, not an aldol."
+      },
+      {
+        "text": "MnO2 in acetone.",
+        "correct": false,
+        "why": "MnO2 is an oxidant for allylic/benzylic alcohols, not an aldol catalyst."
+      }
+    ],
+    "accept": [],
+    "pattern": "Directed aldol: LDA at -78 C to form the enolate, then add the aldehyde.",
+    "source": "CHM419 Question Bank p.9 Q79",
+    "check": false
+  },
+  {
+    "id": "CHM419-084",
+    "topic": "organic reactions and synthesis",
+    "type": "mcq",
+    "question": "Heating a beta-hydroxy ketone with acid or base commonly gives",
+    "options": [
+      {
+        "text": "An alpha,beta-unsaturated ketone.",
+        "correct": true,
+        "why": "Acid- or base-catalyzed dehydration of the beta-hydroxy ketone removes water to form the conjugated enone."
+      },
+      {
+        "text": "An alkane.",
+        "correct": false,
+        "why": "Dehydration eliminates water to give an alkene, not an alkane."
+      },
+      {
+        "text": "A carboxylic acid.",
+        "correct": false,
+        "why": "The carbon skeleton is retained as an enone; no oxidation to an acid occurs."
+      },
+      {
+        "text": "An acid chloride.",
+        "correct": false,
+        "why": "Acid chlorides require reagents such as SOCl2, not simple acid/base heating."
+      }
+    ],
+    "accept": [],
+    "pattern": "Beta-hydroxy ketone + acid/base heat -> alpha,beta-unsaturated ketone (aldol condensation).",
+    "source": "CHM419 Question Bank p.10 Q80",
+    "check": false
+  },
+  {
+    "id": "CHM419-085",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "NaBH4 reduces cyclohexanone to",
+    "options": [
+      {
+        "text": "Cyclohexanol.",
+        "correct": true,
+        "why": "NaBH4 delivers hydride to the ketone carbonyl, giving cyclohexanol after work-up."
+      },
+      {
+        "text": "Cyclohexane.",
+        "correct": false,
+        "why": "Reduction of the carbonyl gives an alcohol, not complete deoxygenation."
+      },
+      {
+        "text": "Hexanoic acid.",
+        "correct": false,
+        "why": "That would require ring cleavage and oxidation."
+      },
+      {
+        "text": "Cyclohexene.",
+        "correct": false,
+        "why": "NaBH4 does not dehydrate the alcohol to an alkene."
+      }
+    ],
+    "accept": [],
+    "pattern": "Cyclohexanone + NaBH4 -> cyclohexanol.",
+    "source": "CHM419 Question Bank p.10 Q81",
+    "check": false
+  },
+  {
+    "id": "CHM419-086",
+    "topic": "hydride reductions and chemoselectivity",
+    "type": "mcq",
+    "question": "LiAlH4 reduces a nitrile to a",
+    "options": [
+      {
+        "text": "Primary amine.",
+        "correct": true,
+        "why": "LiAlH4 reduces the C-N triple bond of a nitrile R-CN to a CH2-NH2 primary amine."
+      },
+      {
+        "text": "Secondary alcohol.",
+        "correct": false,
+        "why": "A nitrile has no oxygen; the product is an amine, not an alcohol."
+      },
+      {
+        "text": "Carboxylic acid.",
+        "correct": false,
+        "why": "LiAlH4 is a reducing agent; it does not oxidise a nitrile to an acid."
+      },
+      {
+        "text": "Nitro compound.",
+        "correct": false,
+        "why": "A nitrile carbon is reduced to a methylene bearing NH2, not oxidised to a nitro group."
+      }
+    ],
+    "accept": [],
+    "pattern": "Nitrile + LiAlH4 -> primary amine (RCH2NH2).",
+    "source": "CHM419 Question Bank p.10 Q82",
+    "check": false
+  },
+  {
+    "id": "CHM419-087",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "NaOCl with acetic acid in methanol can oxidise an aldehyde to a",
+    "options": [
+      {
+        "text": "Methyl ester.",
+        "correct": true,
+        "why": "Oxidation of the aldehyde to the acid followed by esterification (or oxidative esterification) in methanol gives the methyl ester."
+      },
+      {
+        "text": "Primary alcohol.",
+        "correct": false,
+        "why": "That is a reduction product, not an oxidation product."
+      },
+      {
+        "text": "Alkene.",
+        "correct": false,
+        "why": "NaOCl oxidation does not form a C=C bond here."
+      },
+      {
+        "text": "Alkane.",
+        "correct": false,
+        "why": "Oxidation cannot convert an aldehyde to an alkane."
+      }
+    ],
+    "accept": [],
+    "pattern": "Aldehyde + NaOCl/acetic acid/methanol -> methyl ester.",
+    "source": "CHM419 Question Bank p.10 Q89",
+    "check": false
+  },
+  {
+    "id": "CHM419-088",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "The by-product formed when SOCl2 converts an acid to its acid chloride includes",
+    "options": [
+      {
+        "text": "SO2 and HCl.",
+        "correct": true,
+        "why": "RCOOH + SOCl2 -> RCOCl + SO2 + HCl."
+      },
+      {
+        "text": "H2 and O2.",
+        "correct": false,
+        "why": "The reaction does not produce hydrogen or oxygen gas."
+      },
+      {
+        "text": "Cl2 and H2O.",
+        "correct": false,
+        "why": "The oxygen of the acid ends up in SO2, and the hydrogen ends up in HCl."
+      },
+      {
+        "text": "NH3 and CO.",
+        "correct": false,
+        "why": "No nitrogen is present in the reactants, and CO is not a by-product."
+      }
+    ],
+    "accept": [],
+    "pattern": "RCOOH + SOCl2 -> RCOCl + SO2 + HCl.",
+    "source": "CHM419 Question Bank p.11 Q90",
+    "check": false
+  },
+  {
+    "id": "CHM419-089",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "The gas released when diazomethane methylates a carboxylic acid is",
+    "options": [
+      {
+        "text": "N2.",
+        "correct": true,
+        "why": "RCOOH + CH2N2 -> RCOOCH3 + N2; nitrogen gas is the by-product."
+      },
+      {
+        "text": "H2.",
+        "correct": false,
+        "why": "Diazomethane methylation does not release hydrogen."
+      },
+      {
+        "text": "O2.",
+        "correct": false,
+        "why": "The reaction releases nitrogen, not oxygen."
+      },
+      {
+        "text": "CO.",
+        "correct": false,
+        "why": "No carbon monoxide is formed."
+      }
+    ],
+    "accept": [],
+    "pattern": "RCOOH + CH2N2 -> RCOOCH3 + N2 (nitrogen gas).",
+    "source": "CHM419 Question Bank p.11 Q91",
+    "check": false
+  },
+  {
+    "id": "CHM419-090",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "With alkenes, diazomethane under light or heat can form",
+    "options": [
+      {
+        "text": "Cyclopropanes.",
+        "correct": true,
+        "why": "Photolysis or heating generates a carbene from CH2N2, which adds to the alkene to form a cyclopropane."
+      },
+      {
+        "text": "Benzene rings.",
+        "correct": false,
+        "why": "Cyclopropanation of an alkene does not give a benzene ring."
+      },
+      {
+        "text": "Epoxides only.",
+        "correct": false,
+        "why": "Diazomethane carbene adds across C=C to give a cyclopropane, not an epoxide."
+      },
+      {
+        "text": "Carboxylic acids.",
+        "correct": false,
+        "why": "Alkenes + CH2N2 give cyclopropanes rather than carboxylic acids."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH2N2 + alkene (light/heat) -> cyclopropane via carbene addition.",
+    "source": "CHM419 Question Bank p.11 Q92",
+    "check": false
+  },
+  {
+    "id": "CHM419-091",
+    "topic": "diazomethane and LDA",
+    "type": "mcq",
+    "question": "The reactive species generated from diazomethane on photolysis is a",
+    "options": [
+      {
+        "text": "Carbene.",
+        "correct": true,
+        "why": "Photolysis of CH2N2 loses N2 and generates singlet carbene :CH2."
+      },
+      {
+        "text": "Carbanion.",
+        "correct": false,
+        "why": "A carbanion is a negatively charged carbon species; the carbene is neutral."
+      },
+      {
+        "text": "Arenium ion.",
+        "correct": false,
+        "why": "An arenium ion is a protonated aromatic intermediate, not formed from CH2N2."
+      },
+      {
+        "text": "Acylium ion.",
+        "correct": false,
+        "why": "An acylium ion is R-C=O+, formed from acyl chlorides, not diazomethane."
+      }
+    ],
+    "accept": [],
+    "pattern": "CH2N2 --(hv)--> :CH2 (carbene) + N2.",
+    "source": "CHM419 Question Bank p.11 Q93",
+    "check": false
+  },
+  {
+    "id": "CHM419-092",
+    "topic": "synthetic reagents and oxidations",
+    "type": "mcq",
+    "question": "The rearrangement step in the Arndt-Eistert synthesis is the",
+    "options": [
+      {
+        "text": "Wolff rearrangement.",
+        "correct": true,
+        "why": "The diazoketone formed from the acid chloride and CH2N2 rearranges to a ketene (Wolff rearrangement), giving the homologated acid."
+      },
+      {
+        "text": "Beckmann rearrangement.",
+        "correct": false,
+        "why": "Beckmann converts oximes to amides, not diazoketones to ketenes."
+      },
+      {
+        "text": "Pinacol rearrangement.",
+        "correct": false,
+        "why": "Pinacol rearrangement converts vicinal diols to carbonyls."
+      },
+      {
+        "text": "Cope rearrangement.",
+        "correct": false,
+        "why": "Cope is a [3,3]-sigmatropic rearrangement of 1,5-dienes."
+      }
+    ],
+    "accept": [],
+    "pattern": "Arndt-Eistert rearrangement step = Wolff rearrangement (diazoketone -> ketene).",
+    "source": "CHM419 Question Bank p.11 Q94",
+    "check": false
+  },
+  {
+    "id": "CHM419-093",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Which is a hard electrophile?",
+    "options": [
+      {
+        "text": "H+.",
+        "correct": true,
+        "why": "The proton is tiny with a concentrated positive charge and is the classical hard electrophile."
+      },
+      {
+        "text": "I2.",
+        "correct": false,
+        "why": "Iodine is large and polarizable and behaves as a soft electrophile."
+      },
+      {
+        "text": "A beta-carbon of an enone.",
+        "correct": false,
+        "why": "The beta-carbon is the soft electrophilic site of an enone."
+      },
+      {
+        "text": "Br2.",
+        "correct": false,
+        "why": "Bromine is polarizable and acts as a soft electrophile."
+      }
+    ],
+    "accept": [],
+    "pattern": "Hard electrophile example: H+.",
+    "source": "CHM419 Question Bank p.12 Q99",
+    "check": false
+  },
+  {
+    "id": "CHM419-094",
+    "topic": "hsab and conjugate addition",
+    "type": "mcq",
+    "question": "Cyanide ion attacking the carbon of an alkyl halide rather than using nitrogen shows that CN- is",
+    "options": [
+      {
+        "text": "An ambident nucleophile.",
+        "correct": true,
+        "why": "CN- can attack through either the carbon or the nitrogen lone pair, so it is ambident."
+      },
+      {
+        "text": "A pure electrophile.",
+        "correct": false,
+        "why": "CN- is negatively charged and donates electrons; it is a nucleophile."
+      },
+      {
+        "text": "Not a nucleophile.",
+        "correct": false,
+        "why": "Cyanide readily attacks alkyl halides in SN2 reactions."
+      },
+      {
+        "text": "A free radical.",
+        "correct": false,
+        "why": "CN- is a closed-shell anion, not a radical."
+      }
+    ],
+    "accept": [],
+    "pattern": "CN- is an ambident nucleophile (can react through C or N).",
+    "source": "CHM419 Question Bank p.12 Q100",
+    "check": false
+  }
+]
